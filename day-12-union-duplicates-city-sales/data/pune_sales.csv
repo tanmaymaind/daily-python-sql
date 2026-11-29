@@ -1,0 +1,613 @@
+order_id,order_date,customer_name,product,category,city,quantity,unit_price,amount
+ORD-2525,2026-11-01,Lata Iyer,Cooking Oil 5L,Grocery,Pune,4,899,3596
+ORD-2464,2026-10-22,Harish Gupta,Face Cream,Beauty,Pune,1,399,399
+ORD-1420,2026-06-13,Rahul Trivedi,Saree,Clothing,Mumbai,1,1999,1999
+ORD-2406,2026-06-27,Karan Rao,Lipstick,Beauty,Pune,3,499,1497
+ORD-2016,2026-09-28,Kavya Patel,Sugar 5kg,Grocery,Pune,4,249,996
+ORD-2455,2026-08-09,Vikram Menon,Sugar 5kg,Grocery,Pune,4,249,996
+ORD-2510,2026-02-16,Manish Chopra,Sugar 5kg,Grocery,Pune,2,249,498
+ORD-2163,2026-08-20,Aarav Menon,T-Shirt,Clothing,Pune,4,499,1996
+ORD-2082,2026-04-03,Rahul Bhatt,Perfume,Beauty,Pune,4,1299,5196
+ORD-2349,2026-02-15,Rahul Patel,Face Cream,Beauty,Pune,5,399,1995
+ORD-2503,2026-03-22,Lata Chopra,Laptop,Electronics,Pune,1,54999,54999
+ORD-2142,2026-06-12,Vikram Reddy,Tea Powder 1kg,Grocery,Pune,4,459,1836
+ORD-2398,2026-11-07,Nikhil Gupta,Tablet,Electronics,Pune,3,18999,56997
+ORD-2360,2026-01-14,Divya Mehta,Wheat Flour 10kg,Grocery,Pune,2,499,998
+ORD-2468,2026-05-25,Priya Agarwal,Jeans,Clothing,Pune,1,1499,1499
+ORD-2064,2026-01-22,Rohan Khan,Jeans,Clothing,Pune,1,1499,1499
+ORD-2148,2026-05-16,Isha Khan,Ceiling Fan,Home & Kitchen,Pune,3,1799,5397
+ORD-2165,2026-03-12,Ritu Khan,Wheat Flour 10kg,Grocery,Pune,2,499,998
+ORD-2334,2026-10-05,Pooja Mehta,Sugar 5kg,Grocery,Pune,2,249,498
+ORD-2485,2026-04-26,Suresh Menon,Smartwatch,Electronics,Pune,1,4999,4999
+ORD-2178,2026-09-14,Kavya Patel,Face Cream,Beauty,Pune,4,399,1596
+ORD-2384,2026-11-05,Neha Desai,Ceiling Fan,Home & Kitchen,Pune,1,1799,1799
+ORD-2261,2026-03-07,Harish Joshi,Tablet,Electronics,Pune,4,18999,75996
+ORD-2287,2026-06-26,Vivek Patel,Formal Shirt,Clothing,Pune,4,1199,4796
+ORD-2331,2026-05-26,Priya Joshi,Jeans,Clothing,Pune,5,1499,7495
+ORD-2448,2026-10-06,Manish Desai,Mixer Grinder,Electronics,Pune,1,3499,3499
+ORD-2106,2026-06-27,Rahul Khan,Tea Powder 1kg,Grocery,Pune,1,459,459
+ORD-2102,2026-08-19,Manish Pillai,Headphones,Electronics,Pune,5,1999,9995
+ORD-2180,2026-02-14,Vikram Joshi,Formal Shirt,Clothing,Pune,5,1199,5995
+ORD-2147,2026-11-24,Nikhil Chopra,T-Shirt,Clothing,Pune,2,499,998
+ORD-2001,2026-10-17,Shreya Trivedi,Pressure Cooker,Home & Kitchen,Pune,5,1299,6495
+ORD-2090,2026-01-06,Neha Desai,Lipstick,Beauty,Pune,1,499,499
+ORD-2294,2026-06-18,Nikhil Singh,Perfume,Beauty,Pune,3,1299,3897
+ORD-2072,2026-03-23,Nisha Patel,Dinner Set,Home & Kitchen,Pune,1,2499,2499
+ORD-2367,2026-11-19,Harish Saxena,Laptop,Electronics,Pune,1,54999,54999
+ORD-2357,2026-08-21,Kavya Iyer,Smartphone,Electronics,Pune,1,12999,12999
+ORD-2297,2026-05-20,Aarav Menon,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-2304,2026-01-24,Shreya Trivedi,Tablet,Electronics,Pune,3,18999,56997
+ORD-2211,2026-04-08,Karan Reddy,Wheat Flour 10kg,Grocery,Pune,3,499,1497
+ORD-2085,2026-10-20,Suresh Mehta,Face Cream,Beauty,Pune,1,399,399
+ORD-2278,2026-07-24,Ananya Sharma,Mixer Grinder,Electronics,Pune,5,3499,17495
+ORD-2266,2026-01-28,Tanvi Gupta,Jeans,Clothing,Pune,3,1499,4497
+ORD-2184,2026-03-14,Suresh Trivedi,Bedsheet Set,Home & Kitchen,Pune,1,899,899
+ORD-2302,2026-07-19,Karan Iyer,Cotton Kurta,Clothing,Pune,5,999,4995
+ORD-2509,2026-04-04,Meera Pillai,Basmati Rice 5kg,Grocery,Pune,3,549,1647
+ORD-2328,2026-04-17,Rahul Rao,Face Cream,Beauty,Pune,2,399,798
+ORD-2421,2026-11-22,Priya Iyer,Bedsheet Set,Home & Kitchen,Pune,4,899,3596
+ORD-2535,2026-06-26,Tanvi Iyer,Saree,Clothing,Pune,5,1999,9995
+ORD-2158,2026-04-02,Tanvi Gupta,Headphones,Electronics,Pune,3,1999,5997
+ORD-2389,2026-05-23,Lata Kulkarni,Tea Powder 1kg,Grocery,Pune,1,459,459
+ORD-2139,2026-10-27,Arjun Gupta,Wheat Flour 10kg,Grocery,Pune,2,499,998
+ORD-2226,2026-11-17,Isha Kulkarni,Ceiling Fan,Home & Kitchen,Pune,2,1799,3598
+ORD-2495,2026-11-20,Sanjay Nair,Laptop,Electronics,Pune,1,54999,54999
+ORD-2383,2026-04-11,Harish Kulkarni,Face Cream,Beauty,Pune,2,399,798
+ORD-2272,2026-09-26,Suresh Singh,Dinner Set,Home & Kitchen,Pune,3,2499,7497
+ORD-2397,2026-01-04,Amit Mehta,Headphones,Electronics,Pune,4,1999,7996
+ORD-1296,2026-11-26,Rahul Patel,Laptop,Electronics,Mumbai,5,54999,274995
+ORD-2210,2026-11-07,Neha Gupta,Lipstick,Beauty,Pune,2,499,998
+ORD-2191,2026-03-16,Ritu Pillai,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-2083,2026-08-15,Nikhil Khan,Perfume,Beauty,Pune,1,1299,1299
+ORD-2257,2026-08-24,Aarav Reddy,T-Shirt,Clothing,Pune,2,499,998
+ORD-2140,2026-01-28,Gaurav Rao,Laptop,Electronics,Pune,5,54999,274995
+ORD-2498,2026-08-14,Meera Nair,Cooking Oil 5L,Grocery,Pune,5,899,4495
+ORD-2458,2026-05-09,Shreya Khan,Lipstick,Beauty,Pune,3,499,1497
+ORD-2170,2026-07-20,Manish Sharma,Jeans,Clothing,Pune,5,1499,7495
+ORD-2164,2026-04-03,Amit Joshi,Sugar 5kg,Grocery,Pune,2,249,498
+ORD-2487,2026-10-02,Meera Desai,Pressure Cooker,Home & Kitchen,Pune,4,1299,5196
+ORD-2110,2026-09-24,Ritu Gupta,Cooking Oil 5L,Grocery,Pune,5,899,4495
+ORD-2135,2026-05-22,Shreya Singh,Bedsheet Set,Home & Kitchen,Pune,2,899,1798
+ORD-2137,2026-09-03,Divya Gupta,Perfume,Beauty,Pune,5,1299,6495
+ORD-2181,2026-05-20,Isha Pillai,Dinner Set,Home & Kitchen,Pune,1,2499,2499
+ORD-2099,2026-09-10,Harish Rao,Sugar 5kg,Grocery,Pune,5,249,1245
+ORD-2259,2026-08-23,Shreya Patel,Saree,Clothing,Pune,3,1999,5997
+ORD-2071,2026-07-23,Lata Chopra,Ceiling Fan,Home & Kitchen,Pune,3,1799,5397
+ORD-2206,2026-07-21,Shreya Reddy,Headphones,Electronics,Pune,1,1999,1999
+ORD-2491,2026-06-04,Tanvi Trivedi,Bedsheet Set,Home & Kitchen,Pune,4,899,3596
+ORD-2038,2026-11-03,Meera Singh,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2472,2026-05-04,Priya Iyer,Face Cream,Beauty,Pune,4,399,1596
+ORD-2556,2026-09-28,Rahul Iyer,Basmati Rice 5kg,Grocery,Pune,1,549,549
+ORD-2284,2026-11-16,Amit Saxena,Tablet,Electronics,Pune,4,18999,75996
+ORD-2345,2026-01-09,Pooja Reddy,Basmati Rice 5kg,Grocery,Pune,4,549,2196
+ORD-2187,2026-09-18,Neha Joshi,Dinner Set,Home & Kitchen,Pune,3,2499,7497
+ORD-2051,2026-01-10,Divya Bhatt,Jeans,Clothing,Pune,1,1499,1499
+ORD-2430,2026-09-13,Harish Singh,Dinner Set,Home & Kitchen,Pune,2,2499,4998
+ORD-1089,2026-08-03,Vivek Mehta,Dinner Set,Home & Kitchen,Mumbai,3,2499,7497
+ORD-2350,2026-07-24,Priya Rao,Tea Powder 1kg,Grocery,Pune,5,459,2295
+ORD-2333,2026-07-17,Tanvi Saxena,Dinner Set,Home & Kitchen,Pune,1,2499,2499
+ORD-2540,2026-01-28,Shreya Reddy,Jeans,Clothing,Pune,1,1499,1499
+ORD-2193,2026-07-20,Suresh Menon,Mixer Grinder,Electronics,Pune,4,3499,13996
+ORD-2459,2026-08-25,Tanvi Reddy,Formal Shirt,Clothing,Pune,4,1199,4796
+ORD-2538,2026-09-21,Aarav Mehta,Dinner Set,Home & Kitchen,Pune,2,2499,4998
+ORD-2220,2026-03-18,Arjun Reddy,Formal Shirt,Clothing,Pune,3,1199,3597
+ORD-2225,2026-08-26,Aarav Nair,Wheat Flour 10kg,Grocery,Pune,2,499,998
+ORD-2141,2026-11-03,Arjun Khan,Pressure Cooker,Home & Kitchen,Pune,3,1299,3897
+ORD-2392,2026-02-15,Amit Sharma,Cotton Kurta,Clothing,Pune,2,999,1998
+ORD-2234,2026-11-20,Manish Agarwal,Cooking Oil 5L,Grocery,Pune,4,899,3596
+ORD-2004,2026-05-11,Nisha Iyer,Wheat Flour 10kg,Grocery,Pune,5,499,2495
+ORD-2117,2026-03-14,Isha Rao,Face Cream,Beauty,Pune,5,399,1995
+ORD-2484,2026-01-11,Priya Kulkarni,Perfume,Beauty,Pune,1,1299,1299
+ORD-2255,2026-10-16,Karan Kulkarni,Ceiling Fan,Home & Kitchen,Pune,3,1799,5397
+ORD-2484,2026-01-11,Priya Kulkarni,Perfume,Beauty,Pune,1,1299,1299
+ORD-2105,2026-03-27,Priya Mehta,Cooking Oil 5L,Grocery,Pune,3,899,2697
+ORD-1007,2026-08-18,Sneha Agarwal,Lipstick,Beauty,Mumbai,1,499,499
+ORD-8251,2026-02-09,Priya Iyer,Face Cream,Beauty,Pune,4,399,-1596
+ORD-2425,2026-02-19,Aarav Saxena,Saree,Clothing,Pune,3,1999,5997
+ORD-2018,2026-01-06,Karan Gupta,Tea Powder 1kg,Grocery,Pune,5,459,2295
+ORD-2354,2026-09-05,Sanjay Pillai,Laptop,Electronics,Pune,5,54999,274995
+ORD-2101,2026-09-18,Vivek Kulkarni,Jeans,Clothing,Pune,2,1499,2998
+ORD-2197,2026-02-09,Gaurav Agarwal,Basmati Rice 5kg,Grocery,Pune,2,549,1098
+ORD-2432,2026-03-24,Neha Pillai,Mixer Grinder,Electronics,Pune,1,3499,3499
+ORD-2394,2026-02-27,Amit Desai,T-Shirt,Clothing,Pune,2,499,998
+ORD-2265,2026-09-04,Arjun Chopra,Basmati Rice 5kg,Grocery,Pune,5,549,2745
+ORD-2020,2026-09-13,Suresh Khan,T-Shirt,Clothing,Pune,4,499,1996
+ORD-2134,2026-03-18,Meera Desai,Pressure Cooker,Home & Kitchen,Pune,4,1299,5196
+ORD-2340,2026-03-06,Aarav Saxena,Wheat Flour 10kg,Grocery,Pune,1,499,499
+ORD-2081,2026-05-02,Amit Reddy,Jeans,Clothing,Pune,3,1499,4497
+ORD-2416,2026-06-07,Harish Trivedi,Ceiling Fan,Home & Kitchen,Pune,1,1799,1799
+ORD-2190,2026-11-23,Priya Nair,Formal Shirt,Clothing,Pune,5,1199,5995
+ORD-2492,2026-04-25,Priya Trivedi,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2227,2026-09-28,Manish Patel,Bedsheet Set,Home & Kitchen,Pune,3,899,2697
+ORD-2407,2026-03-03,Harish Bhatt,Smartwatch,Electronics,Pune,5,4999,24995
+ORD-2035,2026-04-22,Isha Chopra,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2343,2026-08-23,Suresh Singh,Tea Powder 1kg,Grocery,Pune,5,459,2295
+ORD-2022,2026-03-27,Arjun Iyer,Bedsheet Set,Home & Kitchen,Pune,3,899,2697
+ORD-2311,2026-02-16,Manish Patel,Wheat Flour 10kg,Grocery,Pune,3,499,1497
+ORD-2467,2026-05-25,Pooja Kulkarni,Mixer Grinder,Electronics,Pune,4,3499,13996
+ORD-2044,2026-08-11,Suresh Nair,Jeans,Clothing,Pune,1,1499,1499
+ORD-1168,2026-02-14,Sneha Khan,Cooking Oil 5L,Grocery,Mumbai,2,899,1798
+ORD-2063,2026-09-16,Karan Chopra,Jeans,Clothing,Pune,1,1499,1499
+ORD-2002,2026-08-06,Ananya Gupta,Shampoo 650ml,Beauty,Pune,1,349,349
+ORD-2554,2026-02-11,Priya Saxena,Sugar 5kg,Grocery,Pune,3,249,747
+ORD-2157,2026-04-25,Neha Reddy,Bedsheet Set,Home & Kitchen,Pune,1,899,899
+ORD-2422,2026-11-26,Aarav Desai,Wheat Flour 10kg,Grocery,Pune,5,499,2495
+ORD-2369,2026-11-23,Vivek Saxena,Cooking Oil 5L,Grocery,Pune,5,899,4495
+ORD-2036,2026-03-27,Tanvi Rao,Formal Shirt,Clothing,Pune,3,1199,3597
+ORD-1148,2026-02-11,Arjun Kulkarni,Face Cream,Beauty,Mumbai,4,399,1596
+ORD-2382,2026-11-11,Nikhil Agarwal,Cotton Kurta,Clothing,Pune,1,999,999
+ORD-2373,2026-09-07,Vivek Gupta,Formal Shirt,Clothing,Pune,4,1199,4796
+ORD-2195,2026-05-07,Priya Saxena,Laptop,Electronics,Pune,5,54999,274995
+ORD-1044,2026-04-02,Manish Rao,Wheat Flour 10kg,Grocery,Mumbai,3,499,1497
+ORD-2150,2026-11-03,,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2114,2026-03-02,Vikram Kulkarni,Headphones,Electronics,Pune,4,1999,7996
+ORD-2344,2026-08-05,Ananya Gupta,Sugar 5kg,Grocery,Pune,4,249,996
+ORD-2361,2026-02-05,Karan Sharma,Bedsheet Set,Home & Kitchen,Pune,2,899,1798
+ORD-2368,2026-01-04,Pooja Nair,T-Shirt,Clothing,Pune,1,499,499
+ORD-2473,2026-08-01,Neha Desai,Tablet,Electronics,Pune,3,18999,56997
+ORD-2172,2026-10-05,Shreya Trivedi,Wheat Flour 10kg,Grocery,Pune,4,499,1996
+ORD-1474,2026-03-16,Divya Desai,Shampoo 650ml,Beauty,Mumbai,5,349,1745
+ORD-2346,2026-03-15,Lata Saxena,Wheat Flour 10kg,Grocery,Pune,1,499,499
+ORD-2235,2026-06-08,Nikhil Kulkarni,Smartphone,Electronics,Pune,2,12999,25998
+ORD-2374,2026-10-24,Suresh Menon,Face Cream,Beauty,Pune,1,399,399
+ORD-2314,2026-10-24,Amit Reddy,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2221,2026-06-12,Ananya Chopra,Saree,Clothing,Pune,5,1999,9995
+ORD-2028,2026-10-13,Manish Khan,Bedsheet Set,Home & Kitchen,Pune,5,899,4495
+ORD-2537,2026-05-04,Vivek Desai,Smartphone,Electronics,Pune,2,12999,25998
+ORD-2118,2026-04-07,Tanvi Kulkarni,Pressure Cooker,Home & Kitchen,Pune,3,1299,3897
+ORD-2353,2026-11-15,Rohan Menon,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2550,2026-01-24,Isha Menon,Bedsheet Set,Home & Kitchen,Pune,2,899,1798
+ORD-2277,2026-05-18,Kavya Bhatt,Sugar 5kg,Grocery,Pune,3,249,747
+ORD-2230,2026-01-14,Sneha Singh,Lipstick,Beauty,Pune,3,499,1497
+ORD-2132,2026-06-17,Sneha Mehta,Mixer Grinder,Electronics,Pune,1,3499,3499
+ORD-2039,2026-06-12,Arjun Trivedi,Cooking Oil 5L,Grocery,Pune,4,899,3596
+ORD-2069,2026-06-12,Rahul Saxena,Laptop,Electronics,Pune,2,54999,109998
+ORD-2215,2026-07-08,Gaurav Trivedi,Tea Powder 1kg,Grocery,Pune,3,459,1377
+ORD-1425,2026-01-03,Tanvi Joshi,Perfume,Beauty,Mumbai,3,1299,3897
+ORD-2091,2026-10-07,Karan Khan,Pressure Cooker,Home & Kitchen,Pune,3,1299,3897
+ORD-2559,2026-01-10,Kavya Singh,Saree,Clothing,Pune,3,1999,5997
+ORD-2412,2026-05-25,Kavya Saxena,Ceiling Fan,Home & Kitchen,Pune,2,1799,3598
+ORD-2466,2026-03-09,Divya Bhatt,Dinner Set,Home & Kitchen,Pune,1,2499,2499
+ORD-2307,2026-09-02,Nikhil Rao,Pressure Cooker,Home & Kitchen,Pune,3,1299,3897
+ORD-2144,2026-11-10,Vivek Trivedi,Bedsheet Set,Home & Kitchen,Pune,5,899,4495
+ORD-2031,2026-11-23,Suresh Mehta,T-Shirt,Clothing,Pune,3,499,1497
+ORD-2355,2026-03-15,Manish Gupta,Saree,Clothing,Pune,1,1999,1999
+ORD-2435,2026-06-08,Ananya Pillai,Perfume,Beauty,Pune,4,1299,5196
+ORD-2519,2026-03-19,Aarav Pillai,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2111,2026-03-22,Rohan Nair,Cooking Oil 5L,Grocery,Pune,4,899,3596
+ORD-2282,2026-11-03,Priya Desai,Smartphone,Electronics,Pune,5,12999,64995
+ORD-2017,2026-05-23,Amit Agarwal,Shampoo 650ml,Beauty,Pune,1,349,349
+ORD-2306,2026-11-28,Ritu Sharma,Pressure Cooker,Home & Kitchen,Pune,2,1299,2598
+ORD-2129,2026-04-09,Pooja Agarwal,Face Cream,Beauty,Pune,5,399,1995
+ORD-2200,2026-05-08,Ritu Gupta,Lipstick,Beauty,Pune,3,499,1497
+ORD-2198,2026-10-07,Amit Sharma,Saree,Clothing,Pune,4,1999,7996
+ORD-1205,2026-09-08,Ritu Patel,Face Cream,Beauty,Mumbai,4,399,1596
+ORD-2273,2026-07-12,Nisha Desai,Dinner Set,Home & Kitchen,Pune,1,2499,2499
+ORD-2478,2026-06-18,Lata Kulkarni,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-2399,2026-09-11,Gaurav Bhatt,Cooking Oil 5L,Grocery,Pune,3,899,2697
+ORD-2275,2026-03-18,Kavya Kulkarni,Dinner Set,Home & Kitchen,Pune,5,2499,12495
+ORD-2013,2026-08-28,Vivek Khan,T-Shirt,Clothing,Pune,3,499,1497
+ORD-2143,2026-02-07,Nikhil Chopra,Headphones,Electronics,Pune,5,1999,9995
+ORD-1454,2026-04-22,Tanvi Singh,Face Cream,Beauty,Mumbai,1,399,399
+ORD-9251,2026-10-12,Harish Desai,Cotton Kurta,Clothing,Pune,5,999,
+ORD-2078,2026-08-12,Tanvi Agarwal,Smartwatch,Electronics,Pune,2,4999,9998
+ORD-2440,2026-08-21,Nisha Iyer,Face Cream,Beauty,Pune,2,399,798
+ORD-2423,2026-05-13,Ritu Trivedi,Sugar 5kg,Grocery,Pune,5,249,1245
+ORD-2026,2026-05-20,Shreya Mehta,Face Cream,Beauty,Pune,2,399,798
+ORD-2126,2026-09-27,Vivek Pillai,Pressure Cooker,Home & Kitchen,Pune,2,1299,2598
+ORD-2318,2026-08-20,Vikram Bhatt,Cooking Oil 5L,Grocery,Pune,5,899,4495
+ORD-2457,2026-09-21,Kavya Pillai,Face Cream,Beauty,Pune,1,399,399
+ORD-2052,2026-11-05,Nikhil Chopra,Lipstick,Beauty,Pune,4,499,1996
+ORD-2296,2026-05-12,Rahul Bhatt,Sugar 5kg,Grocery,Pune,5,249,1245
+ORD-2299,2026-09-17,Isha Trivedi,Mixer Grinder,Electronics,Pune,3,3499,10497
+ORD-2359,2026-06-19,Lata Desai,Pressure Cooker,Home & Kitchen,Pune,2,1299,2598
+ORD-2298,2026-05-08,Karan Kulkarni,Cooking Oil 5L,Grocery,Pune,1,899,899
+ORD-2508,2026-04-24,Tanvi Kulkarni,Lipstick,Beauty,Pune,4,499,1996
+ORD-2518,2026-04-08,Nikhil Pillai,Cotton Kurta,Clothing,Pune,4,999,3996
+ORD-2177,2026-08-22,Vikram Saxena,Face Cream,Beauty,Pune,1,399,399
+ORD-2073,2026-10-16,Shreya Trivedi,Basmati Rice 5kg,Grocery,Pune,4,549,2196
+ORD-9151,2026-11-26,Divya Joshi,Lipstick,Beauty,Pune,3,499,
+ORD-2424,2026-11-11,Divya Trivedi,Dinner Set,Home & Kitchen,Pune,2,2499,4998
+ORD-2499,2026-03-23,Neha Saxena,Face Cream,Beauty,Pune,5,399,1995
+ORD-2547,2026-03-07,Isha Patel,Bedsheet Set,Home & Kitchen,Pune,3,899,2697
+ORD-2239,2026-02-04,Rohan Chopra,Wheat Flour 10kg,Grocery,Pune,4,499,1996
+ORD-2204,2026-10-16,Gaurav Reddy,Saree,Clothing,Pune,4,1999,7996
+ORD-2093,2026-02-25,,Pressure Cooker,Home & Kitchen,Pune,5,1299,6495
+ORD-2436,2026-08-28,Nisha Reddy,Face Cream,Beauty,Pune,5,399,1995
+ORD-2546,2026-01-11,Manish Desai,Wheat Flour 10kg,Grocery,Pune,1,499,499
+ORD-2527,2026-10-11,Nisha Patel,Shampoo 650ml,Beauty,Pune,1,349,349
+ORD-2256,2026-09-01,Ananya Khan,Laptop,Electronics,Pune,1,54999,54999
+ORD-2452,2026-10-24,Harish Singh,Dinner Set,Home & Kitchen,Pune,2,2499,4998
+ORD-2100,2026-04-07,Ritu Mehta,Formal Shirt,Clothing,Pune,2,1199,2398
+ORD-2183,2026-11-07,Vivek Kulkarni,Face Cream,Beauty,Pune,4,399,1596
+ORD-2264,2026-07-22,Divya Kulkarni,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2293,2026-09-11,Tanvi Nair,Tea Powder 1kg,Grocery,Pune,4,459,1836
+ORD-2034,2026-07-24,Priya Trivedi,Saree,Clothing,Pune,4,1999,7996
+ORD-1344,2026-09-25,Ritu Chopra,Dinner Set,Home & Kitchen,Mumbai,4,2499,9996
+ORD-2489,2026-02-27,Harish Khan,Dinner Set,Home & Kitchen,Pune,5,2499,12495
+ORD-2431,2026-11-05,Vikram Sharma,Dinner Set,Home & Kitchen,Pune,3,2499,7497
+ORD-2216,2026-07-16,Isha Patel,Basmati Rice 5kg,Grocery,Pune,5,549,2745
+ORD-2378,2026-04-01,Sneha Sharma,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2295,2026-10-08,Manish Rao,Ceiling Fan,Home & Kitchen,Pune,3,1799,5397
+ORD-2087,2026-09-25,Ritu Saxena,Sugar 5kg,Grocery,Pune,3,249,747
+ORD-2176,2026-08-20,Ritu Patel,Face Cream,Beauty,Pune,2,399,798
+ORD-2279,2026-04-11,Nisha Iyer,Lipstick,Beauty,Pune,5,499,2495
+ORD-2057,2026-07-15,Sanjay Khan,Mixer Grinder,Electronics,Pune,1,3499,3499
+ORD-2362,2026-08-16,Lata Chopra,Lipstick,Beauty,Pune,1,499,499
+ORD-2419,2026-02-27,Rahul Nair,Bedsheet Set,Home & Kitchen,Pune,5,899,4495
+ORD-2113,2026-03-19,Lata Joshi,Lipstick,Beauty,Pune,2,499,998
+ORD-2248,2026-03-12,Divya Chopra,Smartphone,Electronics,Pune,5,12999,64995
+ORD-2121,2026-11-11,Sanjay Khan,Shampoo 650ml,Beauty,Pune,1,349,349
+ORD-2506,2026-09-06,Ananya Sharma,Smartphone,Electronics,Pune,1,12999,12999
+ORD-2186,2026-07-18,Shreya Rao,Saree,Clothing,Pune,2,1999,3998
+ORD-2074,2026-07-25,Kavya Saxena,Dinner Set,Home & Kitchen,Pune,5,2499,12495
+ORD-2532,2026-05-17,Tanvi Pillai,Cooking Oil 5L,Grocery,Pune,3,899,2697
+ORD-2128,2026-01-06,Shreya Joshi,Smartphone,Electronics,Pune,1,12999,12999
+ORD-2112,2026-07-02,Pooja Joshi,Tea Powder 1kg,Grocery,Pune,1,459,459
+ORD-2179,2026-08-26,Gaurav Agarwal,Perfume,Beauty,Pune,2,1299,2598
+ORD-2401,2026-09-12,Isha Kulkarni,Face Cream,Beauty,Pune,2,399,798
+ORD-2089,2026-11-26,Divya Rao,Headphones,Electronics,Pune,3,1999,5997
+ORD-2471,2026-09-25,Pooja Gupta,Pressure Cooker,Home & Kitchen,Pune,2,1299,2598
+ORD-2504,2026-11-02,Priya Singh,Dinner Set,Home & Kitchen,Pune,2,2499,4998
+ORD-2160,2026-11-27,Arjun Joshi,Cotton Kurta,Clothing,Pune,5,999,4995
+ORD-2533,2026-06-12,Rahul Chopra,Cotton Kurta,Clothing,Pune,1,999,999
+ORD-2030,2026-08-03,,T-Shirt,Clothing,Pune,1,499,499
+ORD-2122,2026-05-01,Amit Singh,Bedsheet Set,Home & Kitchen,Pune,5,899,4495
+ORD-2286,2026-02-15,Shreya Patel,Laptop,Electronics,Pune,4,54999,219996
+ORD-2402,2026-10-08,Ananya Iyer,Jeans,Clothing,Pune,3,1499,4497
+ORD-2420,2026-10-04,Tanvi Saxena,Saree,Clothing,Pune,1,1999,1999
+ORD-2033,2026-01-21,Neha Mehta,Bedsheet Set,Home & Kitchen,Pune,2,899,1798
+ORD-2162,2026-07-08,Amit Agarwal,Tablet,Electronics,Pune,3,18999,56997
+ORD-2529,2026-06-06,Suresh Rao,Face Cream,Beauty,Pune,3,399,1197
+ORD-2329,2026-09-10,Nikhil Chopra,Smartphone,Electronics,Pune,2,12999,25998
+ORD-2032,2026-04-02,Shreya Saxena,Wheat Flour 10kg,Grocery,Pune,5,499,2495
+ORD-2543,2026-08-12,Divya Patel,Cooking Oil 5L,Grocery,Pune,2,899,1798
+ORD-2379,2026-10-14,Pooja Patel,Pressure Cooker,Home & Kitchen,Pune,2,1299,2598
+ORD-2371,2026-07-27,Rohan Pillai,T-Shirt,Clothing,Pune,3,499,1497
+ORD-2285,2026-06-08,Ritu Iyer,Lipstick,Beauty,Pune,1,499,499
+ORD-2456,2026-08-13,Tanvi Kulkarni,Pressure Cooker,Home & Kitchen,Pune,3,1299,3897
+ORD-2486,2026-04-03,Priya Desai,Dinner Set,Home & Kitchen,Pune,5,2499,12495
+ORD-2019,2026-08-02,Kavya Gupta,Laptop,Electronics,Pune,1,54999,54999
+ORD-2390,2026-02-16,Meera Singh,Headphones,Electronics,Pune,4,1999,7996
+ORD-2396,2026-01-22,Lata Saxena,Smartphone,Electronics,Pune,3,12999,38997
+ORD-2213,2026-01-28,Neha Singh,Face Cream,Beauty,Pune,5,399,1995
+ORD-2438,2026-06-04,Manish Chopra,Tablet,Electronics,Pune,4,18999,75996
+ORD-2053,2026-07-01,Meera Reddy,Jeans,Clothing,Pune,2,1499,2998
+ORD-2523,2026-08-22,Divya Nair,Basmati Rice 5kg,Grocery,Pune,1,549,549
+ORD-2171,2026-08-20,Neha Chopra,Cotton Kurta,Clothing,Pune,2,999,1998
+ORD-2515,2026-04-10,Ritu Nair,Dinner Set,Home & Kitchen,Pune,3,2499,7497
+ORD-2201,2026-01-09,Ananya Pillai,Ceiling Fan,Home & Kitchen,Pune,5,1799,8995
+ORD-2151,2026-10-19,Sanjay Trivedi,Tablet,Electronics,Pune,1,18999,18999
+ORD-2104,2026-11-02,Karan Joshi,Dinner Set,Home & Kitchen,Pune,1,2499,2499
+ORD-2513,2026-03-02,Vivek Trivedi,Jeans,Clothing,Pune,3,1499,4497
+ORD-2342,2026-06-03,Vivek Chopra,Wheat Flour 10kg,Grocery,Pune,1,499,499
+ORD-2454,2026-08-24,Gaurav Rao,Ceiling Fan,Home & Kitchen,Pune,3,1799,5397
+ORD-2242,2026-05-15,Suresh Desai,Jeans,Clothing,Pune,2,1499,2998
+ORD-2249,2026-08-10,Aarav Pillai,Face Cream,Beauty,Pune,4,399,1596
+ORD-2228,2026-01-07,Harish Joshi,Pressure Cooker,Home & Kitchen,Pune,2,1299,2598
+ORD-2443,2026-05-06,Priya Saxena,Bedsheet Set,Home & Kitchen,Pune,3,899,2697
+ORD-2086,2026-06-12,Harish Patel,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2326,2026-02-01,Divya Agarwal,Bedsheet Set,Home & Kitchen,Pune,3,899,2697
+ORD-2012,2026-05-12,Aarav Kulkarni,Mixer Grinder,Electronics,Pune,4,3499,13996
+ORD-2414,2026-05-18,Rahul Agarwal,Formal Shirt,Clothing,Pune,1,1199,1199
+ORD-2243,2026-01-02,Tanvi Singh,Tea Powder 1kg,Grocery,Pune,2,459,918
+ORD-2076,2026-05-21,Nikhil Sharma,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-2365,2026-05-20,Suresh Rao,Laptop,Electronics,Pune,5,54999,274995
+ORD-2313,2026-09-07,Neha Agarwal,Wheat Flour 10kg,Grocery,Pune,4,499,1996
+ORD-2312,2026-02-13,Amit Pillai,Perfume,Beauty,Pune,3,1299,3897
+ORD-2418,2026-08-04,Manish Saxena,Basmati Rice 5kg,Grocery,Pune,5,549,2745
+ORD-2276,2026-09-06,Rohan Menon,Bedsheet Set,Home & Kitchen,Pune,5,899,4495
+ORD-2415,2026-10-08,Isha Nair,Perfume,Beauty,Pune,2,1299,2598
+ORD-2124,2026-02-06,Gaurav Rao,Formal Shirt,Clothing,Pune,1,1199,1199
+ORD-9551,2026-10-23,Harish Menon,Wheat Flour 10kg,Grocery,Pune,5,499,
+ORD-2247,2026-07-09,Vikram Mehta,Bedsheet Set,Home & Kitchen,Pune,3,899,2697
+ORD-2108,2026-07-26,Tanvi Kulkarni,Smartwatch,Electronics,Pune,4,4999,19996
+ORD-2014,2026-08-25,Harish Kulkarni,Wheat Flour 10kg,Grocery,Pune,3,499,1497
+ORD-2308,2026-09-23,Meera Desai,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2356,2026-06-23,Suresh Nair,Pressure Cooker,Home & Kitchen,Pune,3,1299,3897
+ORD-2058,2026-03-07,Vivek Sharma,Lipstick,Beauty,Pune,4,499,1996
+ORD-9451,2026-02-07,Vikram Menon,Bedsheet Set,Home & Kitchen,Pune,2,899,
+ORD-2008,2026-02-26,Divya Rao,Smartphone,Electronics,Pune,5,12999,64995
+ORD-2070,2026-06-06,Sneha Agarwal,Cotton Kurta,Clothing,Pune,3,999,2997
+ORD-2065,2026-02-25,Amit Iyer,Perfume,Beauty,Pune,2,1299,2598
+ORD-2045,2026-08-09,Karan Nair,Cotton Kurta,Clothing,Pune,1,999,999
+ORD-2557,2026-08-11,Ritu Saxena,Perfume,Beauty,Pune,2,1299,2598
+ORD-2327,2026-02-11,Neha Saxena,Sugar 5kg,Grocery,Pune,5,249,1245
+ORD-2522,2026-04-05,Kavya Mehta,Face Cream,Beauty,Pune,4,399,1596
+ORD-2316,2026-07-12,Kavya Gupta,Smartphone,Electronics,Pune,4,12999,51996
+ORD-2317,2026-11-01,Gaurav Mehta,T-Shirt,Clothing,Pune,5,499,2495
+ORD-2156,2026-03-19,Manish Desai,Sugar 5kg,Grocery,Pune,2,249,498
+ORD-2250,2026-01-18,Kavya Gupta,Formal Shirt,Clothing,Pune,2,1199,2398
+ORD-2433,2026-11-26,Pooja Bhatt,Basmati Rice 5kg,Grocery,Pune,2,549,1098
+ORD-2208,2026-02-13,Tanvi Kulkarni,Jeans,Clothing,Pune,3,1499,4497
+ORD-2501,2026-09-04,Ritu Singh,Wheat Flour 10kg,Grocery,Pune,1,499,499
+ORD-2445,2026-11-10,Shreya Saxena,Tea Powder 1kg,Grocery,Pune,1,459,459
+ORD-2088,2026-02-04,Gaurav Reddy,Bedsheet Set,Home & Kitchen,Pune,4,899,3596
+ORD-2007,2026-03-19,Manish Trivedi,Smartwatch,Electronics,Pune,2,4999,9998
+ORD-2060,2026-02-17,Nisha Saxena,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2203,2026-09-27,Shreya Trivedi,Tablet,Electronics,Pune,3,18999,56997
+ORD-2494,2026-03-15,Meera Trivedi,Cooking Oil 5L,Grocery,Pune,5,899,4495
+ORD-2010,2026-03-09,Sanjay Desai,Perfume,Beauty,Pune,1,1299,1299
+ORD-2274,2026-08-18,Divya Rao,Cotton Kurta,Clothing,Pune,4,999,3996
+ORD-2410,2026-11-11,Shreya Kulkarni,Saree,Clothing,Pune,2,1999,3998
+ORD-2542,2026-05-19,Vikram Mehta,Ceiling Fan,Home & Kitchen,Pune,4,1799,7196
+ORD-2133,2026-05-25,Rahul Agarwal,Formal Shirt,Clothing,Pune,1,1199,1199
+ORD-1600,2026-04-16,Divya Iyer,Perfume,Beauty,Mumbai,5,1299,6495
+ORD-2387,2026-02-05,Arjun Sharma,Lipstick,Beauty,Pune,3,499,1497
+ORD-2095,2026-08-17,Gaurav Nair,Perfume,Beauty,Pune,5,1299,6495
+ORD-2477,2026-06-11,Tanvi Mehta,Tablet,Electronics,Pune,5,18999,94995
+ORD-2439,2026-05-15,Amit Iyer,Laptop,Electronics,Pune,5,54999,274995
+ORD-1213,2026-02-03,Harish Iyer,Jeans,Clothing,Mumbai,4,1499,5996
+ORD-1180,2026-05-22,Gaurav Desai,Wheat Flour 10kg,Grocery,Mumbai,5,499,2495
+ORD-2320,2026-04-20,Vikram Mehta,Mixer Grinder,Electronics,Pune,1,3499,3499
+ORD-2231,2026-10-21,Suresh Rao,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2496,2026-01-01,Ananya Iyer,Smartwatch,Electronics,Pune,1,4999,4999
+ORD-2301,2026-10-08,Meera Joshi,Cooking Oil 5L,Grocery,Pune,3,899,2697
+ORD-2161,2026-11-13,Kavya Trivedi,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-1143,2026-10-01,Gaurav Joshi,Laptop,Electronics,Mumbai,5,54999,274995
+ORD-2214,2026-10-28,Arjun Chopra,Lipstick,Beauty,Pune,4,499,1996
+ORD-1312,2026-05-06,Ananya Kulkarni,Tablet,Electronics,Mumbai,2,18999,37998
+ORD-2372,2026-08-05,Sneha Joshi,Face Cream,Beauty,Pune,3,399,1197
+ORD-2202,2026-02-17,Divya Kulkarni,Face Cream,Beauty,Pune,5,399,1995
+ORD-2094,2026-01-17,Nisha Patel,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2460,2026-06-22,Vivek Nair,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2237,2026-08-14,Ananya Nair,Formal Shirt,Clothing,Pune,5,1199,5995
+ORD-2364,2026-08-03,Ritu Saxena,Ceiling Fan,Home & Kitchen,Pune,4,1799,7196
+ORD-2059,2026-11-17,Arjun Saxena,Saree,Clothing,Pune,1,1999,1999
+ORD-2009,2026-07-21,Neha Trivedi,Saree,Clothing,Pune,3,1999,5997
+ORD-2258,2026-08-07,Nikhil Pillai,Laptop,Electronics,Pune,1,54999,54999
+ORD-2502,2026-11-22,Karan Joshi,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2300,2026-01-15,Kavya Desai,Shampoo 650ml,Beauty,Pune,1,349,349
+ORD-2461,2026-11-01,Harish Iyer,Formal Shirt,Clothing,Pune,1,1199,1199
+ORD-2182,2026-01-19,Amit Khan,Jeans,Clothing,Pune,1,1499,1499
+ORD-2130,2026-06-01,Sanjay Khan,Ceiling Fan,Home & Kitchen,Pune,4,1799,7196
+ORD-2548,2026-06-15,Isha Nair,T-Shirt,Clothing,Pune,2,499,998
+ORD-2339,2026-07-10,Rahul Joshi,Headphones,Electronics,Pune,4,1999,7996
+ORD-2403,2026-09-15,Priya Desai,Formal Shirt,Clothing,Pune,3,1199,3597
+ORD-2049,2026-11-24,Meera Reddy,Basmati Rice 5kg,Grocery,Pune,1,549,549
+ORD-2212,2026-02-04,Rohan Chopra,Lipstick,Beauty,Pune,2,499,998
+ORD-2524,2026-08-25,Vikram Agarwal,Pressure Cooker,Home & Kitchen,Pune,4,1299,5196
+ORD-2262,2026-04-13,Gaurav Bhatt,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-2552,2026-02-24,Neha Patel,Perfume,Beauty,Pune,3,1299,3897
+ORD-1310,2026-11-17,Kavya Desai,Smartwatch,Electronics,Mumbai,4,4999,19996
+ORD-2024,2026-11-07,Arjun Pillai,Wheat Flour 10kg,Grocery,Pune,2,499,998
+ORD-2040,2026-08-02,Lata Trivedi,Saree,Clothing,Pune,1,1999,1999
+ORD-2283,2026-02-16,Karan Khan,Basmati Rice 5kg,Grocery,Pune,2,549,1098
+ORD-2475,2026-08-16,Pooja Agarwal,Pressure Cooker,Home & Kitchen,Pune,5,1299,6495
+ORD-2545,2026-03-27,Vivek Desai,Lipstick,Beauty,Pune,2,499,998
+ORD-2534,2026-09-22,Harish Rao,Face Cream,Beauty,Pune,4,399,1596
+ORD-2408,2026-11-21,Vivek Bhatt,Smartwatch,Electronics,Pune,3,4999,14997
+ORD-2268,2026-04-01,Priya Trivedi,Face Cream,Beauty,Pune,4,399,1596
+ORD-2128,2026-01-06,Shreya Joshi,Smartphone,Electronics,Pune,1,12999,12999
+ORD-2385,2026-07-24,Priya Menon,Bedsheet Set,Home & Kitchen,Pune,4,899,3596
+ORD-8151,2026-02-02,Shreya Menon,Pressure Cooker,Home & Kitchen,Pune,0,1299,0
+ORD-2066,2026-08-10,Arjun Bhatt,Headphones,Electronics,Pune,2,1999,3998
+ORD-2077,2026-09-17,Vivek Saxena,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2154,2026-09-03,Sanjay Singh,Sugar 5kg,Grocery,Pune,5,249,1245
+ORD-2245,2026-10-20,Rahul Trivedi,Tea Powder 1kg,Grocery,Pune,2,459,918
+ORD-2041,2026-04-17,Sneha Agarwal,Face Cream,Beauty,Pune,4,399,1596
+ORD-2224,2026-04-18,Pooja Agarwal,Mixer Grinder,Electronics,Pune,3,3499,10497
+ORD-2240,2026-07-17,Gaurav Iyer,Face Cream,Beauty,Pune,1,399,399
+ORD-2149,2026-05-28,Harish Desai,Tea Powder 1kg,Grocery,Pune,1,459,459
+ORD-1297,2026-11-12,Kavya Agarwal,Basmati Rice 5kg,Grocery,Mumbai,2,549,1098
+ORD-2269,2026-02-08,Ananya Chopra,Dinner Set,Home & Kitchen,Pune,3,2499,7497
+ORD-2449,2026-05-26,Vivek Reddy,Bedsheet Set,Home & Kitchen,Pune,2,899,1798
+ORD-2470,2026-04-20,Sanjay Nair,Pressure Cooker,Home & Kitchen,Pune,4,1299,5196
+ORD-1435,2026-02-01,Divya Bhatt,T-Shirt,Clothing,Mumbai,1,499,499
+ORD-2254,2026-03-05,Divya Khan,Dinner Set,Home & Kitchen,Pune,1,2499,2499
+ORD-2080,2026-03-03,Gaurav Chopra,Perfume,Beauty,Pune,4,1299,5196
+ORD-2539,2026-06-14,Rahul Sharma,Dinner Set,Home & Kitchen,Pune,4,2499,9996
+ORD-2352,2026-07-10,Ritu Patel,Saree,Clothing,Pune,2,1999,3998
+ORD-2446,2026-02-05,Amit Iyer,Headphones,Electronics,Pune,4,1999,7996
+ORD-2115,2026-11-10,Neha Trivedi,Face Cream,Beauty,Pune,5,399,1995
+ORD-2347,2026-04-14,Sanjay Patel,Bedsheet Set,Home & Kitchen,Pune,4,899,3596
+ORD-2238,2026-11-09,Nisha Iyer,Laptop,Electronics,Pune,2,54999,109998
+ORD-2175,2026-09-22,Pooja Desai,Laptop,Electronics,Pune,5,54999,274995
+ORD-2500,2026-06-14,Aarav Rao,Mixer Grinder,Electronics,Pune,3,3499,10497
+ORD-2021,2026-08-20,Rahul Nair,Laptop,Electronics,Pune,3,54999,164997
+ORD-2463,2026-05-07,Priya Sharma,Jeans,Clothing,Pune,3,1499,4497
+ORD-2219,2026-07-19,Sneha Kulkarni,Mixer Grinder,Electronics,Pune,2,3499,6998
+ORD-2323,2026-10-24,Vikram Sharma,Formal Shirt,Clothing,Pune,4,1199,4796
+ORD-2223,2026-10-05,Manish Reddy,Saree,Clothing,Pune,2,1999,3998
+ORD-2531,2026-10-28,Vivek Gupta,Mixer Grinder,Electronics,Pune,4,3499,13996
+ORD-2315,2026-07-11,Tanvi Trivedi,Basmati Rice 5kg,Grocery,Pune,3,549,1647
+ORD-2428,2026-10-13,Suresh Kulkarni,Laptop,Electronics,Pune,4,54999,219996
+ORD-2417,2026-06-18,Vivek Reddy,Ceiling Fan,Home & Kitchen,Pune,5,1799,8995
+ORD-2388,2026-03-19,Ritu Agarwal,Saree,Clothing,Pune,5,1999,9995
+ORD-2295,2026-10-08,Manish Rao,Ceiling Fan,Home & Kitchen,Pune,3,1799,5397
+ORD-2217,2026-11-25,Ananya Bhatt,Lipstick,Beauty,Pune,4,499,1996
+ORD-2308,2026-09-23,Meera Desai,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2289,2026-02-04,Nisha Reddy,Laptop,Electronics,Pune,5,54999,274995
+ORD-2493,2026-02-09,Vikram Pillai,Cooking Oil 5L,Grocery,Pune,1,899,899
+ORD-2244,2026-09-09,Isha Bhatt,Saree,Clothing,Pune,4,1999,7996
+ORD-2450,2026-01-11,Rohan Desai,Dinner Set,Home & Kitchen,Pune,5,2499,12495
+ORD-2229,2026-06-09,Kavya Singh,Pressure Cooker,Home & Kitchen,Pune,4,1299,5196
+ORD-2251,2026-04-06,Vivek Agarwal,Ceiling Fan,Home & Kitchen,Pune,4,1799,7196
+ORD-2103,2026-01-17,Sneha Sharma,Lipstick,Beauty,Pune,4,499,1996
+ORD-8051,2026-02-03,Aarav Chopra,Basmati Rice 5kg,Grocery,Pune,4,549,-2196
+ORD-2189,2026-02-07,Amit Agarwal,Sugar 5kg,Grocery,Pune,2,249,498
+ORD-2526,2026-01-10,Pooja Joshi,Bedsheet Set,Home & Kitchen,Pune,5,899,4495
+ORD-2050,2026-02-13,Amit Trivedi,T-Shirt,Clothing,Pune,2,499,998
+ORD-9051,2026-02-20,Gaurav Nair,Shampoo 650ml,Beauty,Pune,2,349,
+ORD-1391,2026-05-08,Harish Trivedi,Laptop,Electronics,Mumbai,5,54999,274995
+ORD-2068,2026-02-28,Gaurav Patel,Saree,Clothing,Pune,1,1999,1999
+ORD-2481,2026-11-15,Nisha Gupta,Saree,Clothing,Pune,1,1999,1999
+ORD-2351,2026-05-15,Sanjay Mehta,Pressure Cooker,Home & Kitchen,Pune,2,1299,2598
+ORD-2159,2026-08-15,Priya Patel,Lipstick,Beauty,Pune,4,499,1996
+ORD-2413,2026-02-13,Harish Khan,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2377,2026-11-16,Neha Nair,Perfume,Beauty,Pune,5,1299,6495
+ORD-2222,2026-06-12,Lata Agarwal,Dinner Set,Home & Kitchen,Pune,4,2499,9996
+ORD-2474,2026-05-05,Vivek Kulkarni,Smartphone,Electronics,Pune,4,12999,51996
+ORD-2252,2026-02-14,Suresh Reddy,Dinner Set,Home & Kitchen,Pune,3,2499,7497
+ORD-2553,2026-05-01,Sanjay Saxena,Tea Powder 1kg,Grocery,Pune,1,459,459
+ORD-2062,2026-04-12,Vivek Pillai,Cooking Oil 5L,Grocery,Pune,5,899,4495
+ORD-2558,2026-07-05,Vivek Pillai,Face Cream,Beauty,Pune,3,399,1197
+ORD-2335,2026-09-05,Karan Desai,Lipstick,Beauty,Pune,4,499,1996
+ORD-2386,2026-09-18,Aarav Gupta,Formal Shirt,Clothing,Pune,3,1199,3597
+ORD-2332,2026-05-08,Vikram Kulkarni,Pressure Cooker,Home & Kitchen,Pune,5,1299,6495
+ORD-1385,2026-08-22,Nisha Rao,Smartphone,Electronics,Mumbai,3,12999,38997
+ORD-2207,2026-06-17,Isha Sharma,Cooking Oil 5L,Grocery,Pune,4,899,3596
+ORD-2400,2026-03-09,Sneha Sharma,Headphones,Electronics,Pune,2,1999,3998
+ORD-2199,2026-05-24,Harish Rao,Smartphone,Electronics,Pune,5,12999,64995
+ORD-2084,2026-07-14,Priya Rao,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-2107,2026-07-08,Amit Mehta,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2437,2026-09-19,Kavya Patel,Lipstick,Beauty,Pune,4,499,1996
+ORD-2011,2026-07-11,Vivek Reddy,Perfume,Beauty,Pune,1,1299,1299
+ORD-1487,2026-05-10,Manish Joshi,Shampoo 650ml,Beauty,Mumbai,3,349,1047
+ORD-2462,2026-09-04,Tanvi Bhatt,Smartwatch,Electronics,Pune,1,4999,4999
+ORD-1091,2026-03-23,Karan Iyer,Wheat Flour 10kg,Grocery,Mumbai,4,499,1996
+ORD-2395,2026-07-23,Lata Menon,Basmati Rice 5kg,Grocery,Pune,4,549,2196
+ORD-2123,2026-01-10,Suresh Gupta,Perfume,Beauty,Pune,4,1299,5196
+ORD-1280,2026-09-12,Rohan Menon,Dinner Set,Home & Kitchen,Mumbai,1,2499,2499
+ORD-9351,2026-05-12,Gaurav Chopra,Laptop,Electronics,Pune,5,54999,
+ORD-2205,2026-10-28,Aarav Chopra,Saree,Clothing,Pune,4,1999,7996
+ORD-2048,2026-01-11,Gaurav Menon,Shampoo 650ml,Beauty,Pune,3,349,1047
+ORD-2196,2026-03-22,Priya Singh,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2309,2026-08-25,Ritu Trivedi,Mixer Grinder,Electronics,Pune,4,3499,13996
+ORD-2281,2026-06-14,Suresh Kulkarni,Tea Powder 1kg,Grocery,Pune,3,459,1377
+ORD-2549,2026-01-13,Neha Desai,Lipstick,Beauty,Pune,1,499,499
+ORD-2381,2026-05-10,Amit Rao,T-Shirt,Clothing,Pune,1,499,499
+ORD-2029,2026-09-21,Ritu Saxena,Tablet,Electronics,Pune,3,18999,56997
+ORD-1570,2026-10-08,Aarav Menon,Smartphone,Electronics,Mumbai,2,12999,25998
+ORD-2536,2026-02-13,Ananya Mehta,Sugar 5kg,Grocery,Pune,1,249,249
+ORD-2145,2026-06-26,Nikhil Pillai,Tea Powder 1kg,Grocery,Pune,5,459,2295
+ORD-2330,2026-06-22,Kavya Singh,Dinner Set,Home & Kitchen,Pune,1,2499,2499
+ORD-2411,2026-02-16,Sneha Singh,Ceiling Fan,Home & Kitchen,Pune,1,1799,1799
+ORD-2025,2026-08-05,Suresh Nair,Face Cream,Beauty,Pune,1,399,399
+ORD-2442,2026-08-19,Nisha Kulkarni,Ceiling Fan,Home & Kitchen,Pune,5,1799,8995
+ORD-2109,2026-05-07,Ritu Bhatt,Face Cream,Beauty,Pune,1,399,399
+ORD-2067,2026-01-28,Divya Singh,Smartphone,Electronics,Pune,2,12999,25998
+ORD-2514,2026-02-28,Rahul Bhatt,Headphones,Electronics,Pune,2,1999,3998
+ORD-2409,2026-03-28,Ritu Joshi,Dinner Set,Home & Kitchen,Pune,2,2499,4998
+ORD-2465,2026-02-28,Ritu Desai,Face Cream,Beauty,Pune,1,399,399
+ORD-2376,2026-10-12,Vikram Saxena,Formal Shirt,Clothing,Pune,5,1199,5995
+ORD-2375,2026-05-14,Ritu Kulkarni,Smartwatch,Electronics,Pune,5,4999,24995
+ORD-2167,2026-03-21,Harish Pillai,Dinner Set,Home & Kitchen,Pune,5,2499,12495
+ORD-2232,2026-06-22,Amit Chopra,Cooking Oil 5L,Grocery,Pune,3,899,2697
+ORD-2319,2026-11-12,Vikram Iyer,Laptop,Electronics,Pune,2,54999,109998
+ORD-2336,2026-05-23,Vivek Menon,Shampoo 650ml,Beauty,Pune,2,349,698
+ORD-2023,2026-01-06,Lata Trivedi,Cotton Kurta,Clothing,Pune,4,999,3996
+ORD-2560,2026-02-07,Nisha Bhatt,Saree,Clothing,Pune,5,1999,9995
+ORD-2003,2026-07-03,Tanvi Pillai,Wheat Flour 10kg,Grocery,Pune,1,499,499
+ORD-1141,2026-09-16,Rahul Iyer,Bedsheet Set,Home & Kitchen,Mumbai,5,899,4495
+ORD-2305,2026-06-12,Harish Pillai,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-2138,2026-11-28,Amit Desai,Jeans,Clothing,Pune,4,1499,5996
+ORD-2490,2026-10-08,Rohan Gupta,Smartwatch,Electronics,Pune,5,4999,24995
+ORD-2322,2026-04-07,Isha Menon,Jeans,Clothing,Pune,5,1499,7495
+ORD-2233,2026-10-10,Rahul Desai,Pressure Cooker,Home & Kitchen,Pune,4,1299,5196
+ORD-2246,2026-08-18,Meera Iyer,Bedsheet Set,Home & Kitchen,Pune,3,899,2697
+ORD-2338,2026-02-06,Nikhil Desai,Tablet,Electronics,Pune,5,18999,94995
+ORD-2428,2026-10-13,Suresh Kulkarni,Laptop,Electronics,Pune,4,54999,219996
+ORD-2426,2026-05-02,Kavya Rao,Perfume,Beauty,Pune,2,1299,2598
+ORD-2551,2026-05-25,Manish Desai,T-Shirt,Clothing,Pune,4,499,1996
+ORD-2541,2026-10-11,Suresh Kulkarni,Lipstick,Beauty,Pune,4,499,1996
+ORD-2015,2026-11-03,Karan Bhatt,Saree,Clothing,Pune,5,1999,9995
+ORD-2520,2026-09-02,Pooja Menon,Smartphone,Electronics,Pune,4,12999,51996
+ORD-2166,2026-02-16,Tanvi Chopra,Sugar 5kg,Grocery,Pune,3,249,747
+ORD-2429,2026-07-18,Karan Nair,Ceiling Fan,Home & Kitchen,Pune,4,1799,7196
+ORD-2555,2026-04-26,Gaurav Joshi,Tea Powder 1kg,Grocery,Pune,5,459,2295
+ORD-2488,2026-05-27,Shreya Khan,Laptop,Electronics,Pune,1,54999,54999
+ORD-2476,2026-01-13,Vivek Chopra,Tablet,Electronics,Pune,2,18999,37998
+ORD-2303,2026-08-27,Vivek Trivedi,Saree,Clothing,Pune,2,1999,3998
+ORD-2192,2026-04-12,Rohan Saxena,Smartphone,Electronics,Pune,3,12999,38997
+ORD-2404,2026-02-13,Priya Iyer,Smartwatch,Electronics,Pune,1,4999,4999
+ORD-2125,2026-04-22,Suresh Gupta,Face Cream,Beauty,Pune,1,399,399
+ORD-2292,2026-11-14,Sneha Nair,Lipstick,Beauty,Pune,4,499,1996
+ORD-2027,2026-06-15,Arjun Gupta,Saree,Clothing,Pune,4,1999,7996
+ORD-2337,2026-11-19,Ananya Kulkarni,Sugar 5kg,Grocery,Pune,2,249,498
+ORD-2097,2026-07-14,Ritu Reddy,Lipstick,Beauty,Pune,5,499,2495
+ORD-2511,2026-04-20,Rahul Nair,Smartwatch,Electronics,Pune,2,4999,9998
+ORD-2253,2026-11-24,Isha Joshi,Lipstick,Beauty,Pune,3,499,1497
+ORD-2079,2026-01-01,Suresh Nair,Tea Powder 1kg,Grocery,Pune,5,459,2295
+ORD-2427,2026-06-04,Lata Mehta,Smartphone,Electronics,Pune,5,12999,64995
+ORD-2528,2026-02-13,Kavya Bhatt,Lipstick,Beauty,Pune,1,499,499
+ORD-2005,2026-07-18,Nikhil Joshi,Smartwatch,Electronics,Pune,5,4999,24995
+ORD-8351,2026-02-20,Karan Trivedi,Cotton Kurta,Clothing,Pune,0,999,0
+ORD-2280,2026-09-22,Neha Rao,Perfume,Beauty,Pune,2,1299,2598
+ORD-2521,2026-08-16,Meera Iyer,Ceiling Fan,Home & Kitchen,Pune,1,1799,1799
+ORD-2173,2026-05-06,Nisha Kulkarni,Tea Powder 1kg,Grocery,Pune,5,459,2295
+ORD-2185,2026-07-19,Kavya Saxena,T-Shirt,Clothing,Pune,5,499,2495
+ORD-2291,2026-09-14,Nisha Khan,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2209,2026-08-11,Kavya Gupta,Tablet,Electronics,Pune,2,18999,37998
+ORD-2096,2026-02-13,Tanvi Saxena,Shampoo 650ml,Beauty,Pune,2,349,698
+ORD-2358,2026-10-06,Sanjay Rao,Perfume,Beauty,Pune,5,1299,6495
+ORD-2127,2026-01-15,Vivek Kulkarni,Mixer Grinder,Electronics,Pune,2,3499,6998
+ORD-2152,2026-05-18,Isha Chopra,Basmati Rice 5kg,Grocery,Pune,5,549,2745
+ORD-2116,2026-06-17,Meera Nair,Lipstick,Beauty,Pune,1,499,499
+ORD-1582,2026-01-02,Sanjay Bhatt,T-Shirt,Clothing,Mumbai,1,499,499
+ORD-2469,2026-05-27,Arjun Nair,Bedsheet Set,Home & Kitchen,Pune,1,899,899
+ORD-2497,2026-08-23,Vikram Gupta,Lipstick,Beauty,Pune,4,499,1996
+ORD-2366,2026-03-02,Suresh Singh,Basmati Rice 5kg,Grocery,Pune,2,549,1098
+ORD-2453,2026-02-02,Ananya Bhatt,Mixer Grinder,Electronics,Pune,3,3499,10497
+ORD-2042,2026-01-28,Lata Desai,Lipstick,Beauty,Pune,4,499,1996
+ORD-2507,2026-04-24,Rahul Trivedi,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-2119,2026-04-25,Ritu Menon,T-Shirt,Clothing,Pune,3,499,1497
+ORD-1426,2026-06-01,Karan Trivedi,Face Cream,Beauty,Mumbai,2,399,798
+ORD-2479,2026-11-07,Ananya Rao,Smartwatch,Electronics,Pune,3,4999,14997
+ORD-2168,2026-03-19,Manish Nair,Laptop,Electronics,Pune,1,54999,54999
+ORD-1068,2026-02-25,Arjun Singh,Bedsheet Set,Home & Kitchen,Mumbai,3,899,2697
+ORD-2482,2026-01-24,Manish Reddy,Basmati Rice 5kg,Grocery,Pune,2,549,1098
+ORD-2037,2026-08-05,Nisha Joshi,Cooking Oil 5L,Grocery,Pune,1,899,899
+ORD-2188,2026-07-24,Vikram Khan,Formal Shirt,Clothing,Pune,3,1199,3597
+ORD-2236,2026-11-13,Arjun Bhatt,T-Shirt,Clothing,Pune,5,499,2495
+ORD-2056,2026-01-22,Sneha Sharma,Face Cream,Beauty,Pune,5,399,1995
+ORD-2153,2026-04-25,Manish Mehta,Cooking Oil 5L,Grocery,Pune,4,899,3596
+ORD-2194,2026-03-21,Neha Bhatt,Formal Shirt,Clothing,Pune,1,1199,1199
+ORD-2055,2026-11-09,Gaurav Rao,Cotton Kurta,Clothing,Pune,4,999,3996
+ORD-2451,2026-07-25,Sanjay Reddy,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2155,2026-10-22,Ananya Menon,Face Cream,Beauty,Pune,2,399,798
+ORD-2504,2026-11-02,Priya Singh,Dinner Set,Home & Kitchen,Pune,2,2499,4998
+ORD-2324,2026-03-02,Divya Gupta,Pressure Cooker,Home & Kitchen,Pune,3,1299,3897
+ORD-2169,2026-10-05,Priya Nair,Tea Powder 1kg,Grocery,Pune,1,459,459
+ORD-2447,2026-10-09,Arjun Joshi,T-Shirt,Clothing,Pune,2,499,998
+ORD-1568,2026-10-19,Vikram Trivedi,Face Cream,Beauty,Mumbai,3,399,1197
+ORD-2530,2026-03-11,Meera Rao,Tablet,Electronics,Pune,2,18999,37998
+ORD-2271,2026-09-26,Sneha Desai,Headphones,Electronics,Pune,2,1999,3998
+ORD-2270,2026-06-25,Suresh Patel,Mixer Grinder,Electronics,Pune,5,3499,17495
+ORD-2290,2026-04-17,Tanvi Reddy,Perfume,Beauty,Pune,2,1299,2598
+ORD-2441,2026-01-11,Isha Sharma,Lipstick,Beauty,Pune,5,499,2495
+ORD-2370,2026-10-12,Priya Iyer,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2288,2026-01-24,Rohan Mehta,Lipstick,Beauty,Pune,5,499,2495
+ORD-2512,2026-08-24,Karan Singh,Bedsheet Set,Home & Kitchen,Pune,2,899,1798
+ORD-2131,2026-02-25,Nisha Trivedi,Face Cream,Beauty,Pune,5,399,1995
+ORD-2046,2026-02-05,Ritu Pillai,Shampoo 650ml,Beauty,Pune,4,349,1396
+ORD-2321,2026-05-15,Neha Sharma,Headphones,Electronics,Pune,1,1999,1999
+ORD-2120,2026-11-12,Rahul Reddy,Pressure Cooker,Home & Kitchen,Pune,1,1299,1299
+ORD-1191,2026-02-08,Isha Desai,Saree,Clothing,Mumbai,1,1999,1999
+ORD-2146,2026-04-26,Meera Pillai,Basmati Rice 5kg,Grocery,Pune,3,549,1647
+ORD-2444,2026-01-21,Neha Trivedi,Formal Shirt,Clothing,Pune,3,1199,3597
+ORD-2544,2026-08-06,Ritu Nair,Cooking Oil 5L,Grocery,Pune,3,899,2697
+ORD-2325,2026-08-21,Aarav Iyer,Lipstick,Beauty,Pune,1,499,499
+ORD-2092,2026-04-23,Nikhil Khan,Dinner Set,Home & Kitchen,Pune,4,2499,9996
+ORD-1503,2026-02-28,Pooja Desai,Smartphone,Electronics,Mumbai,3,12999,38997
+ORD-2480,2026-05-23,Sanjay Khan,Smartwatch,Electronics,Pune,2,4999,9998
+ORD-2348,2026-07-20,Nisha Trivedi,Perfume,Beauty,Pune,3,1299,3897
+ORD-2505,2026-05-11,Ritu Bhatt,Jeans,Clothing,Pune,4,1499,5996
+ORD-2516,2026-09-28,Meera Iyer,Shampoo 650ml,Beauty,Pune,5,349,1745
+ORD-2174,2026-07-13,Vikram Khan,Pressure Cooker,Home & Kitchen,Pune,2,1299,2598
+ORD-2267,2026-06-01,Ananya Joshi,Laptop,Electronics,Pune,4,54999,219996
+ORD-2184,2026-03-14,Suresh Trivedi,Bedsheet Set,Home & Kitchen,Pune,1,899,899
+ORD-2043,2026-07-19,Rahul Desai,Wheat Flour 10kg,Grocery,Pune,3,499,1497
+ORD-1538,2026-06-01,Gaurav Agarwal,Lipstick,Beauty,Mumbai,1,499,499
+ORD-2136,2026-03-04,Priya Sharma,Tablet,Electronics,Pune,5,18999,94995
+ORD-2380,2026-11-07,Aarav Gupta,T-Shirt,Clothing,Pune,5,499,2495
+ORD-2405,2026-10-19,Suresh Bhatt,Ceiling Fan,Home & Kitchen,Pune,2,1799,3598
+ORD-2310,2026-07-10,Shreya Agarwal,Face Cream,Beauty,Pune,2,399,798
+ORD-2391,2026-09-10,Ananya Khan,Bedsheet Set,Home & Kitchen,Pune,2,899,1798
+ORD-2517,2026-10-16,Harish Bhatt,Ceiling Fan,Home & Kitchen,Pune,2,1799,3598
+ORD-2260,2026-01-09,Gaurav Agarwal,Cotton Kurta,Clothing,Pune,2,999,1998
+ORD-2006,2026-10-19,Amit Pillai,Perfume,Beauty,Pune,1,1299,1299
+ORD-2047,2026-08-13,Aarav Patel,Ceiling Fan,Home & Kitchen,Pune,4,1799,7196
+ORD-2363,2026-08-08,Karan Trivedi,Face Cream,Beauty,Pune,5,399,1995
+ORD-2483,2026-09-21,Divya Chopra,Ceiling Fan,Home & Kitchen,Pune,1,1799,1799
+ORD-2241,2026-03-03,Suresh Agarwal,Headphones,Electronics,Pune,5,1999,9995
+ORD-2341,2026-10-20,Meera Saxena,Lipstick,Beauty,Pune,5,499,2495
+ORD-2054,2026-10-17,Ananya Khan,Wheat Flour 10kg,Grocery,Pune,1,499,499
+ORD-2061,2026-02-16,Karan Saxena,Headphones,Electronics,Pune,1,1999,1999
+ORD-1311,2026-07-17,Lata Patel,Shampoo 650ml,Beauty,Mumbai,2,349,698
+ORD-2098,2026-05-15,Shreya Desai,Saree,Clothing,Pune,3,1999,5997
+ORD-2075,2026-08-16,Sneha Pillai,Mixer Grinder,Electronics,Pune,2,3499,6998
+ORD-2263,2026-08-24,Gaurav Khan,Basmati Rice 5kg,Grocery,Pune,2,549,1098
+ORD-2434,2026-03-15,Amit Pillai,Perfume,Beauty,Pune,5,1299,6495
+ORD-2393,2026-06-16,Nisha Menon,Dinner Set,Home & Kitchen,Pune,2,2499,4998
+ORD-2218,2026-08-11,Vivek Sharma,Mixer Grinder,Electronics,Pune,5,3499,17495
