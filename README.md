@@ -38,3 +38,4 @@ grow together instead of one racing ahead of the other.
 | 10 | [CTEs in Detail: Monthly Profitability](day-10-ctes-monthly-profitability/) ✅ | CTE chains (cleaned → monthly → ranked), SQL RANK / LAG, pandas rank / shift |
 | 11 | [Subqueries: Classic Interview Questions](day-11-subqueries-employees/) ✅ | Scalar & correlated subqueries, MAX-in-MAX, HAVING subquery, NOT EXISTS |
 | 12 | [UNION and Duplicates: Two City Sales Files](day-12-union-duplicates-city-sales/) ✅ | UNION vs UNION ALL, dedupe on order_id, ROW_NUMBER / PARTITION BY |
+| 13 | [EDA: Exploring 5,000 Sales Orders](day-13-eda-sales-exploration/) ✅ | describe / missing values / outliers (mean + 3σ), correlation, SQLite median & std tricks |
