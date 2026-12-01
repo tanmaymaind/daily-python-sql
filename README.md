@@ -39,3 +39,4 @@ grow together instead of one racing ahead of the other.
 | 11 | [Subqueries: Classic Interview Questions](day-11-subqueries-employees/) ✅ | Scalar & correlated subqueries, MAX-in-MAX, HAVING subquery, NOT EXISTS |
 | 12 | [UNION and Duplicates: Two City Sales Files](day-12-union-duplicates-city-sales/) ✅ | UNION vs UNION ALL, dedupe on order_id, ROW_NUMBER / PARTITION BY |
 | 13 | [EDA: Exploring 5,000 Sales Orders](day-13-eda-sales-exploration/) ✅ | describe / missing values / outliers (mean + 3σ), correlation, SQLite median & std tricks |
+| 14 | [Data Visualisation: One Bar, One Line, One Scatter, One Histogram](day-14-data-visualisation/) ✅ | bar / line / scatter / histogram, when to use which chart, matplotlib SVG, paise-exact median |
