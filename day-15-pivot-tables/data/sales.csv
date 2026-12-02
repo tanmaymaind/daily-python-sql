@@ -1,0 +1,1231 @@
+order_id,date,region,city,category,product,qty,unit_price
+1,2026-04-01,West,Mumbai,Accessories,boAt Earbuds,3,1299
+2,2026-02-11,West,Nashik,Mobile,iPhone 15,1,79900
+3,2026-05-12,South,Hyderabad,Laptop,Dell Inspiron 14,2,62990
+4,2026-05-24,West,Mumbai,Laptop,Dell Inspiron 14,1,62990
+5,2026-07-16,South,Chennai,Mobile,Vivo V30,2,33999
+6,2026-10-11,West,Pune,Accessories,Logitech Mouse,8,895
+7,2026-08-27,East,Guwahati,Laptop,MacBook Air M3,1,99900
+8,2026-10-26,West,Mumbai,Mobile,Vivo V30,1,33999
+9,2026-08-05,East,Guwahati,Mobile,iPhone 15,3,79900
+10,2026-08-24,West,Mumbai,Laptop,HP 15s,1,54990
+11,2026-03-18,South,Chennai,Laptop,ASUS Vivobook 15,1,58990
+12,2026-05-06,South,Chennai,Mobile,Samsung Galaxy A55,2,32999
+13,2026-08-26,South,Chennai,Laptop,MacBook Air M3,2,99900
+14,2026-11-16,West,Pune,Accessories,Noise Smartwatch,2,2499
+15,2026-02-10,North,Jaipur,Mobile,iPhone 15,3,79900
+16,2026-03-27,West,Mumbai,Laptop,HP 15s,2,54990
+17,2026-09-02,South,Hyderabad,Accessories,Samsung Charger,1,1499
+18,2026-10-15,South,Bengaluru,Accessories,Samsung Charger,4,1499
+19,2026-01-02,East,Guwahati,Mobile,Redmi Note 13,3,15999
+20,2026-01-20,North,Lucknow,Laptop,MacBook Air M3,2,99900
+21,2026-09-27,East,Patna,Accessories,Samsung Charger,5,1499
+22,2026-10-13,West,Pune,Laptop,HP 15s,2,54990
+23,2026-08-17,South,Bengaluru,Mobile,iPhone 15,1,79900
+24,2026-08-11,North,Jaipur,Mobile,Vivo V30,2,33999
+25,2026-01-28,West,Nashik,Laptop,Lenovo IdeaPad Slim 3,2,47990
+26,2026-07-11,West,Nashik,Accessories,boAt Earbuds,10,1299
+27,2026-08-24,West,Pune,Mobile,iPhone 15,2,79900
+28,2026-02-13,South,Hyderabad,Accessories,Samsung Charger,10,1499
+29,2026-11-15,South,Bengaluru,Mobile,Samsung Galaxy A55,3,32999
+30,2026-09-20,West,Nashik,Mobile,Vivo V30,3,33999
+31,2026-09-21,East,Patna,Laptop,MacBook Air M3,1,99900
+32,2026-08-19,South,Hyderabad,Mobile,Vivo V30,3,33999
+33,2026-10-19,West,Nashik,Home Appliances,Samsung Microwave,4,12490
+34,2026-03-25,East,Patna,Mobile,iPhone 15,2,79900
+35,2026-10-26,North,Jaipur,Mobile,Redmi Note 13,2,15999
+36,2026-11-03,West,Mumbai,Mobile,iPhone 15,1,79900
+37,2026-06-06,East,Patna,Accessories,Noise Smartwatch,4,2499
+38,2026-07-24,South,Bengaluru,Laptop,MacBook Air M3,1,99900
+39,2026-09-06,West,Pune,Home Appliances,LG Washing Machine,2,24990
+40,2026-07-03,South,Chennai,Laptop,MacBook Air M3,1,99900
+41,2026-08-11,North,Jaipur,Laptop,Lenovo IdeaPad Slim 3,1,47990
+42,2026-10-01,North,Lucknow,Mobile,Redmi Note 13,3,15999
+43,2026-06-15,South,Hyderabad,Laptop,MacBook Air M3,1,99900
+44,2026-08-13,South,Hyderabad,Mobile,OnePlus Nord 4,2,29999
+45,2026-11-11,East,Guwahati,Accessories,boAt Earbuds,0,1299
+46,2026-09-03,North,Jaipur,Laptop,ASUS Vivobook 15,2,58990
+47,2026-07-22,West,Mumbai,Mobile,Vivo V30,3,33999
+48,2026-08-09,West,Nashik,Laptop,Dell Inspiron 14,2,62990
+49,2026-04-09,West,Pune,Laptop,HP 15s,2,54990
+50,2026-08-22,West,Nashik,Mobile,iPhone 15,0,79900
+51,2026-02-21,South,Bengaluru,Mobile,OnePlus Nord 4,3,29999
+52,2026-10-10,North,Delhi,Laptop,MacBook Air M3,1,99900
+53,2026-08-25,North,Lucknow,Accessories,Samsung Charger,7,1499
+54,2026-07-11,West,Pune,Laptop,Dell Inspiron 14,2,62990
+55,2026-04-22,East,Patna,Mobile,Samsung Galaxy A55,2,32999
+56,2026-09-23,East,Kolkata,Accessories,boAt Earbuds,3,1299
+57,2026-05-16,North,Jaipur,Mobile,Samsung Galaxy A55,2,32999
+58,2026-09-21,West,Mumbai,Accessories,Logitech Mouse,3,895
+59,2026-11-26,East,Kolkata,Accessories,HP Backpack,10,1799
+60,2026-01-09,East,Patna,Accessories,boAt Earbuds,10,1299
+61,2026-07-11,East,Kolkata,Mobile,Redmi Note 13,2,15999
+62,2026-06-12,South,Chennai,Accessories,HP Backpack,6,1799
+63,2026-08-24,North,Lucknow,Accessories,Samsung Charger,1,1499
+64,2026-02-22,South,Hyderabad,Mobile,OnePlus Nord 4,3,29999
+65,2026-10-03,West,Pune,Mobile,Redmi Note 13,1,15999
+66,2026-06-05,West,Nashik,Laptop,ASUS Vivobook 15,2,58990
+67,2026-01-12,West,Nashik,Laptop,HP 15s,1,54990
+68,2026-08-17,South,Chennai,Accessories,HP Backpack,1,1799
+69,2026-08-08,West,Mumbai,Mobile,Vivo V30,2,33999
+70,2026-04-26,East,Kolkata,Home Appliances,Voltas AC 1.5T,4,32990
+71,2026-11-26,East,Kolkata,Home Appliances,Philips Air Fryer,3,7995
+72,2026-07-28,South,Bengaluru,Mobile,Vivo V30,1,33999
+73,2026-03-17,South,Chennai,Laptop,HP 15s,2,54990
+74,2026-07-10,West,Mumbai,Mobile,OnePlus Nord 4,1,29999
+75,2026-04-22,South,Bengaluru,Accessories,HP Backpack,7,1799
+76,2026-03-06,East,Kolkata,Home Appliances,Philips Air Fryer,3,7995
+77,2026-11-06,West,Mumbai,Mobile,iPhone 15,2,79900
+78,2026-03-19,North,Delhi,Accessories,Logitech Mouse,7,895
+79,2026-09-21,South,Bengaluru,Home Appliances,Bajaj Mixer Grinder,2,3499
+80,2026-08-11,East,Kolkata,Laptop,MacBook Air M3,1,99900
+81,2026-01-24,South,Bengaluru,Accessories,Logitech Mouse,9,895
+82,2026-06-20,South,Chennai,Mobile,OnePlus Nord 4,3,29999
+83,2026-06-15,South,Bengaluru,Home Appliances,Voltas AC 1.5T,4,32990
+84,2026-02-05,South,Chennai,Home Appliances,Samsung Microwave,4,12490
+85,2026-02-04,North,Lucknow,Accessories,Noise Smartwatch,10,2499
+86,2026-02-14,West,Mumbai,Laptop,Lenovo IdeaPad Slim 3,2,47990
+87,2026-04-14,North,Delhi,Mobile,OnePlus Nord 4,3,29999
+88,2026-01-05,South,Hyderabad,Laptop,HP 15s,1,54990
+89,2026-09-14,West,Mumbai,Accessories,Logitech Mouse,3,895
+90,2026-02-23,East,Patna,Home Appliances,LG Washing Machine,1,24990
+91,2026-08-10,West,Pune,Mobile,Redmi Note 13,1,15999
+92,2026-08-27,North,Lucknow,Laptop,Dell Inspiron 14,2,62990
+93,2026-05-13,South,Hyderabad,Mobile,Redmi Note 13,1,15999
+94,2026-09-06,North,Lucknow,Accessories,Samsung Charger,5,1499
+95,2026-06-13,North,Jaipur,Laptop,Lenovo IdeaPad Slim 3,1,47990
+96,2026-02-01,East,Kolkata,Laptop,Dell Inspiron 14,2,62990
+97,2026-09-08,West,Mumbai,Laptop,HP 15s,2,54990
+98,2026-03-24,East,Patna,Mobile,Redmi Note 13,1,15999
+99,2026-04-28,West,Mumbai,Home Appliances,LG Washing Machine,3,24990
+100,2026-09-02,North,Delhi,Home Appliances,Samsung Microwave,2,12490
+101,2026-02-20,West,Nashik,Accessories,boAt Earbuds,3,1299
+102,2026-05-05,North,Delhi,Home Appliances,Voltas AC 1.5T,4,32990
+103,2026-06-19,South,Bengaluru,Mobile,Vivo V30,1,33999
+104,2026-01-18,East,Guwahati,Home Appliances,Bajaj Mixer Grinder,2,3499
+105,2026-09-19,North,Delhi,Mobile,Vivo V30,2,33999
+106,2026-02-13,West,Nashik,Mobile,iPhone 15,3,79900
+107,2026-03-28,West,Mumbai,Mobile,Vivo V30,3,33999
+108,2026-10-21,North,Jaipur,Home Appliances,LG Washing Machine,2,24990
+109,2026-11-28,East,Kolkata,Laptop,Lenovo IdeaPad Slim 3,1,47990
+110,2026-09-19,West,Pune,Mobile,Samsung Galaxy A55,2,32999
+111,2026-08-08,East,Guwahati,Accessories,boAt Earbuds,10,1299
+112,2026-07-05,East,Patna,Laptop,Lenovo IdeaPad Slim 3,1,47990
+113,2026-05-20,North,Jaipur,Accessories,boAt Earbuds,5,1299
+114,2026-08-12,South,Hyderabad,Mobile,OnePlus Nord 4,2,29999
+115,2026-08-22,North,Lucknow,Accessories,HP Backpack,8,1799
+116,2026-10-15,North,Delhi,Home Appliances,Voltas AC 1.5T,3,32990
+117,2026-02-12,North,Jaipur,Laptop,ASUS Vivobook 15,2,58990
+118,2026-11-20,North,Jaipur,Laptop,Dell Inspiron 14,1,62990
+119,2026-07-12,South,Hyderabad,Mobile,Samsung Galaxy A55,1,32999
+120,2026-09-21,East,Kolkata,Laptop,Lenovo IdeaPad Slim 3,2,47990
+121,2026-06-08,South,Hyderabad,Laptop,Lenovo IdeaPad Slim 3,2,47990
+122,2026-10-11,North,Delhi,Home Appliances,Voltas AC 1.5T,2,32990
+123,2026-09-16,South,Chennai,Laptop,HP 15s,1,54990
+124,2026-11-24,West,Pune,Home Appliances,LG Washing Machine,3,24990
+125,2026-04-05,East,Kolkata,Laptop,HP 15s,1,54990
+126,2026-11-28,North,Jaipur,Mobile,Vivo V30,1,33999
+127,2026-03-27,South,Chennai,Accessories,HP Backpack,2,1799
+128,2026-01-13,West,Pune,Mobile,Redmi Note 13,3,15999
+129,2026-08-27,North,,Mobile,Redmi Note 13,1,15999
+130,2026-09-15,South,Bengaluru,Mobile,OnePlus Nord 4,3,29999
+131,2026-05-17,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+132,2026-10-03,North,Delhi,Mobile,Redmi Note 13,2,15999
+133,2026-01-09,East,Guwahati,Mobile,Redmi Note 13,3,15999
+134,2026-08-25,West,Nashik,Home Appliances,Bajaj Mixer Grinder,3,3499
+135,2026-06-19,West,Mumbai,Accessories,Logitech Mouse,3,895
+136,2026-04-21,West,Pune,Accessories,Noise Smartwatch,4,2499
+137,2026-10-23,West,Pune,Laptop,MacBook Air M3,2,99900
+138,2026-08-17,East,Guwahati,Accessories,boAt Earbuds,7,1299
+139,2026-05-04,East,Patna,Laptop,HP 15s,2,54990
+140,2026-07-19,North,Lucknow,Laptop,Lenovo IdeaPad Slim 3,1,47990
+141,2026-07-28,West,Mumbai,Mobile,iPhone 15,2,79900
+142,2026-04-09,North,Lucknow,Mobile,OnePlus Nord 4,2,29999
+143,2026-01-15,East,Kolkata,Home Appliances,Philips Air Fryer,1,7995
+144,2026-01-06,East,Patna,Mobile,OnePlus Nord 4,-1,29999
+145,2026-02-18,West,Mumbai,Laptop,MacBook Air M3,1,99900
+146,2026-04-26,South,Hyderabad,Laptop,HP 15s,2,54990
+147,2026-04-25,South,Hyderabad,Mobile,Redmi Note 13,2,15999
+148,2026-04-14,North,Delhi,Mobile,Redmi Note 13,3,15999
+149,2026-04-18,West,Mumbai,Mobile,OnePlus Nord 4,3,29999
+150,2026-09-05,North,Lucknow,Mobile,Vivo V30,2,33999
+151,2026-05-10,West,Mumbai,Laptop,HP 15s,1,54990
+152,2026-08-11,South,Bengaluru,Accessories,boAt Earbuds,2,1299
+153,2026-09-17,West,Pune,Accessories,HP Backpack,6,1799
+154,2026-04-06,West,Mumbai,Accessories,Samsung Charger,10,1499
+155,2026-02-08,South,Chennai,Accessories,HP Backpack,8,1799
+156,2026-04-28,West,Pune,Laptop,ASUS Vivobook 15,1,58990
+157,2026-06-20,East,Patna,Mobile,Vivo V30,1,33999
+158,2026-08-18,South,Bengaluru,Accessories,Samsung Charger,10,1499
+159,2026-08-04,West,Nashik,Laptop,ASUS Vivobook 15,2,
+160,2026-02-11,South,Chennai,Mobile,Vivo V30,2,33999
+161,2026-01-27,North,Jaipur,Laptop,HP 15s,1,54990
+162,2026-09-06,South,Bengaluru,Laptop,Dell Inspiron 14,2,62990
+163,2026-08-12,West,Nashik,Mobile,Redmi Note 13,1,15999
+164,2026-01-05,South,Bengaluru,Accessories,Samsung Charger,5,1499
+165,2026-03-12,East,Guwahati,Home Appliances,Voltas AC 1.5T,3,32990
+166,2026-04-13,East,Kolkata,Laptop,Dell Inspiron 14,1,62990
+167,2026-10-23,West,Pune,Laptop,HP 15s,1,54990
+168,2026-02-14,West,Mumbai,Accessories,Logitech Mouse,6,895
+169,2026-03-09,West,Nashik,Accessories,Logitech Mouse,8,895
+170,2026-05-09,West,Mumbai,Home Appliances,Samsung Microwave,1,12490
+171,2026-07-14,East,Kolkata,Accessories,Logitech Mouse,10,895
+172,2026-06-09,North,Delhi,Laptop,Lenovo IdeaPad Slim 3,1,47990
+173,2026-03-06,West,Nashik,Mobile,Vivo V30,2,
+174,2026-01-09,North,,Mobile,Samsung Galaxy A55,3,32999
+175,2026-02-11,East,Guwahati,Mobile,Samsung Galaxy A55,3,32999
+176,2026-02-16,West,Nashik,Laptop,ASUS Vivobook 15,2,58990
+177,2026-01-25,South,Hyderabad,Laptop,MacBook Air M3,1,99900
+178,2026-09-19,West,Pune,Mobile,iPhone 15,1,79900
+179,2026-08-20,South,Chennai,Accessories,Noise Smartwatch,0,2499
+180,2026-02-07,North,Lucknow,Accessories,Logitech Mouse,7,895
+181,2026-09-07,East,Patna,Mobile,Samsung Galaxy A55,1,32999
+182,2026-11-27,West,Nashik,Home Appliances,Bajaj Mixer Grinder,4,3499
+183,2026-05-05,West,Pune,Laptop,ASUS Vivobook 15,1,58990
+184,2026-04-05,West,,Mobile,iPhone 15,1,79900
+185,2026-08-22,West,Mumbai,Mobile,OnePlus Nord 4,2,29999
+186,2026-05-10,West,Pune,Mobile,Redmi Note 13,3,15999
+187,2026-11-11,West,Nashik,Laptop,HP 15s,1,54990
+188,2026-10-26,South,Chennai,Mobile,OnePlus Nord 4,2,29999
+189,2026-03-19,North,Delhi,Laptop,HP 15s,1,54990
+190,2026-02-04,South,Chennai,Mobile,OnePlus Nord 4,2,29999
+191,2026-04-04,South,Bengaluru,Mobile,Redmi Note 13,2,15999
+192,2026-02-20,North,Delhi,Mobile,iPhone 15,3,79900
+193,2026-01-06,North,Lucknow,Accessories,Samsung Charger,-1,
+194,2026-11-12,North,Delhi,Accessories,Samsung Charger,3,1499
+195,2026-08-28,North,Jaipur,Mobile,OnePlus Nord 4,3,29999
+196,2026-09-07,East,Patna,Home Appliances,Bajaj Mixer Grinder,4,3499
+197,2026-08-25,East,Guwahati,Mobile,Redmi Note 13,1,15999
+198,2026-10-19,South,Hyderabad,Mobile,iPhone 15,3,79900
+199,2026-10-24,West,Pune,Accessories,HP Backpack,7,1799
+200,2026-08-08,North,Lucknow,Mobile,OnePlus Nord 4,0,29999
+201,2026-08-09,West,Nashik,Home Appliances,LG Washing Machine,2,24990
+202,2026-04-20,West,Nashik,Accessories,Noise Smartwatch,5,2499
+203,2026-07-21,East,Kolkata,Home Appliances,Samsung Microwave,1,
+204,2026-09-09,South,Bengaluru,Home Appliances,Samsung Microwave,3,12490
+205,2026-10-06,South,Bengaluru,Home Appliances,Samsung Microwave,1,12490
+206,2026-05-17,South,Chennai,Accessories,Logitech Mouse,4,895
+207,2026-10-20,West,Nashik,Laptop,ASUS Vivobook 15,1,58990
+208,2026-04-11,East,Patna,Mobile,OnePlus Nord 4,3,29999
+209,2026-04-09,West,Pune,Mobile,iPhone 15,2,79900
+210,2026-11-20,West,Nashik,Mobile,Redmi Note 13,1,15999
+211,2026-09-09,North,Lucknow,Laptop,Lenovo IdeaPad Slim 3,2,47990
+212,2026-02-16,North,Jaipur,Laptop,ASUS Vivobook 15,1,58990
+213,2026-03-10,West,,Mobile,iPhone 15,1,79900
+214,2026-08-03,West,Pune,Laptop,MacBook Air M3,1,99900
+215,2026-01-14,West,Mumbai,Mobile,Samsung Galaxy A55,1,32999
+216,2026-06-02,East,Patna,Home Appliances,LG Washing Machine,4,24990
+217,2026-07-04,South,Chennai,Laptop,MacBook Air M3,1,99900
+218,2026-04-27,South,Chennai,Accessories,Logitech Mouse,6,895
+219,2026-04-03,South,Chennai,Accessories,Logitech Mouse,2,895
+220,2026-05-13,West,Pune,Mobile,Vivo V30,1,33999
+221,2026-11-08,South,Hyderabad,Accessories,Logitech Mouse,4,895
+222,2026-07-03,West,Nashik,Accessories,Logitech Mouse,1,895
+223,2026-06-09,South,Chennai,Laptop,HP 15s,1,54990
+224,2026-08-23,South,Bengaluru,Mobile,iPhone 15,1,79900
+225,2026-08-25,East,Guwahati,Accessories,Samsung Charger,10,1499
+226,2026-09-09,North,Jaipur,Mobile,OnePlus Nord 4,2,29999
+227,2026-02-14,West,Pune,Laptop,ASUS Vivobook 15,1,58990
+228,2026-04-23,West,Pune,Mobile,OnePlus Nord 4,1,29999
+229,2026-09-13,North,Jaipur,Mobile,Redmi Note 13,1,15999
+230,2026-01-05,South,Chennai,Mobile,iPhone 15,3,79900
+231,2026-06-11,South,Hyderabad,Laptop,Dell Inspiron 14,2,62990
+232,2026-07-07,West,Mumbai,Laptop,HP 15s,1,54990
+233,2026-07-27,North,Jaipur,Accessories,Samsung Charger,10,1499
+234,2026-09-19,North,Delhi,Home Appliances,Samsung Microwave,1,12490
+235,2026-07-27,East,Guwahati,Laptop,HP 15s,2,54990
+236,2026-02-25,North,Delhi,Laptop,HP 15s,0,54990
+237,2026-01-01,North,Jaipur,Mobile,Vivo V30,2,33999
+238,2026-02-13,North,,Mobile,Samsung Galaxy A55,3,32999
+239,2026-10-04,West,Mumbai,Mobile,iPhone 15,1,79900
+240,2026-07-27,East,Patna,Home Appliances,Samsung Microwave,3,12490
+241,2026-07-18,East,Kolkata,Accessories,HP Backpack,5,1799
+242,2026-05-14,North,Jaipur,Mobile,Redmi Note 13,1,15999
+243,2026-01-06,West,Mumbai,Accessories,HP Backpack,10,1799
+244,2026-08-05,East,Guwahati,Mobile,Samsung Galaxy A55,2,32999
+245,2026-07-22,North,Delhi,Laptop,ASUS Vivobook 15,1,
+246,2026-03-16,North,Jaipur,Mobile,OnePlus Nord 4,2,29999
+247,2026-07-16,South,Chennai,Accessories,boAt Earbuds,8,1299
+248,2026-08-14,West,Mumbai,Mobile,iPhone 15,2,79900
+249,2026-02-20,East,Patna,Mobile,Samsung Galaxy A55,3,32999
+250,2026-01-10,West,Pune,Accessories,Samsung Charger,7,1499
+251,2026-08-18,North,Jaipur,Accessories,HP Backpack,4,1799
+252,2026-09-22,East,Kolkata,Accessories,Noise Smartwatch,7,2499
+253,2026-10-06,North,Delhi,Laptop,Lenovo IdeaPad Slim 3,1,47990
+254,2026-07-28,West,Nashik,Laptop,ASUS Vivobook 15,1,58990
+255,2026-07-13,West,Nashik,Accessories,Noise Smartwatch,7,2499
+256,2026-02-27,South,Bengaluru,Laptop,ASUS Vivobook 15,2,58990
+257,2026-03-11,West,Pune,Accessories,Samsung Charger,7,1499
+258,2026-09-06,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+259,2026-05-16,East,Patna,Accessories,Noise Smartwatch,0,2499
+260,2026-09-07,West,Mumbai,Home Appliances,Samsung Microwave,1,12490
+261,2026-09-24,North,Jaipur,Mobile,Redmi Note 13,2,15999
+262,2026-04-24,West,Pune,Mobile,Redmi Note 13,2,15999
+263,2026-03-21,South,Chennai,Mobile,OnePlus Nord 4,1,29999
+264,2026-03-05,West,Mumbai,Mobile,Redmi Note 13,2,15999
+265,2026-01-16,North,Lucknow,Laptop,HP 15s,1,54990
+266,2026-02-27,North,Jaipur,Laptop,MacBook Air M3,1,99900
+267,2026-06-18,South,Chennai,Home Appliances,LG Washing Machine,2,24990
+268,2026-08-26,West,Nashik,Home Appliances,Voltas AC 1.5T,2,32990
+269,2026-11-13,West,Nashik,Laptop,HP 15s,2,54990
+270,2026-03-17,East,Guwahati,Accessories,Noise Smartwatch,10,2499
+271,2026-01-21,South,,Accessories,Logitech Mouse,4,895
+272,2026-09-14,North,Jaipur,Laptop,MacBook Air M3,1,99900
+273,2026-10-01,South,Bengaluru,Laptop,Lenovo IdeaPad Slim 3,1,47990
+274,2026-08-22,North,Lucknow,Laptop,ASUS Vivobook 15,2,58990
+275,2026-11-19,East,Guwahati,Accessories,Logitech Mouse,9,895
+276,2026-10-02,North,Delhi,Mobile,iPhone 15,2,79900
+277,2026-11-14,South,Bengaluru,Laptop,ASUS Vivobook 15,1,58990
+278,2026-06-12,West,Mumbai,Laptop,MacBook Air M3,2,99900
+279,2026-11-02,South,Chennai,Mobile,OnePlus Nord 4,2,29999
+280,2026-03-11,West,Mumbai,Mobile,Vivo V30,3,33999
+281,2026-08-09,North,Delhi,Home Appliances,LG Washing Machine,2,24990
+282,2026-06-05,East,Patna,Laptop,HP 15s,2,54990
+283,2026-01-01,South,Hyderabad,Laptop,Dell Inspiron 14,1,62990
+284,2026-01-18,North,Delhi,Accessories,Samsung Charger,9,1499
+285,2026-02-14,South,Bengaluru,Mobile,Samsung Galaxy A55,1,32999
+286,2026-02-26,North,Delhi,Home Appliances,Samsung Microwave,3,12490
+287,2026-08-05,East,Patna,Laptop,HP 15s,2,54990
+288,2026-03-06,West,Mumbai,Mobile,OnePlus Nord 4,2,29999
+289,2026-08-22,West,Mumbai,Accessories,HP Backpack,6,1799
+290,2026-01-13,West,Pune,Laptop,ASUS Vivobook 15,1,58990
+291,2026-03-02,South,Chennai,Mobile,Samsung Galaxy A55,2,32999
+292,2026-10-13,South,Bengaluru,Home Appliances,Voltas AC 1.5T,4,32990
+293,2026-08-09,West,Nashik,Accessories,HP Backpack,8,1799
+294,2026-03-17,West,Mumbai,Mobile,Vivo V30,2,33999
+295,2026-04-21,East,Patna,Mobile,Samsung Galaxy A55,1,32999
+296,2026-09-24,West,Nashik,Accessories,Logitech Mouse,1,895
+297,2026-06-18,West,Nashik,Accessories,HP Backpack,9,1799
+298,2026-03-04,North,Lucknow,Laptop,HP 15s,1,54990
+299,2026-07-18,West,Nashik,Home Appliances,Philips Air Fryer,2,7995
+300,2026-02-23,West,Pune,Laptop,MacBook Air M3,2,99900
+301,2026-11-24,North,Jaipur,Laptop,HP 15s,1,54990
+302,2026-04-05,South,Hyderabad,Home Appliances,Voltas AC 1.5T,2,32990
+303,2026-09-09,North,Jaipur,Mobile,OnePlus Nord 4,1,29999
+304,2026-07-04,South,Bengaluru,Accessories,Noise Smartwatch,5,2499
+305,2026-04-27,West,Mumbai,Mobile,Samsung Galaxy A55,3,32999
+306,2026-06-06,East,Patna,Mobile,Redmi Note 13,3,15999
+307,2026-01-11,West,Nashik,Mobile,OnePlus Nord 4,1,29999
+308,2026-05-25,North,Delhi,Mobile,iPhone 15,1,79900
+309,2026-09-18,South,Hyderabad,Accessories,Samsung Charger,10,1499
+310,2026-06-07,South,Chennai,Accessories,HP Backpack,7,1799
+311,2026-03-09,West,Pune,Accessories,HP Backpack,1,1799
+312,2026-07-19,North,Delhi,Mobile,iPhone 15,2,79900
+313,2026-08-10,North,Jaipur,Accessories,Noise Smartwatch,5,2499
+314,2026-05-23,West,Mumbai,Laptop,Dell Inspiron 14,2,62990
+315,2026-05-06,East,Patna,Home Appliances,Bajaj Mixer Grinder,4,3499
+316,2026-06-08,West,Mumbai,Mobile,Samsung Galaxy A55,1,
+317,2026-03-16,North,Lucknow,Accessories,boAt Earbuds,6,1299
+318,2026-10-10,East,Patna,Mobile,OnePlus Nord 4,3,29999
+319,2026-08-13,South,Hyderabad,Laptop,ASUS Vivobook 15,2,58990
+320,2026-11-19,West,Pune,Mobile,Samsung Galaxy A55,1,32999
+321,2026-11-05,South,,Mobile,Samsung Galaxy A55,3,32999
+322,2026-10-03,East,Kolkata,Home Appliances,Voltas AC 1.5T,3,32990
+323,2026-10-12,West,Pune,Laptop,HP 15s,2,54990
+324,2026-03-23,West,Mumbai,Accessories,Noise Smartwatch,4,2499
+325,2026-08-15,North,Jaipur,Laptop,Lenovo IdeaPad Slim 3,1,47990
+326,2026-09-23,North,Jaipur,Accessories,Logitech Mouse,1,895
+327,2026-05-02,North,Delhi,Accessories,HP Backpack,6,1799
+328,2026-08-17,South,Bengaluru,Mobile,Samsung Galaxy A55,1,32999
+329,2026-03-23,East,Guwahati,Accessories,Noise Smartwatch,10,
+330,2026-07-26,South,Chennai,Mobile,OnePlus Nord 4,1,29999
+331,2026-04-25,West,Pune,Mobile,Redmi Note 13,3,15999
+332,2026-07-13,North,Lucknow,Accessories,boAt Earbuds,2,1299
+333,2026-06-17,West,Pune,Laptop,ASUS Vivobook 15,1,58990
+334,2026-03-28,North,Jaipur,Mobile,Samsung Galaxy A55,1,32999
+335,2026-09-21,North,Lucknow,Accessories,Noise Smartwatch,7,2499
+336,2026-05-20,West,Mumbai,Mobile,iPhone 15,2,79900
+337,2026-07-13,East,Guwahati,Mobile,Redmi Note 13,2,15999
+338,2026-05-11,West,Pune,Laptop,MacBook Air M3,1,99900
+339,2026-01-25,South,Chennai,Accessories,Logitech Mouse,3,895
+340,2026-07-27,North,Delhi,Mobile,Vivo V30,2,33999
+341,2026-10-08,East,Kolkata,Mobile,Vivo V30,1,33999
+342,2026-05-28,East,Kolkata,Mobile,OnePlus Nord 4,1,29999
+343,2026-09-11,East,Kolkata,Accessories,Logitech Mouse,5,895
+344,2026-07-09,North,Delhi,Mobile,Redmi Note 13,1,15999
+345,2026-03-01,South,Chennai,Laptop,ASUS Vivobook 15,2,58990
+346,2026-05-02,West,Pune,Home Appliances,Bajaj Mixer Grinder,3,
+347,2026-04-25,East,Kolkata,Home Appliances,Philips Air Fryer,4,7995
+348,2026-08-23,West,Nashik,Mobile,Redmi Note 13,3,15999
+349,2026-07-13,North,Lucknow,Laptop,Dell Inspiron 14,1,62990
+350,2026-11-10,South,Bengaluru,Mobile,Samsung Galaxy A55,2,32999
+351,2026-10-19,East,Kolkata,Laptop,MacBook Air M3,2,99900
+352,2026-09-24,West,,Laptop,Lenovo IdeaPad Slim 3,1,47990
+353,2026-04-09,North,Jaipur,Mobile,Vivo V30,2,33999
+354,2026-08-06,North,Jaipur,Laptop,MacBook Air M3,1,99900
+355,2026-08-14,South,Hyderabad,Mobile,Vivo V30,1,33999
+356,2026-02-10,South,Chennai,Laptop,MacBook Air M3,2,99900
+357,2026-06-12,South,Bengaluru,Home Appliances,Bajaj Mixer Grinder,4,3499
+358,2026-10-12,East,Kolkata,Laptop,MacBook Air M3,2,
+359,2026-06-23,South,Bengaluru,Laptop,Lenovo IdeaPad Slim 3,2,47990
+360,2026-09-08,East,Guwahati,Mobile,OnePlus Nord 4,1,29999
+361,2026-10-19,West,Mumbai,Mobile,Vivo V30,3,33999
+362,2026-05-06,West,Mumbai,Accessories,Noise Smartwatch,9,2499
+363,2026-02-08,West,Nashik,Laptop,Lenovo IdeaPad Slim 3,2,47990
+364,2026-09-04,East,Kolkata,Home Appliances,LG Washing Machine,3,24990
+365,2026-11-06,East,Patna,Mobile,Vivo V30,3,33999
+366,2026-01-18,West,Mumbai,Mobile,Redmi Note 13,1,15999
+367,2026-08-23,South,Chennai,Accessories,Logitech Mouse,3,895
+368,2026-05-11,East,Kolkata,Mobile,Vivo V30,3,33999
+369,2026-10-17,North,Lucknow,Mobile,OnePlus Nord 4,2,29999
+370,2026-02-27,West,Mumbai,Mobile,Redmi Note 13,1,15999
+371,2026-06-08,West,Mumbai,Mobile,OnePlus Nord 4,1,29999
+372,2026-07-28,West,Nashik,Accessories,HP Backpack,9,
+373,2026-10-11,North,Delhi,Accessories,Noise Smartwatch,8,2499
+374,2026-11-10,North,Delhi,Mobile,Samsung Galaxy A55,1,32999
+375,2026-04-24,South,Hyderabad,Laptop,ASUS Vivobook 15,2,58990
+376,2026-07-09,North,Jaipur,Laptop,Dell Inspiron 14,2,62990
+377,2026-02-14,North,Lucknow,Laptop,Lenovo IdeaPad Slim 3,2,47990
+378,2026-05-13,East,Patna,Mobile,Samsung Galaxy A55,1,32999
+379,2026-09-11,North,Jaipur,Accessories,boAt Earbuds,2,1299
+380,2026-01-03,North,Lucknow,Home Appliances,LG Washing Machine,4,24990
+381,2026-07-21,West,Pune,Home Appliances,Philips Air Fryer,3,7995
+382,2026-04-05,West,Pune,Laptop,MacBook Air M3,1,99900
+383,2026-07-06,West,Nashik,Mobile,Redmi Note 13,2,15999
+384,2026-05-06,East,Patna,Laptop,Lenovo IdeaPad Slim 3,1,47990
+385,2026-09-06,West,Mumbai,Accessories,Samsung Charger,1,1499
+386,2026-07-13,North,Delhi,Mobile,Samsung Galaxy A55,3,32999
+387,2026-03-14,North,Jaipur,Accessories,boAt Earbuds,3,1299
+388,2026-01-03,East,Patna,Accessories,Samsung Charger,7,1499
+389,2026-03-01,South,Hyderabad,Laptop,MacBook Air M3,2,99900
+390,2026-03-08,West,Nashik,Mobile,iPhone 15,2,79900
+391,2026-07-26,East,Patna,Laptop,Dell Inspiron 14,2,62990
+392,2026-06-14,South,Chennai,Laptop,Lenovo IdeaPad Slim 3,2,47990
+393,2026-01-07,South,Hyderabad,Mobile,iPhone 15,2,79900
+394,2026-01-26,North,Jaipur,Mobile,OnePlus Nord 4,1,29999
+395,2026-09-19,North,Lucknow,Mobile,Samsung Galaxy A55,1,32999
+396,2026-03-25,West,Mumbai,Laptop,ASUS Vivobook 15,2,58990
+397,2026-04-05,East,Guwahati,Accessories,Noise Smartwatch,4,2499
+398,2026-06-02,South,Hyderabad,Accessories,Noise Smartwatch,8,2499
+399,2026-01-03,East,Guwahati,Mobile,Vivo V30,2,33999
+400,2026-10-22,North,Delhi,Laptop,Dell Inspiron 14,2,62990
+401,2026-06-07,North,Delhi,Accessories,Logitech Mouse,1,895
+402,2026-03-18,North,Delhi,Mobile,OnePlus Nord 4,3,29999
+403,2026-04-16,South,Chennai,Accessories,Noise Smartwatch,9,2499
+404,2026-06-12,South,Hyderabad,Laptop,MacBook Air M3,1,99900
+405,2026-11-23,West,Mumbai,Accessories,Noise Smartwatch,7,2499
+406,2026-07-15,North,Delhi,Mobile,OnePlus Nord 4,1,29999
+407,2026-07-24,South,Chennai,Accessories,Logitech Mouse,6,895
+408,2026-05-11,North,Lucknow,Mobile,OnePlus Nord 4,3,29999
+409,2026-05-06,East,Kolkata,Accessories,Noise Smartwatch,4,2499
+410,2026-02-26,South,Bengaluru,Mobile,OnePlus Nord 4,3,29999
+411,2026-07-09,West,Nashik,Home Appliances,Bajaj Mixer Grinder,1,3499
+412,2026-05-05,West,Mumbai,Accessories,Logitech Mouse,4,895
+413,2026-04-13,East,Kolkata,Laptop,Dell Inspiron 14,2,62990
+414,2026-03-10,East,,Accessories,Noise Smartwatch,3,2499
+415,2026-11-13,North,Delhi,Mobile,OnePlus Nord 4,2,29999
+416,2026-08-25,North,Delhi,Laptop,MacBook Air M3,2,99900
+417,2026-04-21,North,Lucknow,Accessories,Logitech Mouse,2,895
+418,2026-10-25,West,Pune,Accessories,boAt Earbuds,3,1299
+419,2026-02-07,East,Kolkata,Mobile,Samsung Galaxy A55,2,32999
+420,2026-02-22,North,Jaipur,Accessories,boAt Earbuds,3,1299
+421,2026-03-27,South,Chennai,Laptop,Lenovo IdeaPad Slim 3,2,47990
+422,2026-02-14,West,Pune,Accessories,Samsung Charger,4,1499
+423,2026-02-01,North,Jaipur,Mobile,Vivo V30,1,33999
+424,2026-11-22,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+425,2026-07-19,South,,Home Appliances,Philips Air Fryer,3,7995
+426,2026-03-25,West,Mumbai,Mobile,Samsung Galaxy A55,3,32999
+427,2026-04-28,West,Pune,Laptop,MacBook Air M3,2,99900
+428,2026-02-05,South,Chennai,Mobile,Vivo V30,1,33999
+429,2026-10-28,West,Mumbai,Home Appliances,LG Washing Machine,4,24990
+430,2026-07-02,South,Hyderabad,Laptop,Lenovo IdeaPad Slim 3,1,47990
+431,2026-01-13,West,Mumbai,Accessories,boAt Earbuds,0,1299
+432,2026-09-21,South,Chennai,Mobile,Vivo V30,2,33999
+433,2026-08-23,South,Chennai,Mobile,Samsung Galaxy A55,2,32999
+434,2026-10-26,South,Hyderabad,Laptop,Dell Inspiron 14,2,62990
+435,2026-06-20,North,Delhi,Mobile,iPhone 15,3,79900
+436,2026-01-02,West,Pune,Accessories,Logitech Mouse,7,895
+437,2026-08-06,South,Hyderabad,Accessories,boAt Earbuds,10,1299
+438,2026-03-26,West,Pune,Laptop,MacBook Air M3,2,99900
+439,2026-02-04,West,Mumbai,Accessories,HP Backpack,2,1799
+440,2026-05-08,South,Bengaluru,Laptop,Dell Inspiron 14,1,62990
+441,2026-10-13,East,Patna,Laptop,HP 15s,1,54990
+442,2026-05-14,South,Bengaluru,Accessories,Noise Smartwatch,9,2499
+443,2026-05-21,West,Nashik,Mobile,Redmi Note 13,3,15999
+444,2026-02-12,West,Mumbai,Laptop,Dell Inspiron 14,2,62990
+445,2026-05-24,West,Pune,Accessories,Noise Smartwatch,1,2499
+446,2026-10-19,West,Pune,Home Appliances,Philips Air Fryer,4,7995
+447,2026-10-22,North,Jaipur,Mobile,Samsung Galaxy A55,2,32999
+448,2026-09-20,West,Pune,Accessories,Logitech Mouse,8,895
+449,2026-11-18,South,Bengaluru,Home Appliances,Samsung Microwave,4,12490
+450,2026-09-21,West,Nashik,Home Appliances,Bajaj Mixer Grinder,4,
+451,2026-01-23,West,Mumbai,Home Appliances,Samsung Microwave,1,12490
+452,2026-11-21,North,Jaipur,Home Appliances,LG Washing Machine,4,24990
+453,2026-01-18,West,Pune,Laptop,Lenovo IdeaPad Slim 3,2,47990
+454,2026-08-01,North,Jaipur,Accessories,Noise Smartwatch,3,2499
+455,2026-11-13,South,Chennai,Accessories,boAt Earbuds,10,1299
+456,2026-08-04,West,Mumbai,Home Appliances,Samsung Microwave,2,12490
+457,2026-05-12,North,Delhi,Mobile,Samsung Galaxy A55,1,32999
+458,2026-06-09,West,Pune,Laptop,MacBook Air M3,1,99900
+459,2026-07-07,South,Hyderabad,Accessories,boAt Earbuds,4,1299
+460,2026-07-27,West,Mumbai,Laptop,Lenovo IdeaPad Slim 3,1,47990
+461,2026-11-23,South,Chennai,Accessories,HP Backpack,5,1799
+462,2026-11-16,East,Guwahati,Laptop,MacBook Air M3,2,99900
+463,2026-11-14,West,Mumbai,Mobile,Redmi Note 13,3,15999
+464,2026-01-16,North,Jaipur,Mobile,iPhone 15,1,79900
+465,2026-11-12,West,Nashik,Mobile,Redmi Note 13,2,15999
+466,2026-10-03,South,Chennai,Mobile,OnePlus Nord 4,3,29999
+467,2026-09-12,East,Kolkata,Mobile,Vivo V30,1,33999
+468,2026-07-22,North,Jaipur,Accessories,Logitech Mouse,-1,895
+469,2026-09-15,South,Hyderabad,Mobile,Vivo V30,2,33999
+470,2026-07-11,West,Nashik,Laptop,Dell Inspiron 14,2,62990
+471,2026-03-01,West,Pune,Laptop,Lenovo IdeaPad Slim 3,1,47990
+472,2026-07-05,East,Kolkata,Laptop,ASUS Vivobook 15,2,58990
+473,2026-03-09,West,Pune,Laptop,MacBook Air M3,2,99900
+474,2026-08-17,West,Nashik,Laptop,MacBook Air M3,1,99900
+475,2026-10-07,South,Chennai,Mobile,OnePlus Nord 4,3,29999
+476,2026-09-18,South,Bengaluru,Accessories,Samsung Charger,2,1499
+477,2026-06-05,East,Patna,Accessories,Samsung Charger,6,1499
+478,2026-05-27,West,Pune,Mobile,OnePlus Nord 4,1,29999
+479,2026-01-02,East,Patna,Home Appliances,Philips Air Fryer,3,7995
+480,2026-03-01,West,Pune,Home Appliances,LG Washing Machine,3,24990
+481,2026-06-11,West,Pune,Mobile,Vivo V30,2,33999
+482,2026-03-02,East,Patna,Home Appliances,Bajaj Mixer Grinder,3,3499
+483,2026-07-04,East,Patna,Mobile,iPhone 15,1,79900
+484,2026-07-26,East,Guwahati,Home Appliances,LG Washing Machine,3,24990
+485,2026-03-22,North,Jaipur,Mobile,OnePlus Nord 4,2,29999
+486,2026-01-22,North,Jaipur,Laptop,Lenovo IdeaPad Slim 3,2,47990
+487,2026-10-13,North,Delhi,Home Appliances,Samsung Microwave,2,12490
+488,2026-07-25,West,Nashik,Mobile,Samsung Galaxy A55,2,32999
+489,2026-02-26,North,Jaipur,Accessories,Noise Smartwatch,4,2499
+490,2026-10-07,West,Nashik,Mobile,Samsung Galaxy A55,3,32999
+491,2026-02-11,West,Pune,Mobile,OnePlus Nord 4,1,29999
+492,2026-06-12,North,Lucknow,Laptop,Lenovo IdeaPad Slim 3,1,47990
+493,2026-07-19,South,Hyderabad,Mobile,OnePlus Nord 4,1,29999
+494,2026-08-25,West,Mumbai,Mobile,iPhone 15,1,79900
+495,2026-06-24,North,Lucknow,Accessories,Logitech Mouse,7,895
+496,2026-01-08,West,Nashik,Mobile,iPhone 15,2,79900
+497,2026-11-23,South,Bengaluru,Mobile,Samsung Galaxy A55,1,32999
+498,2026-08-20,South,Hyderabad,Laptop,HP 15s,1,54990
+499,2026-05-11,West,Nashik,Accessories,Noise Smartwatch,6,2499
+500,2026-05-20,South,Hyderabad,Laptop,Lenovo IdeaPad Slim 3,1,47990
+501,2026-05-23,South,Chennai,Accessories,Samsung Charger,8,1499
+502,2026-11-11,West,Nashik,Laptop,HP 15s,1,54990
+503,2026-04-05,South,Chennai,Mobile,OnePlus Nord 4,2,29999
+504,2026-10-03,East,Guwahati,Mobile,Samsung Galaxy A55,3,32999
+505,2026-08-03,South,Chennai,Laptop,Lenovo IdeaPad Slim 3,2,47990
+506,2026-03-01,South,Hyderabad,Accessories,Samsung Charger,7,1499
+507,2026-04-06,North,Delhi,Laptop,Dell Inspiron 14,2,62990
+508,2026-07-20,East,Guwahati,Accessories,boAt Earbuds,5,1299
+509,2026-05-17,North,Jaipur,Home Appliances,Philips Air Fryer,1,7995
+510,2026-11-18,North,Lucknow,Mobile,Vivo V30,1,33999
+511,2026-04-06,South,Chennai,Accessories,Noise Smartwatch,1,2499
+512,2026-04-15,West,Pune,Accessories,boAt Earbuds,2,1299
+513,2026-09-13,North,Lucknow,Accessories,HP Backpack,7,1799
+514,2026-03-26,North,Jaipur,Accessories,boAt Earbuds,2,1299
+515,2026-11-15,North,Delhi,Mobile,Vivo V30,2,33999
+516,2026-01-23,East,Patna,Laptop,ASUS Vivobook 15,2,58990
+517,2026-11-25,West,Mumbai,Laptop,Dell Inspiron 14,2,62990
+518,2026-06-22,West,Pune,Laptop,Lenovo IdeaPad Slim 3,1,47990
+519,2026-08-26,North,Jaipur,Mobile,OnePlus Nord 4,2,29999
+520,2026-02-03,North,Jaipur,Laptop,HP 15s,2,54990
+521,2026-08-17,South,Chennai,Laptop,Lenovo IdeaPad Slim 3,1,47990
+522,2026-05-04,North,Jaipur,Laptop,Lenovo IdeaPad Slim 3,1,47990
+523,2026-06-19,North,Lucknow,Mobile,Samsung Galaxy A55,1,32999
+524,2026-07-13,West,Pune,Laptop,Lenovo IdeaPad Slim 3,2,47990
+525,2026-03-28,West,Mumbai,Accessories,Samsung Charger,6,1499
+526,2026-02-14,South,Chennai,Accessories,boAt Earbuds,2,1299
+527,2026-07-03,West,Nashik,Mobile,iPhone 15,1,79900
+528,2026-09-24,South,Chennai,Laptop,HP 15s,1,54990
+529,2026-11-21,East,Guwahati,Accessories,boAt Earbuds,3,1299
+530,2026-05-18,North,Delhi,Laptop,ASUS Vivobook 15,1,58990
+531,2026-05-22,North,Delhi,Laptop,MacBook Air M3,2,99900
+532,2026-08-20,West,Pune,Home Appliances,Bajaj Mixer Grinder,1,3499
+533,2026-11-28,West,Mumbai,Laptop,HP 15s,2,54990
+534,2026-03-08,North,Jaipur,Accessories,HP Backpack,5,1799
+535,2026-06-28,North,Delhi,Laptop,MacBook Air M3,2,99900
+536,2026-02-07,East,Patna,Mobile,OnePlus Nord 4,2,29999
+537,2026-06-09,North,Jaipur,Mobile,Vivo V30,3,33999
+538,2026-07-10,North,Lucknow,Mobile,Redmi Note 13,2,15999
+539,2026-01-24,North,Lucknow,Mobile,Samsung Galaxy A55,1,32999
+540,2026-03-28,North,Delhi,Laptop,ASUS Vivobook 15,2,58990
+541,2026-01-15,South,Bengaluru,Accessories,Noise Smartwatch,6,2499
+542,2026-05-17,North,Lucknow,Home Appliances,Philips Air Fryer,3,7995
+543,2026-08-20,North,Delhi,Accessories,Logitech Mouse,7,895
+544,2026-03-07,West,Mumbai,Home Appliances,Samsung Microwave,1,12490
+545,2026-07-06,South,Bengaluru,Laptop,ASUS Vivobook 15,2,58990
+546,2026-11-14,West,Mumbai,Accessories,Samsung Charger,1,1499
+547,2026-10-13,West,Mumbai,Home Appliances,Bajaj Mixer Grinder,4,3499
+548,2026-05-05,South,Chennai,Mobile,Samsung Galaxy A55,1,32999
+549,2026-07-24,West,Mumbai,Mobile,Redmi Note 13,2,15999
+550,2026-02-24,South,Hyderabad,Home Appliances,Bajaj Mixer Grinder,2,3499
+551,2026-02-19,West,Mumbai,Home Appliances,LG Washing Machine,1,24990
+552,2026-08-10,East,Patna,Laptop,ASUS Vivobook 15,2,58990
+553,2026-06-26,East,Kolkata,Home Appliances,Philips Air Fryer,1,7995
+554,2026-07-13,East,Kolkata,Mobile,iPhone 15,1,79900
+555,2026-01-28,West,Mumbai,Mobile,Samsung Galaxy A55,3,32999
+556,2026-10-07,North,Jaipur,Accessories,Noise Smartwatch,9,2499
+557,2026-09-11,North,Delhi,Accessories,Logitech Mouse,1,895
+558,2026-07-05,North,Lucknow,Mobile,Samsung Galaxy A55,1,32999
+559,2026-01-12,West,Pune,Home Appliances,Voltas AC 1.5T,2,32990
+560,2026-03-05,West,Nashik,Mobile,OnePlus Nord 4,2,29999
+561,2026-11-09,South,Hyderabad,Mobile,iPhone 15,3,79900
+562,2026-10-02,North,Lucknow,Mobile,Samsung Galaxy A55,3,32999
+563,2026-03-11,East,Kolkata,Laptop,Dell Inspiron 14,1,62990
+564,2026-09-04,North,Lucknow,Home Appliances,LG Washing Machine,3,24990
+565,2026-09-14,North,Lucknow,Laptop,ASUS Vivobook 15,1,
+566,2026-08-26,West,Mumbai,Home Appliances,Samsung Microwave,3,12490
+567,2026-09-06,West,Nashik,Mobile,Samsung Galaxy A55,2,32999
+568,2026-05-20,North,Delhi,Mobile,Redmi Note 13,3,15999
+569,2026-05-18,East,Patna,Home Appliances,Samsung Microwave,4,12490
+570,2026-10-23,East,Guwahati,Laptop,Dell Inspiron 14,1,62990
+571,2026-03-06,West,Pune,Mobile,Samsung Galaxy A55,3,32999
+572,2026-08-26,North,Jaipur,Accessories,HP Backpack,7,1799
+573,2026-07-23,East,Kolkata,Mobile,Redmi Note 13,1,15999
+574,2026-01-15,North,Delhi,Accessories,HP Backpack,2,1799
+575,2026-04-14,South,Bengaluru,Mobile,Samsung Galaxy A55,2,32999
+576,2026-04-05,West,Nashik,Accessories,Logitech Mouse,1,895
+577,2026-08-28,West,Nashik,Mobile,Redmi Note 13,2,15999
+578,2026-06-19,South,Chennai,Mobile,OnePlus Nord 4,3,29999
+579,2026-05-04,South,Bengaluru,Mobile,Vivo V30,1,33999
+580,2026-11-23,West,Nashik,Home Appliances,Samsung Microwave,1,12490
+581,2026-10-22,East,Guwahati,Home Appliances,Bajaj Mixer Grinder,4,3499
+582,2026-11-02,East,Patna,Laptop,Dell Inspiron 14,2,62990
+583,2026-08-04,North,Lucknow,Laptop,Lenovo IdeaPad Slim 3,2,47990
+584,2026-05-21,East,Kolkata,Mobile,OnePlus Nord 4,2,29999
+585,2026-05-12,North,Jaipur,Mobile,iPhone 15,2,79900
+586,2026-10-13,South,Chennai,Accessories,boAt Earbuds,5,1299
+587,2026-05-08,North,Jaipur,Accessories,Logitech Mouse,8,895
+588,2026-02-16,East,Kolkata,Mobile,Vivo V30,3,33999
+589,2026-01-15,West,Mumbai,Home Appliances,Bajaj Mixer Grinder,1,3499
+590,2026-01-02,East,Guwahati,Mobile,Samsung Galaxy A55,1,32999
+591,2026-06-26,West,Pune,Accessories,Samsung Charger,6,1499
+592,2026-04-17,West,Pune,Accessories,Logitech Mouse,10,
+593,2026-02-11,South,Bengaluru,Home Appliances,Philips Air Fryer,4,7995
+594,2026-03-06,West,Mumbai,Accessories,Noise Smartwatch,8,2499
+595,2026-09-16,East,Patna,Laptop,Lenovo IdeaPad Slim 3,2,47990
+596,2026-01-25,East,Patna,Accessories,HP Backpack,9,1799
+597,2026-11-23,West,Mumbai,Mobile,Samsung Galaxy A55,2,32999
+598,2026-05-21,West,Pune,Laptop,Dell Inspiron 14,1,62990
+599,2026-07-19,South,Chennai,Mobile,OnePlus Nord 4,3,29999
+600,2026-07-04,South,Chennai,Mobile,Redmi Note 13,3,15999
+601,2026-04-17,North,Lucknow,Mobile,OnePlus Nord 4,3,29999
+602,2026-03-19,North,Jaipur,Mobile,iPhone 15,2,79900
+603,2026-05-22,West,Nashik,Mobile,Vivo V30,2,33999
+604,2026-04-08,East,Kolkata,Laptop,ASUS Vivobook 15,2,58990
+605,2026-01-12,North,Delhi,Accessories,HP Backpack,9,1799
+606,2026-02-16,East,Patna,Accessories,Logitech Mouse,2,895
+607,2026-07-23,South,Hyderabad,Mobile,Samsung Galaxy A55,1,32999
+608,2026-11-13,North,Jaipur,Mobile,Samsung Galaxy A55,1,32999
+609,2026-05-19,West,Pune,Accessories,boAt Earbuds,2,1299
+610,2026-01-28,North,Jaipur,Home Appliances,Bajaj Mixer Grinder,2,3499
+611,2026-10-10,East,Kolkata,Mobile,Vivo V30,2,33999
+612,2026-11-25,West,Mumbai,Mobile,iPhone 15,2,79900
+613,2026-06-06,West,Mumbai,Accessories,boAt Earbuds,10,1299
+614,2026-08-11,South,Bengaluru,Laptop,Dell Inspiron 14,1,62990
+615,2026-09-05,North,Delhi,Laptop,ASUS Vivobook 15,1,58990
+616,2026-04-05,North,Jaipur,Mobile,Vivo V30,1,33999
+617,2026-01-24,West,Mumbai,Accessories,HP Backpack,3,1799
+618,2026-05-24,West,Pune,Accessories,Logitech Mouse,1,895
+619,2026-11-14,North,Lucknow,Home Appliances,Voltas AC 1.5T,3,32990
+620,2026-11-04,North,Delhi,Laptop,HP 15s,2,54990
+621,2026-10-13,West,Mumbai,Accessories,Samsung Charger,9,1499
+622,2026-06-04,West,Pune,Mobile,Redmi Note 13,2,
+623,2026-09-25,South,Bengaluru,Mobile,iPhone 15,3,79900
+624,2026-01-18,North,Jaipur,Mobile,Vivo V30,2,33999
+625,2026-11-13,South,Chennai,Accessories,Samsung Charger,4,1499
+626,2026-02-28,South,Chennai,Laptop,HP 15s,2,54990
+627,2026-07-05,East,Guwahati,Mobile,Samsung Galaxy A55,2,32999
+628,2026-10-21,North,Lucknow,Mobile,Samsung Galaxy A55,3,
+629,2026-06-01,South,Bengaluru,Mobile,iPhone 15,2,79900
+630,2026-01-17,West,Pune,Mobile,iPhone 15,2,79900
+631,2026-01-20,North,Lucknow,Accessories,Samsung Charger,10,1499
+632,2026-06-22,West,Mumbai,Mobile,Samsung Galaxy A55,2,32999
+633,2026-09-03,West,Mumbai,Mobile,Redmi Note 13,2,15999
+634,2026-02-15,East,Patna,Mobile,Samsung Galaxy A55,1,32999
+635,2026-02-03,West,Mumbai,Accessories,Samsung Charger,1,1499
+636,2026-10-09,West,Mumbai,Laptop,MacBook Air M3,2,99900
+637,2026-11-24,North,Lucknow,Mobile,Samsung Galaxy A55,3,32999
+638,2026-10-12,South,Bengaluru,Mobile,Samsung Galaxy A55,2,32999
+639,2026-03-22,West,Mumbai,Home Appliances,Voltas AC 1.5T,2,32990
+640,2026-09-02,North,Delhi,Laptop,Lenovo IdeaPad Slim 3,2,47990
+641,2026-02-20,West,Mumbai,Accessories,Samsung Charger,9,1499
+642,2026-07-14,East,Kolkata,Accessories,HP Backpack,5,1799
+643,2026-03-17,South,Hyderabad,Laptop,ASUS Vivobook 15,1,58990
+644,2026-06-27,North,Delhi,Accessories,Noise Smartwatch,10,2499
+645,2026-01-10,South,Bengaluru,Mobile,Samsung Galaxy A55,3,32999
+646,2026-07-11,South,Chennai,Mobile,OnePlus Nord 4,3,29999
+647,2026-08-05,North,Jaipur,Accessories,boAt Earbuds,5,1299
+648,2026-05-20,North,Delhi,Mobile,OnePlus Nord 4,1,29999
+649,2026-04-18,West,Nashik,Accessories,HP Backpack,8,1799
+650,2026-07-23,South,Chennai,Mobile,Samsung Galaxy A55,1,32999
+651,2026-10-17,West,Pune,Home Appliances,Voltas AC 1.5T,3,32990
+652,2026-05-02,East,Kolkata,Mobile,Redmi Note 13,3,15999
+653,2026-09-06,South,Bengaluru,Mobile,Redmi Note 13,1,15999
+654,2026-03-22,South,Chennai,Accessories,Logitech Mouse,10,895
+655,2026-05-26,West,Nashik,Mobile,Vivo V30,2,33999
+656,2026-09-15,East,Patna,Accessories,Logitech Mouse,1,895
+657,2026-09-03,North,Jaipur,Laptop,MacBook Air M3,1,99900
+658,2026-08-17,South,Hyderabad,Mobile,iPhone 15,3,79900
+659,2026-01-19,North,Jaipur,Mobile,iPhone 15,2,79900
+660,2026-04-25,South,Hyderabad,Accessories,boAt Earbuds,4,1299
+661,2026-08-17,North,Lucknow,Laptop,ASUS Vivobook 15,2,58990
+662,2026-03-02,South,Bengaluru,Accessories,boAt Earbuds,1,1299
+663,2026-03-07,West,Pune,Mobile,iPhone 15,1,79900
+664,2026-03-20,North,Jaipur,Mobile,OnePlus Nord 4,1,29999
+665,2026-06-12,South,Hyderabad,Laptop,Lenovo IdeaPad Slim 3,1,47990
+666,2026-02-23,North,Delhi,Home Appliances,Voltas AC 1.5T,3,32990
+667,2026-01-10,North,Lucknow,Mobile,Redmi Note 13,2,15999
+668,2026-08-03,South,Hyderabad,Mobile,Vivo V30,2,33999
+669,2026-02-06,West,Nashik,Laptop,MacBook Air M3,1,99900
+670,2026-07-01,North,Delhi,Laptop,Dell Inspiron 14,1,62990
+671,2026-08-05,East,Guwahati,Laptop,Dell Inspiron 14,2,62990
+672,2026-06-01,North,Jaipur,Accessories,boAt Earbuds,6,1299
+673,2026-11-28,East,Patna,Home Appliances,Bajaj Mixer Grinder,4,3499
+674,2026-03-23,South,Bengaluru,Home Appliances,Philips Air Fryer,1,7995
+675,2026-03-26,East,Kolkata,Mobile,iPhone 15,2,79900
+676,2026-09-18,North,Lucknow,Accessories,Logitech Mouse,9,895
+677,2026-07-24,West,,Mobile,iPhone 15,1,79900
+678,2026-08-11,West,Mumbai,Home Appliances,Philips Air Fryer,3,7995
+679,2026-09-17,South,Hyderabad,Laptop,MacBook Air M3,2,99900
+680,2026-03-17,West,Pune,Mobile,Vivo V30,3,33999
+681,2026-04-13,North,Delhi,Laptop,MacBook Air M3,1,99900
+682,2026-09-26,West,Nashik,Accessories,boAt Earbuds,8,1299
+683,2026-02-14,South,Chennai,Mobile,OnePlus Nord 4,1,29999
+684,2026-10-06,East,Kolkata,Mobile,iPhone 15,2,79900
+685,2026-10-25,West,Mumbai,Mobile,Vivo V30,3,33999
+686,2026-08-18,South,Chennai,Mobile,Vivo V30,1,33999
+687,2026-02-07,North,Delhi,Accessories,HP Backpack,2,1799
+688,2026-07-13,West,Nashik,Mobile,Redmi Note 13,3,15999
+689,2026-08-12,West,Nashik,Home Appliances,Voltas AC 1.5T,3,32990
+690,2026-09-08,North,Jaipur,Mobile,iPhone 15,1,79900
+691,2026-07-19,North,Jaipur,Laptop,MacBook Air M3,2,99900
+692,2026-01-12,South,Bengaluru,Mobile,OnePlus Nord 4,1,29999
+693,2026-09-22,South,Hyderabad,Laptop,Dell Inspiron 14,1,62990
+694,2026-04-18,North,Delhi,Mobile,OnePlus Nord 4,3,29999
+695,2026-03-18,West,Mumbai,Mobile,Vivo V30,2,33999
+696,2026-02-23,East,Kolkata,Accessories,Logitech Mouse,8,895
+697,2026-02-02,West,Pune,Laptop,HP 15s,2,54990
+698,2026-06-18,East,Kolkata,Home Appliances,Philips Air Fryer,4,7995
+699,2026-09-27,West,Nashik,Home Appliances,Samsung Microwave,4,12490
+700,2026-07-26,East,Kolkata,Home Appliances,LG Washing Machine,2,
+701,2026-03-26,North,Jaipur,Accessories,Logitech Mouse,1,895
+702,2026-03-01,North,Jaipur,Laptop,MacBook Air M3,2,99900
+703,2026-11-18,South,Chennai,Laptop,Dell Inspiron 14,2,62990
+704,2026-01-13,West,Mumbai,Laptop,ASUS Vivobook 15,2,58990
+705,2026-01-23,West,Nashik,Laptop,MacBook Air M3,1,99900
+706,2026-11-10,North,Delhi,Laptop,ASUS Vivobook 15,2,58990
+707,2026-03-06,East,Patna,Laptop,ASUS Vivobook 15,2,58990
+708,2026-04-02,West,Mumbai,Mobile,OnePlus Nord 4,2,29999
+709,2026-06-12,South,Bengaluru,Mobile,Samsung Galaxy A55,1,32999
+710,2026-05-16,South,Bengaluru,Laptop,MacBook Air M3,1,99900
+711,2026-11-11,South,Chennai,Home Appliances,Samsung Microwave,1,12490
+712,2026-04-07,North,Delhi,Mobile,Samsung Galaxy A55,1,32999
+713,2026-06-27,South,Chennai,Laptop,HP 15s,2,54990
+714,2026-03-28,North,Delhi,Accessories,boAt Earbuds,8,1299
+715,2026-01-10,South,Chennai,Home Appliances,LG Washing Machine,3,24990
+716,2026-06-11,North,Jaipur,Mobile,iPhone 15,1,79900
+717,2026-02-22,West,Mumbai,Accessories,Samsung Charger,8,1499
+718,2026-10-10,North,Lucknow,Accessories,Samsung Charger,-1,1499
+719,2026-08-22,West,Nashik,Accessories,HP Backpack,6,1799
+720,2026-07-01,North,Jaipur,Accessories,HP Backpack,4,1799
+721,2026-08-04,North,Delhi,Home Appliances,Samsung Microwave,3,12490
+722,2026-03-06,East,Patna,Home Appliances,Voltas AC 1.5T,3,32990
+723,2026-05-03,West,Nashik,Mobile,Samsung Galaxy A55,3,32999
+724,2026-02-10,South,Chennai,Accessories,Logitech Mouse,5,895
+725,2026-06-09,East,Guwahati,Laptop,Dell Inspiron 14,1,62990
+726,2026-10-04,East,Patna,Mobile,Redmi Note 13,1,15999
+727,2026-08-23,East,Patna,Laptop,Dell Inspiron 14,1,62990
+728,2026-11-12,West,Pune,Home Appliances,Philips Air Fryer,2,7995
+729,2026-04-01,South,Hyderabad,Mobile,Vivo V30,1,33999
+730,2026-06-02,North,Delhi,Mobile,Redmi Note 13,2,15999
+731,2026-07-04,South,Chennai,Accessories,HP Backpack,6,1799
+732,2026-01-06,West,Nashik,Laptop,HP 15s,1,54990
+733,2026-08-09,North,Delhi,Mobile,OnePlus Nord 4,2,29999
+734,2026-08-04,East,Guwahati,Mobile,iPhone 15,3,79900
+735,2026-09-04,North,Lucknow,Home Appliances,Samsung Microwave,1,12490
+736,2026-05-15,South,Chennai,Mobile,Vivo V30,2,33999
+737,2026-04-20,East,Kolkata,Home Appliances,LG Washing Machine,2,24990
+738,2026-02-14,South,Bengaluru,Home Appliances,LG Washing Machine,4,24990
+739,2026-06-24,West,Mumbai,Laptop,HP 15s,1,54990
+740,2026-05-15,West,Nashik,Laptop,HP 15s,2,54990
+741,2026-05-15,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+742,2026-10-16,North,Lucknow,Home Appliances,LG Washing Machine,3,24990
+743,2026-10-13,North,Lucknow,Accessories,HP Backpack,3,1799
+744,2026-05-02,North,Delhi,Accessories,Noise Smartwatch,10,2499
+745,2026-11-06,East,Kolkata,Mobile,OnePlus Nord 4,1,29999
+746,2026-06-03,North,Delhi,Mobile,Vivo V30,3,33999
+747,2026-07-16,East,Guwahati,Mobile,Vivo V30,1,33999
+748,2026-07-24,South,Hyderabad,Mobile,Vivo V30,3,33999
+749,2026-04-05,West,Nashik,Accessories,Noise Smartwatch,6,2499
+750,2026-10-06,South,Hyderabad,Laptop,MacBook Air M3,1,99900
+751,2026-03-11,East,Kolkata,Laptop,Lenovo IdeaPad Slim 3,1,47990
+752,2026-02-18,South,Hyderabad,Laptop,ASUS Vivobook 15,2,58990
+753,2026-06-13,South,Bengaluru,Accessories,Noise Smartwatch,10,2499
+754,2026-11-10,West,Nashik,Mobile,Redmi Note 13,3,15999
+755,2026-01-15,West,Pune,Accessories,Samsung Charger,1,1499
+756,2026-10-11,South,Bengaluru,Mobile,Vivo V30,3,33999
+757,2026-02-02,East,Kolkata,Laptop,Dell Inspiron 14,1,62990
+758,2026-02-23,South,Bengaluru,Mobile,iPhone 15,2,79900
+759,2026-02-24,East,Patna,Mobile,Redmi Note 13,2,15999
+760,2026-11-10,West,Nashik,Accessories,HP Backpack,4,1799
+761,2026-06-20,North,Lucknow,Accessories,Noise Smartwatch,4,2499
+762,2026-04-06,South,Chennai,Laptop,Lenovo IdeaPad Slim 3,2,47990
+763,2026-10-07,West,Mumbai,Home Appliances,Voltas AC 1.5T,1,32990
+764,2026-06-12,West,Nashik,Home Appliances,Bajaj Mixer Grinder,2,
+765,2026-01-11,South,Chennai,Accessories,Noise Smartwatch,4,2499
+766,2026-06-15,East,Guwahati,Laptop,MacBook Air M3,2,99900
+767,2026-07-24,South,Bengaluru,Home Appliances,Voltas AC 1.5T,1,32990
+768,2026-03-24,West,Pune,Mobile,Redmi Note 13,2,15999
+769,2026-06-08,South,Hyderabad,Laptop,Lenovo IdeaPad Slim 3,2,47990
+770,2026-10-27,South,Hyderabad,Accessories,Noise Smartwatch,5,2499
+771,2026-07-16,West,Mumbai,Mobile,Samsung Galaxy A55,1,32999
+772,2026-09-17,South,Bengaluru,Accessories,Noise Smartwatch,7,2499
+773,2026-04-12,South,Bengaluru,Laptop,MacBook Air M3,2,99900
+774,2026-03-04,West,Mumbai,Mobile,Vivo V30,1,33999
+775,2026-04-11,North,Lucknow,Mobile,OnePlus Nord 4,3,29999
+776,2026-05-01,East,Patna,Mobile,Samsung Galaxy A55,1,32999
+777,2026-03-25,North,Delhi,Accessories,boAt Earbuds,1,1299
+778,2026-01-17,North,Jaipur,Mobile,Vivo V30,1,33999
+779,2026-11-18,East,Patna,Home Appliances,LG Washing Machine,4,
+780,2026-11-17,South,Hyderabad,Laptop,ASUS Vivobook 15,2,58990
+781,2026-01-01,West,Nashik,Mobile,iPhone 15,1,79900
+782,2026-01-20,East,Guwahati,Accessories,Noise Smartwatch,2,2499
+783,2026-02-25,East,Guwahati,Mobile,Samsung Galaxy A55,3,32999
+784,2026-04-14,South,Chennai,Home Appliances,LG Washing Machine,1,24990
+785,2026-10-23,North,Delhi,Mobile,Redmi Note 13,2,15999
+786,2026-04-18,South,Hyderabad,Accessories,Logitech Mouse,8,
+787,2026-05-09,West,Nashik,Home Appliances,Samsung Microwave,2,12490
+788,2026-03-28,South,Bengaluru,Home Appliances,Samsung Microwave,-1,12490
+789,2026-01-22,West,Pune,Accessories,HP Backpack,7,1799
+790,2026-09-08,West,Nashik,Accessories,Noise Smartwatch,1,2499
+791,2026-05-05,West,Nashik,Mobile,Vivo V30,1,33999
+792,2026-10-23,West,Nashik,Mobile,OnePlus Nord 4,2,29999
+793,2026-03-20,West,Nashik,Accessories,Samsung Charger,1,1499
+794,2026-01-13,West,Nashik,Accessories,Noise Smartwatch,10,2499
+795,2026-11-07,West,Nashik,Mobile,Vivo V30,3,33999
+796,2026-01-09,West,Pune,Home Appliances,Samsung Microwave,2,12490
+797,2026-01-13,West,Pune,Laptop,Dell Inspiron 14,2,62990
+798,2026-10-22,North,Lucknow,Laptop,HP 15s,2,54990
+799,2026-02-18,North,Delhi,Home Appliances,LG Washing Machine,2,24990
+800,2026-04-05,South,Bengaluru,Accessories,Noise Smartwatch,10,2499
+801,2026-07-13,South,Hyderabad,Laptop,HP 15s,1,54990
+802,2026-09-11,West,Nashik,Laptop,Dell Inspiron 14,2,
+803,2026-03-27,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+804,2026-08-14,West,Pune,Laptop,Dell Inspiron 14,2,62990
+805,2026-09-18,West,Pune,Laptop,Lenovo IdeaPad Slim 3,1,47990
+806,2026-09-02,South,Bengaluru,Laptop,Dell Inspiron 14,1,62990
+807,2026-04-20,South,Bengaluru,Home Appliances,LG Washing Machine,2,24990
+808,2026-03-13,South,Hyderabad,Laptop,MacBook Air M3,2,99900
+809,2026-07-14,West,Pune,Laptop,HP 15s,1,54990
+810,2026-02-08,South,Chennai,Home Appliances,Philips Air Fryer,4,7995
+811,2026-08-17,South,Hyderabad,Mobile,Samsung Galaxy A55,2,32999
+812,2026-05-15,South,Hyderabad,Mobile,Redmi Note 13,1,15999
+813,2026-01-16,West,Nashik,Mobile,OnePlus Nord 4,3,29999
+814,2026-06-05,West,Pune,Accessories,Logitech Mouse,9,895
+815,2026-07-11,West,,Mobile,OnePlus Nord 4,1,29999
+816,2026-09-28,West,Pune,Laptop,ASUS Vivobook 15,1,58990
+817,2026-10-13,West,Mumbai,Accessories,Samsung Charger,1,1499
+818,2026-03-17,North,Delhi,Accessories,HP Backpack,10,1799
+819,2026-09-17,East,Patna,Accessories,boAt Earbuds,10,1299
+820,2026-11-23,West,Nashik,Mobile,OnePlus Nord 4,2,29999
+821,2026-07-10,North,Lucknow,Accessories,boAt Earbuds,9,1299
+822,2026-04-04,East,Patna,Home Appliances,Bajaj Mixer Grinder,4,3499
+823,2026-11-11,East,Patna,Mobile,Samsung Galaxy A55,2,32999
+824,2026-04-15,East,Kolkata,Laptop,MacBook Air M3,1,99900
+825,2026-06-03,West,Mumbai,Mobile,Vivo V30,2,33999
+826,2026-02-20,South,Chennai,Accessories,Logitech Mouse,6,895
+827,2026-11-18,East,Kolkata,Accessories,Samsung Charger,3,1499
+828,2026-03-27,North,Delhi,Accessories,Logitech Mouse,5,895
+829,2026-08-27,South,Bengaluru,Home Appliances,LG Washing Machine,1,24990
+830,2026-01-03,West,Pune,Mobile,iPhone 15,3,
+831,2026-11-03,North,Delhi,Laptop,ASUS Vivobook 15,1,58990
+832,2026-07-13,South,Hyderabad,Mobile,OnePlus Nord 4,3,29999
+833,2026-01-01,East,Guwahati,Mobile,OnePlus Nord 4,2,29999
+834,2026-02-18,West,Pune,Mobile,iPhone 15,3,79900
+835,2026-08-24,South,Chennai,Accessories,boAt Earbuds,7,1299
+836,2026-10-27,West,Mumbai,Mobile,Redmi Note 13,3,15999
+837,2026-10-02,North,Jaipur,Home Appliances,Philips Air Fryer,2,7995
+838,2026-06-24,West,Pune,Accessories,Samsung Charger,9,1499
+839,2026-04-14,South,Chennai,Accessories,HP Backpack,5,1799
+840,2026-02-11,West,Pune,Accessories,Logitech Mouse,10,895
+841,2026-08-19,North,Lucknow,Mobile,Redmi Note 13,1,15999
+842,2026-09-12,North,Delhi,Laptop,ASUS Vivobook 15,1,58990
+843,2026-11-01,West,Pune,Laptop,ASUS Vivobook 15,0,58990
+844,2026-09-12,South,Hyderabad,Mobile,Vivo V30,2,33999
+845,2026-08-13,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+846,2026-07-19,West,Pune,Mobile,iPhone 15,2,79900
+847,2026-01-19,East,Guwahati,Accessories,HP Backpack,10,1799
+848,2026-04-23,North,Delhi,Mobile,Samsung Galaxy A55,1,32999
+849,2026-02-25,North,Lucknow,Mobile,OnePlus Nord 4,3,29999
+850,2026-10-07,West,Nashik,Laptop,Lenovo IdeaPad Slim 3,2,47990
+851,2026-06-17,South,Chennai,Home Appliances,LG Washing Machine,3,24990
+852,2026-01-14,East,Guwahati,Accessories,Logitech Mouse,9,895
+853,2026-03-03,West,Nashik,Laptop,Lenovo IdeaPad Slim 3,1,47990
+854,2026-05-16,North,Jaipur,Home Appliances,Samsung Microwave,3,12490
+855,2026-01-26,North,Jaipur,Accessories,Logitech Mouse,8,895
+856,2026-04-11,South,Chennai,Mobile,Vivo V30,1,33999
+857,2026-08-24,East,Patna,Laptop,HP 15s,2,54990
+858,2026-08-12,North,Jaipur,Mobile,OnePlus Nord 4,3,29999
+859,2026-08-03,East,Patna,Mobile,Samsung Galaxy A55,1,32999
+860,2026-10-27,North,Jaipur,Accessories,Samsung Charger,8,1499
+861,2026-02-15,North,Lucknow,Home Appliances,Samsung Microwave,2,12490
+862,2026-10-27,West,Pune,Accessories,HP Backpack,7,1799
+863,2026-08-25,South,Hyderabad,Home Appliances,Samsung Microwave,2,12490
+864,2026-04-15,South,Chennai,Mobile,Samsung Galaxy A55,1,32999
+865,2026-04-08,South,Hyderabad,Mobile,Samsung Galaxy A55,3,32999
+866,2026-05-09,North,Lucknow,Mobile,Redmi Note 13,3,15999
+867,2026-05-08,North,Jaipur,Accessories,boAt Earbuds,5,1299
+868,2026-02-13,West,Pune,Mobile,Redmi Note 13,1,15999
+869,2026-07-22,South,Chennai,Home Appliances,Bajaj Mixer Grinder,2,3499
+870,2026-02-05,South,Chennai,Accessories,Noise Smartwatch,6,2499
+871,2026-06-18,South,Chennai,Home Appliances,Bajaj Mixer Grinder,3,
+872,2026-05-06,West,Mumbai,Mobile,iPhone 15,3,79900
+873,2026-02-20,North,Lucknow,Home Appliances,Voltas AC 1.5T,1,32990
+874,2026-02-22,North,Jaipur,Mobile,Vivo V30,3,33999
+875,2026-08-03,East,Kolkata,Mobile,iPhone 15,3,79900
+876,2026-11-09,South,Bengaluru,Laptop,MacBook Air M3,1,99900
+877,2026-02-12,West,Nashik,Mobile,OnePlus Nord 4,2,29999
+878,2026-11-03,North,Lucknow,Home Appliances,LG Washing Machine,4,24990
+879,2026-08-15,East,Guwahati,Mobile,OnePlus Nord 4,3,29999
+880,2026-10-18,North,Delhi,Mobile,iPhone 15,3,79900
+881,2026-11-02,West,Nashik,Mobile,Vivo V30,1,33999
+882,2026-01-12,East,Patna,Laptop,ASUS Vivobook 15,2,58990
+883,2026-05-20,East,Kolkata,Home Appliances,Voltas AC 1.5T,3,32990
+884,2026-05-24,North,Jaipur,Mobile,iPhone 15,2,79900
+885,2026-08-21,North,Jaipur,Laptop,ASUS Vivobook 15,2,58990
+886,2026-05-12,West,Nashik,Accessories,Noise Smartwatch,7,2499
+887,2026-10-20,South,Bengaluru,Accessories,Noise Smartwatch,6,2499
+888,2026-03-24,West,Nashik,Laptop,ASUS Vivobook 15,1,58990
+889,2026-05-13,North,Delhi,Accessories,Noise Smartwatch,8,2499
+890,2026-11-12,West,Nashik,Home Appliances,Philips Air Fryer,3,7995
+891,2026-04-09,East,Patna,Mobile,Samsung Galaxy A55,2,32999
+892,2026-03-20,South,Hyderabad,Home Appliances,Voltas AC 1.5T,1,32990
+893,2026-03-27,South,Bengaluru,Mobile,OnePlus Nord 4,3,29999
+894,2026-08-27,North,Delhi,Mobile,OnePlus Nord 4,2,29999
+895,2026-10-05,West,Pune,Laptop,Dell Inspiron 14,1,62990
+896,2026-03-04,East,Kolkata,Accessories,Samsung Charger,3,1499
+897,2026-04-05,North,Lucknow,Mobile,iPhone 15,2,79900
+898,2026-02-27,East,,Mobile,Samsung Galaxy A55,2,32999
+899,2026-09-01,East,Kolkata,Accessories,Noise Smartwatch,10,2499
+900,2026-07-24,South,Hyderabad,Laptop,Lenovo IdeaPad Slim 3,2,47990
+901,2026-02-12,West,Mumbai,Laptop,Dell Inspiron 14,2,62990
+902,2026-07-09,South,Hyderabad,Laptop,Dell Inspiron 14,1,62990
+903,2026-11-18,West,Pune,Home Appliances,Voltas AC 1.5T,3,32990
+904,2026-02-17,North,Lucknow,Mobile,Vivo V30,1,33999
+905,2026-05-13,East,Kolkata,Mobile,Samsung Galaxy A55,1,32999
+906,2026-03-07,North,Delhi,Mobile,Redmi Note 13,3,15999
+907,2026-03-28,North,Lucknow,Laptop,MacBook Air M3,1,99900
+908,2026-11-06,West,Nashik,Laptop,MacBook Air M3,1,99900
+909,2026-02-07,East,Guwahati,Mobile,Redmi Note 13,-1,15999
+910,2026-04-27,East,Kolkata,Home Appliances,LG Washing Machine,4,24990
+911,2026-04-17,East,Kolkata,Mobile,iPhone 15,3,79900
+912,2026-07-06,West,Pune,Laptop,MacBook Air M3,1,99900
+913,2026-01-11,South,Hyderabad,Laptop,Dell Inspiron 14,1,62990
+914,2026-01-25,North,Delhi,Mobile,iPhone 15,3,79900
+915,2026-05-09,West,Pune,Laptop,Dell Inspiron 14,1,62990
+916,2026-08-02,East,Patna,Mobile,Samsung Galaxy A55,3,32999
+917,2026-06-20,West,Pune,Mobile,Redmi Note 13,2,15999
+918,2026-04-23,North,Jaipur,Accessories,Logitech Mouse,2,895
+919,2026-10-14,West,Mumbai,Home Appliances,Samsung Microwave,3,12490
+920,2026-11-26,East,Patna,Mobile,iPhone 15,3,79900
+921,2026-04-02,East,Patna,Laptop,Lenovo IdeaPad Slim 3,1,47990
+922,2026-07-01,West,Mumbai,Laptop,ASUS Vivobook 15,1,58990
+923,2026-10-07,North,Delhi,Laptop,ASUS Vivobook 15,-1,58990
+924,2026-04-18,West,Mumbai,Accessories,Samsung Charger,5,1499
+925,2026-06-28,North,Delhi,Accessories,Samsung Charger,6,1499
+926,2026-11-23,South,Bengaluru,Accessories,HP Backpack,6,1799
+927,2026-10-04,North,Jaipur,Mobile,Samsung Galaxy A55,1,32999
+928,2026-09-09,East,Kolkata,Accessories,HP Backpack,4,1799
+929,2026-08-28,West,Mumbai,Mobile,iPhone 15,1,79900
+930,2026-06-22,West,Pune,Mobile,Redmi Note 13,1,15999
+931,2026-09-14,West,Nashik,Laptop,MacBook Air M3,1,99900
+932,2026-11-23,North,Lucknow,Laptop,ASUS Vivobook 15,1,58990
+933,2026-07-21,South,Chennai,Mobile,Samsung Galaxy A55,1,32999
+934,2026-04-03,North,Lucknow,Mobile,iPhone 15,3,79900
+935,2026-11-17,South,Chennai,Home Appliances,Voltas AC 1.5T,4,32990
+936,2026-05-20,East,Kolkata,Mobile,OnePlus Nord 4,2,29999
+937,2026-06-02,West,Nashik,Mobile,Samsung Galaxy A55,2,32999
+938,2026-02-14,West,Mumbai,Laptop,MacBook Air M3,2,99900
+939,2026-04-24,North,Jaipur,Mobile,Redmi Note 13,2,15999
+940,2026-02-15,West,Nashik,Home Appliances,Bajaj Mixer Grinder,4,3499
+941,2026-10-10,North,Delhi,Accessories,Logitech Mouse,3,895
+942,2026-11-17,North,Lucknow,Laptop,Lenovo IdeaPad Slim 3,1,47990
+943,2026-11-10,West,Pune,Home Appliances,Voltas AC 1.5T,3,32990
+944,2026-11-28,North,Jaipur,Accessories,Noise Smartwatch,7,2499
+945,2026-06-01,East,Kolkata,Laptop,ASUS Vivobook 15,1,58990
+946,2026-05-18,North,Lucknow,Mobile,Redmi Note 13,2,15999
+947,2026-06-17,North,Jaipur,Mobile,Vivo V30,3,33999
+948,2026-01-22,East,Guwahati,Mobile,Redmi Note 13,2,15999
+949,2026-03-05,North,Jaipur,Accessories,boAt Earbuds,8,1299
+950,2026-01-10,South,Bengaluru,Mobile,OnePlus Nord 4,2,29999
+951,2026-11-27,South,Chennai,Mobile,Vivo V30,3,33999
+952,2026-07-06,North,Delhi,Laptop,Lenovo IdeaPad Slim 3,1,47990
+953,2026-09-17,East,Guwahati,Home Appliances,Samsung Microwave,3,12490
+954,2026-05-13,North,Delhi,Home Appliances,LG Washing Machine,1,24990
+955,2026-07-17,South,Chennai,Home Appliances,Samsung Microwave,2,12490
+956,2026-03-14,West,Nashik,Mobile,OnePlus Nord 4,2,29999
+957,2026-07-27,North,Jaipur,Accessories,boAt Earbuds,2,1299
+958,2026-06-21,North,Delhi,Mobile,OnePlus Nord 4,2,29999
+959,2026-07-11,South,Bengaluru,Accessories,HP Backpack,7,1799
+960,2026-04-20,East,Patna,Accessories,Samsung Charger,10,1499
+961,2026-01-23,North,Delhi,Mobile,OnePlus Nord 4,3,29999
+962,2026-06-13,South,Hyderabad,Accessories,Samsung Charger,10,1499
+963,2026-02-07,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+964,2026-11-18,West,Mumbai,Laptop,HP 15s,2,54990
+965,2026-02-06,North,Delhi,Accessories,Samsung Charger,1,1499
+966,2026-07-27,South,Hyderabad,Laptop,MacBook Air M3,2,99900
+967,2026-06-18,South,Chennai,Home Appliances,Philips Air Fryer,4,7995
+968,2026-11-14,West,Nashik,Mobile,Samsung Galaxy A55,2,32999
+969,2026-10-21,North,Lucknow,Accessories,Logitech Mouse,10,895
+970,2026-01-23,West,Nashik,Laptop,ASUS Vivobook 15,2,58990
+971,2026-07-05,North,Delhi,Mobile,Redmi Note 13,3,15999
+972,2026-09-23,South,Hyderabad,Accessories,HP Backpack,4,1799
+973,2026-08-15,South,Chennai,Accessories,HP Backpack,9,1799
+974,2026-03-12,East,Kolkata,Home Appliances,Philips Air Fryer,4,7995
+975,2026-07-08,East,Kolkata,Laptop,MacBook Air M3,2,99900
+976,2026-11-08,North,Jaipur,Mobile,Vivo V30,2,33999
+977,2026-02-23,North,Lucknow,Home Appliances,Bajaj Mixer Grinder,3,3499
+978,2026-05-27,West,Pune,Mobile,OnePlus Nord 4,3,29999
+979,2026-03-02,West,Mumbai,Accessories,HP Backpack,4,1799
+980,2026-05-17,East,Kolkata,Accessories,Noise Smartwatch,5,2499
+981,2026-11-11,West,Nashik,Mobile,Vivo V30,0,33999
+982,2026-03-09,East,Guwahati,Accessories,HP Backpack,10,1799
+983,2026-02-26,North,Delhi,Mobile,OnePlus Nord 4,1,29999
+984,2026-05-23,South,Hyderabad,Home Appliances,Voltas AC 1.5T,3,32990
+985,2026-03-27,East,Patna,Home Appliances,Voltas AC 1.5T,4,32990
+986,2026-10-18,East,Kolkata,Accessories,boAt Earbuds,10,1299
+987,2026-11-20,South,Hyderabad,Mobile,Vivo V30,3,33999
+988,2026-05-26,North,Lucknow,Mobile,Redmi Note 13,2,15999
+989,2026-01-26,South,Chennai,Accessories,Noise Smartwatch,10,2499
+990,2026-04-26,North,Lucknow,Home Appliances,Bajaj Mixer Grinder,4,3499
+991,2026-10-09,West,Pune,Laptop,HP 15s,2,54990
+992,2026-09-16,North,Delhi,Accessories,Samsung Charger,10,1499
+993,2026-02-13,West,Pune,Home Appliances,Philips Air Fryer,2,7995
+994,2026-08-28,South,Hyderabad,Mobile,OnePlus Nord 4,3,29999
+995,2026-09-20,West,Nashik,Laptop,Lenovo IdeaPad Slim 3,2,47990
+996,2026-03-13,East,Kolkata,Laptop,ASUS Vivobook 15,1,58990
+997,2026-02-28,West,Mumbai,Accessories,HP Backpack,8,1799
+998,2026-01-08,West,Nashik,Accessories,HP Backpack,5,1799
+999,2026-01-02,West,Pune,Home Appliances,Philips Air Fryer,4,7995
+1000,2026-02-10,West,Nashik,Laptop,ASUS Vivobook 15,1,58990
+1001,2026-03-22,North,Delhi,Laptop,Dell Inspiron 14,1,62990
+1002,2026-09-11,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+1003,2026-03-26,South,Chennai,Mobile,Redmi Note 13,1,15999
+1004,2026-07-10,West,Pune,Accessories,boAt Earbuds,3,1299
+1005,2026-02-19,West,Pune,Laptop,MacBook Air M3,1,99900
+1006,2026-03-15,West,Pune,Accessories,Logitech Mouse,4,895
+1007,2026-10-15,West,Mumbai,Home Appliances,Samsung Microwave,3,12490
+1008,2026-03-22,North,Lucknow,Accessories,HP Backpack,6,1799
+1009,2026-11-17,East,Guwahati,Mobile,Vivo V30,2,33999
+1010,2026-03-17,North,Delhi,Mobile,Vivo V30,1,33999
+1011,2026-11-16,West,Mumbai,Mobile,Samsung Galaxy A55,2,32999
+1012,2026-02-11,West,Mumbai,Mobile,Samsung Galaxy A55,1,32999
+1013,2026-08-20,North,Lucknow,Mobile,OnePlus Nord 4,1,29999
+1014,2026-09-28,North,Lucknow,Mobile,Samsung Galaxy A55,3,32999
+1015,2026-02-23,West,Nashik,Mobile,OnePlus Nord 4,2,29999
+1016,2026-05-20,East,Patna,Home Appliances,Samsung Microwave,1,12490
+1017,2026-08-02,South,Chennai,Home Appliances,Bajaj Mixer Grinder,2,3499
+1018,2026-10-10,East,Patna,Accessories,HP Backpack,1,1799
+1019,2026-10-03,East,Kolkata,Accessories,HP Backpack,1,1799
+1020,2026-11-02,South,Hyderabad,Accessories,boAt Earbuds,7,1299
+1021,2026-09-13,South,Bengaluru,Mobile,Redmi Note 13,1,15999
+1022,2026-03-14,West,Pune,Laptop,ASUS Vivobook 15,1,58990
+1023,2026-04-08,East,Guwahati,Laptop,HP 15s,1,54990
+1024,2026-09-06,North,Delhi,Laptop,HP 15s,1,54990
+1025,2026-07-18,North,Lucknow,Home Appliances,Voltas AC 1.5T,2,32990
+1026,2026-04-01,South,Bengaluru,Mobile,OnePlus Nord 4,3,29999
+1027,2026-07-13,West,Nashik,Laptop,MacBook Air M3,2,99900
+1028,2026-05-21,North,Delhi,Home Appliances,LG Washing Machine,2,24990
+1029,2026-03-25,East,Guwahati,Laptop,MacBook Air M3,2,99900
+1030,2026-03-13,North,Lucknow,Laptop,MacBook Air M3,2,99900
+1031,2026-07-08,South,Hyderabad,Mobile,Samsung Galaxy A55,2,32999
+1032,2026-05-13,East,Guwahati,Accessories,Samsung Charger,2,1499
+1033,2026-01-04,West,Mumbai,Mobile,OnePlus Nord 4,-1,29999
+1034,2026-02-28,East,Kolkata,Mobile,OnePlus Nord 4,2,29999
+1035,2026-07-08,West,Pune,Mobile,Vivo V30,3,33999
+1036,2026-09-03,South,Hyderabad,Laptop,Lenovo IdeaPad Slim 3,1,47990
+1037,2026-04-04,West,Nashik,Accessories,Noise Smartwatch,4,2499
+1038,2026-10-22,West,Mumbai,Accessories,HP Backpack,4,1799
+1039,2026-10-21,North,Delhi,Accessories,Logitech Mouse,3,895
+1040,2026-05-24,West,Mumbai,Mobile,iPhone 15,3,79900
+1041,2026-05-16,West,Pune,Laptop,HP 15s,2,54990
+1042,2026-09-22,West,Pune,Mobile,Vivo V30,1,33999
+1043,2026-02-11,West,Pune,Mobile,Vivo V30,1,33999
+1044,2026-02-13,North,Jaipur,Home Appliances,Bajaj Mixer Grinder,1,3499
+1045,2026-01-13,North,Delhi,Mobile,Vivo V30,2,33999
+1046,2026-01-01,East,Guwahati,Mobile,Samsung Galaxy A55,1,32999
+1047,2026-09-20,South,Chennai,Accessories,Noise Smartwatch,3,2499
+1048,2026-08-14,West,Nashik,Accessories,Logitech Mouse,4,895
+1049,2026-07-28,North,Delhi,Accessories,HP Backpack,2,1799
+1050,2026-07-22,South,Bengaluru,Accessories,boAt Earbuds,5,1299
+1051,2026-01-11,North,Lucknow,Accessories,Logitech Mouse,10,895
+1052,2026-07-17,East,Guwahati,Laptop,HP 15s,1,54990
+1053,2026-07-14,North,Lucknow,Laptop,Dell Inspiron 14,2,62990
+1054,2026-02-15,West,Pune,Mobile,OnePlus Nord 4,1,29999
+1055,2026-01-16,West,Mumbai,Laptop,Dell Inspiron 14,2,62990
+1056,2026-09-20,North,Jaipur,Accessories,boAt Earbuds,4,1299
+1057,2026-04-16,North,Lucknow,Accessories,HP Backpack,10,1799
+1058,2026-10-22,North,Delhi,Mobile,Samsung Galaxy A55,2,32999
+1059,2026-06-12,West,Mumbai,Laptop,Dell Inspiron 14,1,62990
+1060,2026-05-11,West,Mumbai,Mobile,OnePlus Nord 4,2,29999
+1061,2026-07-13,West,Mumbai,Mobile,Vivo V30,1,33999
+1062,2026-03-21,South,Chennai,Accessories,Logitech Mouse,7,895
+1063,2026-04-17,North,Lucknow,Accessories,HP Backpack,9,1799
+1064,2026-06-26,West,,Mobile,Redmi Note 13,2,15999
+1065,2026-06-16,South,Hyderabad,Accessories,Noise Smartwatch,10,2499
+1066,2026-07-16,East,Guwahati,Laptop,ASUS Vivobook 15,1,58990
+1067,2026-08-03,South,Chennai,Accessories,Noise Smartwatch,2,
+1068,2026-09-11,North,Lucknow,Mobile,Samsung Galaxy A55,3,32999
+1069,2026-03-07,South,Hyderabad,Mobile,Samsung Galaxy A55,1,32999
+1070,2026-01-10,East,Guwahati,Accessories,Logitech Mouse,3,895
+1071,2026-01-19,South,Hyderabad,Laptop,ASUS Vivobook 15,2,58990
+1072,2026-09-10,East,Kolkata,Mobile,Redmi Note 13,1,15999
+1073,2026-10-03,West,Nashik,Home Appliances,Samsung Microwave,4,12490
+1074,2026-01-08,North,Lucknow,Accessories,HP Backpack,4,1799
+1075,2026-02-17,South,Hyderabad,Home Appliances,Samsung Microwave,3,12490
+1076,2026-01-09,East,Kolkata,Home Appliances,Philips Air Fryer,2,7995
+1077,2026-01-09,North,Jaipur,Mobile,Redmi Note 13,3,15999
+1078,2026-09-02,North,Jaipur,Laptop,MacBook Air M3,0,99900
+1079,2026-05-25,West,Nashik,Laptop,Dell Inspiron 14,2,62990
+1080,2026-01-07,West,Pune,Mobile,iPhone 15,1,79900
+1081,2026-09-16,North,Jaipur,Mobile,iPhone 15,2,79900
+1082,2026-05-02,South,Bengaluru,Accessories,Logitech Mouse,7,895
+1083,2026-10-02,West,Pune,Laptop,Lenovo IdeaPad Slim 3,1,47990
+1084,2026-08-01,South,Bengaluru,Laptop,HP 15s,1,54990
+1085,2026-06-15,South,Bengaluru,Laptop,ASUS Vivobook 15,1,58990
+1086,2026-06-10,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+1087,2026-06-21,South,Chennai,Accessories,Samsung Charger,6,1499
+1088,2026-01-02,West,Pune,Accessories,Samsung Charger,10,1499
+1089,2026-05-25,North,Lucknow,Mobile,Samsung Galaxy A55,2,32999
+1090,2026-05-24,South,Bengaluru,Mobile,Vivo V30,1,33999
+1091,2026-05-21,North,Jaipur,Mobile,Vivo V30,-1,33999
+1092,2026-07-27,South,Chennai,Accessories,boAt Earbuds,7,1299
+1093,2026-05-11,South,Chennai,Laptop,HP 15s,1,54990
+1094,2026-09-05,North,Delhi,Mobile,Redmi Note 13,2,15999
+1095,2026-05-11,West,Nashik,Accessories,HP Backpack,9,1799
+1096,2026-07-02,North,Lucknow,Accessories,HP Backpack,3,1799
+1097,2026-09-19,East,Kolkata,Home Appliances,LG Washing Machine,3,24990
+1098,2026-11-18,North,Jaipur,Accessories,boAt Earbuds,9,1299
+1099,2026-06-18,North,Delhi,Home Appliances,Voltas AC 1.5T,2,32990
+1100,2026-07-08,West,Nashik,Mobile,Samsung Galaxy A55,3,32999
+1101,2026-06-21,West,Mumbai,Accessories,boAt Earbuds,9,
+1102,2026-04-24,South,Chennai,Laptop,Dell Inspiron 14,1,62990
+1103,2026-11-06,East,Guwahati,Mobile,Redmi Note 13,3,15999
+1104,2026-08-16,North,Jaipur,Mobile,Redmi Note 13,1,15999
+1105,2026-05-17,South,Chennai,Accessories,boAt Earbuds,3,1299
+1106,2026-11-09,South,Bengaluru,Home Appliances,Bajaj Mixer Grinder,1,3499
+1107,2026-01-19,South,Chennai,Mobile,Samsung Galaxy A55,1,32999
+1108,2026-10-11,South,Chennai,Laptop,MacBook Air M3,1,99900
+1109,2026-08-24,East,Patna,Laptop,MacBook Air M3,2,99900
+1110,2026-04-01,East,Kolkata,Accessories,Noise Smartwatch,6,2499
+1111,2026-01-28,South,Hyderabad,Mobile,Samsung Galaxy A55,1,32999
+1112,2026-03-02,South,Chennai,Laptop,MacBook Air M3,2,99900
+1113,2026-11-24,North,Delhi,Mobile,iPhone 15,2,79900
+1114,2026-09-08,East,Guwahati,Mobile,iPhone 15,3,79900
+1115,2026-11-24,West,Mumbai,Mobile,Samsung Galaxy A55,2,32999
+1116,2026-10-07,North,Jaipur,Laptop,ASUS Vivobook 15,2,58990
+1117,2026-01-15,North,Lucknow,Laptop,HP 15s,1,54990
+1118,2026-04-17,South,Bengaluru,Laptop,MacBook Air M3,2,99900
+1119,2026-03-12,South,Chennai,Mobile,OnePlus Nord 4,1,29999
+1120,2026-02-12,East,Patna,Laptop,HP 15s,1,54990
+1121,2026-01-27,South,Chennai,Laptop,Lenovo IdeaPad Slim 3,2,47990
+1122,2026-09-20,South,Bengaluru,Accessories,boAt Earbuds,10,1299
+1123,2026-02-11,West,Nashik,Laptop,Lenovo IdeaPad Slim 3,2,47990
+1124,2026-01-16,South,Chennai,Accessories,Samsung Charger,1,1499
+1125,2026-05-11,South,Bengaluru,Mobile,iPhone 15,1,79900
+1126,2026-06-23,East,Guwahati,Mobile,OnePlus Nord 4,1,29999
+1127,2026-01-21,West,Nashik,Mobile,OnePlus Nord 4,1,29999
+1128,2026-06-03,North,Delhi,Mobile,OnePlus Nord 4,3,29999
+1129,2026-06-18,North,Delhi,Accessories,Logitech Mouse,10,895
+1130,2026-07-17,South,Chennai,Home Appliances,LG Washing Machine,3,24990
+1131,2026-11-28,West,Pune,Accessories,Samsung Charger,7,1499
+1132,2026-02-19,West,Pune,Mobile,iPhone 15,2,79900
+1133,2026-02-16,South,Hyderabad,Home Appliances,Bajaj Mixer Grinder,2,3499
+1134,2026-11-05,West,Mumbai,Mobile,Redmi Note 13,2,15999
+1135,2026-04-23,North,Lucknow,Home Appliances,Samsung Microwave,4,12490
+1136,2026-08-02,South,Chennai,Accessories,Logitech Mouse,8,895
+1137,2026-07-26,North,Delhi,Mobile,Redmi Note 13,1,15999
+1138,2026-07-08,South,Bengaluru,Home Appliances,Voltas AC 1.5T,2,32990
+1139,2026-05-08,North,Jaipur,Mobile,Samsung Galaxy A55,1,32999
+1140,2026-03-13,East,Guwahati,Accessories,Logitech Mouse,5,895
+1141,2026-07-16,West,Mumbai,Mobile,Samsung Galaxy A55,3,32999
+1142,2026-11-13,South,Hyderabad,Mobile,Vivo V30,-1,33999
+1143,2026-09-05,North,Delhi,Laptop,ASUS Vivobook 15,1,58990
+1144,2026-08-16,South,Hyderabad,Mobile,Redmi Note 13,1,15999
+1145,2026-07-15,North,Jaipur,Laptop,HP 15s,1,54990
+1146,2026-06-13,East,Patna,Home Appliances,Voltas AC 1.5T,3,32990
+1147,2026-11-13,West,Mumbai,Mobile,iPhone 15,1,79900
+1148,2026-06-17,West,Mumbai,Laptop,MacBook Air M3,2,99900
+1149,2026-04-19,South,Bengaluru,Mobile,Samsung Galaxy A55,2,32999
+1150,2026-05-17,North,Jaipur,Mobile,OnePlus Nord 4,3,29999
+1151,2026-07-23,North,Jaipur,Mobile,Redmi Note 13,1,15999
+1152,2026-06-22,West,Nashik,Home Appliances,Bajaj Mixer Grinder,4,3499
+1153,2026-08-16,North,Lucknow,Accessories,Samsung Charger,3,1499
+1154,2026-11-13,North,Lucknow,Laptop,Lenovo IdeaPad Slim 3,1,47990
+1155,2026-07-09,East,Patna,Accessories,boAt Earbuds,6,1299
+1156,2026-08-22,North,Jaipur,Mobile,Samsung Galaxy A55,2,32999
+1157,2026-05-04,North,Jaipur,Laptop,Dell Inspiron 14,1,62990
+1158,2026-05-09,East,Guwahati,Accessories,boAt Earbuds,8,1299
+1159,2026-09-07,West,Pune,Laptop,Lenovo IdeaPad Slim 3,2,47990
+1160,2026-02-18,West,Nashik,Accessories,Noise Smartwatch,9,
+1161,2026-10-21,South,Chennai,Laptop,ASUS Vivobook 15,2,58990
+1162,2026-09-24,East,Patna,Laptop,ASUS Vivobook 15,1,58990
+1163,2026-06-19,West,Pune,Mobile,OnePlus Nord 4,1,29999
+1164,2026-01-09,East,Kolkata,Home Appliances,Philips Air Fryer,3,7995
+1165,2026-02-25,South,Chennai,Laptop,ASUS Vivobook 15,1,58990
+1166,2026-01-09,North,Delhi,Laptop,Dell Inspiron 14,2,62990
+1167,2026-10-09,South,Bengaluru,Home Appliances,Philips Air Fryer,4,7995
+1168,2026-06-05,North,Jaipur,Accessories,Noise Smartwatch,1,2499
+1169,2026-01-11,East,Kolkata,Home Appliances,Philips Air Fryer,2,7995
+1170,2026-02-27,East,Kolkata,Accessories,Noise Smartwatch,2,2499
+1171,2026-10-05,West,Pune,Laptop,Lenovo IdeaPad Slim 3,1,47990
+1172,2026-03-15,East,Patna,Laptop,ASUS Vivobook 15,1,58990
+1173,2026-11-23,East,Guwahati,Mobile,Redmi Note 13,1,15999
+1174,2026-02-20,South,Bengaluru,Home Appliances,Voltas AC 1.5T,1,32990
+1175,2026-04-23,West,Nashik,Mobile,OnePlus Nord 4,3,29999
+1176,2026-03-10,North,Jaipur,Home Appliances,Samsung Microwave,2,12490
+1177,2026-09-10,North,Lucknow,Home Appliances,Philips Air Fryer,2,7995
+1178,2026-03-24,North,Delhi,Mobile,iPhone 15,1,79900
+1179,2026-07-08,East,Kolkata,Mobile,iPhone 15,2,79900
+1180,2026-08-13,West,Nashik,Home Appliances,Bajaj Mixer Grinder,3,3499
+1181,2026-11-07,East,Guwahati,Accessories,Samsung Charger,3,1499
+1182,2026-08-06,East,Kolkata,Mobile,Samsung Galaxy A55,1,32999
+1183,2026-03-03,South,Hyderabad,Accessories,Noise Smartwatch,1,2499
+1184,2026-02-07,East,Patna,Mobile,Samsung Galaxy A55,3,32999
+1185,2026-01-02,West,Nashik,Mobile,iPhone 15,2,79900
+1186,2026-09-20,North,Lucknow,Mobile,iPhone 15,2,79900
+1187,2026-08-04,East,Kolkata,Mobile,Samsung Galaxy A55,3,32999
+1188,2026-10-01,West,Mumbai,Mobile,Samsung Galaxy A55,3,32999
+1189,2026-04-20,West,Mumbai,Laptop,Dell Inspiron 14,2,62990
+1190,2026-09-04,East,Patna,Accessories,boAt Earbuds,7,1299
+1191,2026-05-05,South,Hyderabad,Laptop,HP 15s,2,54990
+1192,2026-09-05,South,,Laptop,HP 15s,2,54990
+1193,2026-01-13,West,Pune,Laptop,ASUS Vivobook 15,2,58990
+1194,2026-03-10,South,Hyderabad,Laptop,Lenovo IdeaPad Slim 3,2,47990
+1195,2026-09-15,West,Mumbai,Mobile,OnePlus Nord 4,1,29999
+1196,2026-02-23,North,Delhi,Accessories,boAt Earbuds,8,1299
+1197,2026-10-12,South,Hyderabad,Accessories,boAt Earbuds,8,1299
+1198,2026-10-18,South,Chennai,Mobile,Redmi Note 13,3,15999
+1199,2026-06-15,North,Delhi,Mobile,Vivo V30,2,33999
+1200,2026-02-23,East,Kolkata,Laptop,HP 15s,2,54990
+1182,2026-08-06,East,Kolkata,Mobile,Samsung Galaxy A55,1,32999
+148,2026-04-14,North,Delhi,Mobile,Redmi Note 13,3,15999
+736,2026-05-15,South,Chennai,Mobile,Vivo V30,2,33999
+958,2026-06-21,North,Delhi,Mobile,OnePlus Nord 4,2,29999
+825,2026-06-03,West,Mumbai,Mobile,Vivo V30,2,33999
+1156,2026-08-22,North,Jaipur,Mobile,Samsung Galaxy A55,2,32999
+365,2026-11-06,East,Patna,Mobile,Vivo V30,3,33999
+51,2026-02-21,South,Bengaluru,Mobile,OnePlus Nord 4,3,29999
+921,2026-04-02,East,Patna,Laptop,Lenovo IdeaPad Slim 3,1,47990
+881,2026-11-02,West,Nashik,Mobile,Vivo V30,1,33999
+1183,2026-03-03,South,Hyderabad,Accessories,Noise Smartwatch,1,2499
+933,2026-07-21,South,Chennai,Mobile,Samsung Galaxy A55,1,32999
+128,2026-01-13,West,Pune,Mobile,Redmi Note 13,3,15999
+264,2026-03-05,West,Mumbai,Mobile,Redmi Note 13,2,15999
+948,2026-01-22,East,Guwahati,Mobile,Redmi Note 13,2,15999
+361,2026-10-19,West,Mumbai,Mobile,Vivo V30,3,33999
+381,2026-07-21,West,Pune,Home Appliances,Philips Air Fryer,3,7995
+317,2026-03-16,North,Lucknow,Accessories,boAt Earbuds,6,1299
+418,2026-10-25,West,Pune,Accessories,boAt Earbuds,3,1299
+281,2026-08-09,North,Delhi,Home Appliances,LG Washing Machine,2,24990
+446,2026-10-19,West,Pune,Home Appliances,Philips Air Fryer,4,7995
+692,2026-01-12,South,Bengaluru,Mobile,OnePlus Nord 4,1,29999
+811,2026-08-17,South,Hyderabad,Mobile,Samsung Galaxy A55,2,32999
+135,2026-06-19,West,Mumbai,Accessories,Logitech Mouse,3,895
+448,2026-09-20,West,Pune,Accessories,Logitech Mouse,8,895
+406,2026-07-15,North,Delhi,Mobile,OnePlus Nord 4,1,29999
+311,2026-03-09,West,Pune,Accessories,HP Backpack,1,1799
+451,2026-01-23,West,Mumbai,Home Appliances,Samsung Microwave,1,12490
+305,2026-04-27,West,Mumbai,Mobile,Samsung Galaxy A55,3,32999
+669,2026-02-06,West,Nashik,Laptop,MacBook Air M3,1,99900
