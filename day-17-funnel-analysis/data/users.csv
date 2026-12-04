@@ -1,0 +1,3041 @@
+user_id,signup_date,first_order_date,second_order_date,city,signup_channel,first_order_amount
+U0001,2026-09-05,2026-09-06,,Delhi,Referral,1292
+U0002,2026-10-10,,,Mumbai,Google Ads,
+U0003,2026-02-05,,,Kolkata,Organic,
+U0004,2026-02-23,2026-02-23,2026-05-03,Indore,Google Ads,736
+U0005,2026-06-02,2026-06-05,,Hyderabad,WhatsApp,1392
+U0006,2026-07-06,2026-07-07,2026-07-18,Jaipur,Organic,1288
+U0007,2026-09-12,,,Pune,Organic,
+U0008,2026-05-03,2026-05-26,2026-06-14,Delhi,Instagram,2273
+U0009,2026-01-12,,,Bengaluru,Google Ads,
+U0010,2026-03-13,,,Hyderabad,Referral,
+U0011,2026-06-02,,,Chennai,Instagram,
+U0012,2026-05-09,2026-05-12,,Kolkata,Referral,356
+U0013,2026-11-02,2026-11-03,,Mumbai,Instagram,1316
+U0014,2026-05-24,,,Pune,Google Ads,
+U0015,2026-08-02,2026-08-05,2026-08-31,Pune,WhatsApp,875
+U0016,2026-07-24,2026-07-28,2026-08-25,Mumbai,Referral,1831
+U0017,2026-01-31,2026-02-04,,Mumbai,Instagram,555
+U0018,2026-09-03,,,Mumbai,Google Ads,
+U0019,2026-01-17,2026-01-20,,Kolkata,Google Ads,1095
+U0020,2026-01-06,2026-01-15,,Hyderabad,Organic,850
+U0021,2026-07-15,,,Mumbai,Referral,
+U0022,2026-03-26,,,Indore,Instagram,
+U0023,2026-05-03,2026-05-27,,Hyderabad,Referral,821
+U0024,2026-07-21,,,Pune,Referral,
+U0025,2026-02-22,2026-03-05,,Bengaluru,WhatsApp,2336
+U0026,2026-01-28,2026-01-30,2026-03-22,Delhi,Organic,1204
+U0027,2026-08-23,,,Mumbai,Instagram,
+U0028,2026-11-30,,,Hyderabad,Organic,
+U0029,2026-08-17,,,Delhi,Google Ads,
+U0030,2026-10-06,,2026-10-14,Mumbai,Google Ads,
+U0031,2026-05-19,2026-05-20,,Indore,Organic,626
+U0032,2026-01-13,2026-01-13,,Delhi,Organic,1670
+U0033,2026-08-06,2026-08-06,,Delhi,Google Ads,1197
+U0034,2026-07-09,,,Bengaluru,Instagram,
+U0035,2026-09-08,2026-09-11,2026-10-11,Delhi,Referral,616
+U0036,2026-07-23,2026-07-27,,Bengaluru,WhatsApp,1584
+U0037,2026-06-12,2026-06-16,,Nagpur,Google Ads,2914
+U0038,2026-01-03,,,Delhi,WhatsApp,
+U0039,2026-08-22,2026-08-26,2026-08-29,Delhi,Instagram,569
+U0040,2026-03-01,,,Bengaluru,Google Ads,
+U0041,2026-06-10,,,Nagpur,Instagram,
+U0042,2026-02-25,2026-02-25,2026-03-05,Hyderabad,Referral,946
+U0043,2026-07-12,,,Mumbai,Referral,
+U0044,2026-06-04,2026-06-11,2026-06-30,Chennai,Instagram,931
+U0045,2026-05-17,,,Mumbai,Instagram,
+U0046,2026-07-09,2026-07-09,2026-08-24,Jaipur,Instagram,1919
+U0047,2026-02-17,,,Jaipur,Referral,
+U0048,2026-05-31,,,Pune,Google Ads,
+U0049,2026-08-29,2026-08-30,2026-09-09,Bengaluru,Google Ads,1215
+U0050,2026-11-04,,,Chennai,Google Ads,
+U0051,2026-03-16,2026-03-21,,Nagpur,Organic,708
+U0052,2026-09-30,,,Delhi,Google Ads,
+U0053,2026-04-25,2026-04-28,2026-06-03,Hyderabad,Instagram,2263
+U0054,2026-05-14,,,Hyderabad,Referral,
+U0055,2026-09-27,2026-09-27,2026-10-16,Delhi,,4000
+U0056,2026-03-09,,,Delhi,Referral,
+U0057,2026-03-23,2026-03-29,,Bengaluru,Referral,1101
+U0058,2026-04-30,2026-04-30,,Bengaluru,Google Ads,1070
+U0059,2026-08-04,,,Mumbai,Organic,
+U0060,2026-10-15,,,Hyderabad,Instagram,
+U0061,2026-04-01,,,Pune,Google Ads,
+U0062,2026-04-27,,,Mumbai,Instagram,
+U0063,2026-10-14,,,Mumbai,Google Ads,
+U0064,2026-11-28,2026-11-30,,Indore,Referral,905
+U0065,2026-09-18,,,Bengaluru,,
+U0066,2026-07-08,2026-07-08,,Delhi,Google Ads,1205
+U0067,2026-09-28,,,Hyderabad,Organic,
+U0068,2026-03-21,2026-03-28,2026-06-08,Jaipur,Organic,1002
+U0069,2026-02-22,2026-02-26,2026-04-27,Delhi,Organic,540
+U0070,2026-08-09,,,Jaipur,Google Ads,
+U0071,2026-03-25,,,Delhi,WhatsApp,
+U0072,2026-08-09,,,Jaipur,Referral,
+U0073,2026-03-17,,,Pune,Instagram,
+U0074,2026-06-21,2026-06-26,,Chennai,Instagram,1176
+U0075,2026-10-01,,,Pune,Google Ads,
+U0076,2026-04-04,2026-04-09,2026-04-21,Hyderabad,Instagram,1951
+U0077,2026-07-06,2026-07-06,,Mumbai,Organic,807
+U0078,2026-07-30,2026-08-02,2026-08-13,Delhi,Instagram,736
+U0079,2026-03-15,2026-03-16,,Jaipur,Organic,650
+U0080,2026-06-10,2026-06-14,2026-06-26,Delhi,Instagram,631
+U0081,2026-09-04,2026-09-04,2026-10-18,Chennai,Instagram,864
+U0082,2026-08-07,2026-08-11,2026-09-22,Nagpur,Google Ads,867
+U0083,2026-08-12,2026-08-14,,Kolkata,Organic,1897
+U0084,2026-07-01,2026-07-02,2026-07-06,Chennai,Google Ads,2880
+U0085,2026-11-05,2026-11-11,,Delhi,Organic,1113
+U0086,2026-02-10,2026-02-13,2026-03-13,Bengaluru,WhatsApp,3003
+U0087,2026-06-17,2026-06-17,,Chennai,Organic,652
+U0088,2026-10-31,2026-10-31,,Delhi,Instagram,1447
+U0089,2026-05-21,,,Hyderabad,Organic,
+U0090,2026-01-06,2026-01-10,2026-02-15,Bengaluru,Organic,2113
+U0091,2026-11-25,2026-11-16,,Mumbai,Referral,1212
+U0092,2026-04-14,,,Mumbai,Google Ads,
+U0093,2026-01-19,,,Mumbai,Referral,
+U0094,2026-02-27,,,Hyderabad,Google Ads,
+U0095,2026-11-16,2026-11-19,,Delhi,Google Ads,881
+U0096,2026-04-25,2026-05-08,,Bengaluru,Instagram,968
+U0097,2026-01-05,2026-01-05,2026-01-11,Mumbai,Google Ads,780
+U0098,2026-07-26,2026-08-15,2026-09-04,Kolkata,Google Ads,525
+U0099,2026-01-16,,2026-02-18,Hyderabad,WhatsApp,
+U0100,2026-07-03,2026-07-05,,Bengaluru,Organic,2017
+U0101,2026-07-28,2026-08-05,,Mumbai,Google Ads,427
+U0102,2026-08-28,,,Bengaluru,Referral,
+U0103,2026-02-04,,,Delhi,Organic,
+U0104,2026-06-13,,,Nagpur,Google Ads,
+U0105,2026-06-25,2026-06-29,,Delhi,Google Ads,1593
+U0106,2026-10-09,2026-10-09,,Mumbai,Organic,618
+U0107,2026-01-01,2026-01-01,2026-01-10,Hyderabad,WhatsApp,1430
+U0108,2026-04-27,2026-05-07,2026-05-08,Chennai,Instagram,1134
+U0109,2026-05-18,2026-05-23,2026-10-02,Delhi,WhatsApp,1367
+U0110,2026-07-03,,,Chennai,Instagram,
+U0111,2026-09-20,2026-09-23,2026-11-24,Mumbai,,984
+U0112,2026-06-18,,,Mumbai,Organic,
+U0113,2026-09-10,2026-09-13,,Nagpur,Referral,980
+U0114,2026-01-08,2026-01-09,,Delhi,WhatsApp,1768
+U0115,2026-04-09,2026-04-11,2026-04-19,Delhi,Organic,659
+U0116,2026-03-18,,,Chennai,Google Ads,
+U0117,2026-07-19,,,Mumbai,Instagram,
+U0118,2026-01-28,2026-02-08,2026-04-18,Pune,Google Ads,724
+U0119,2026-04-28,,,Delhi,Google Ads,
+U0120,2026-03-25,,,Bengaluru,Organic,
+U0121,2026-11-10,2026-11-11,,Mumbai,Google Ads,2760
+U0122,2026-01-03,2026-01-03,,Mumbai,Referral,1191
+U0123,2026-08-09,,,Hyderabad,Referral,
+U0124,2026-04-08,2026-04-08,2026-06-10,Chennai,WhatsApp,250
+U0125,2026-10-16,,,Mumbai,Organic,
+U0126,2026-05-05,,,Bengaluru,Instagram,
+U0127,2026-01-02,2026-01-03,2026-01-04,Pune,Instagram,600
+U0128,2026-08-05,,,Hyderabad,Referral,
+U0129,2026-02-26,,,Mumbai,Referral,
+U0130,2026-10-09,2026-10-14,,Mumbai,,1512
+U0131,2026-10-13,2026-10-21,,Delhi,Referral,1546
+U0132,2026-05-19,2026-06-12,,Nagpur,WhatsApp,1018
+U0133,2026-06-02,,,Delhi,Google Ads,
+U0134,2026-07-30,,,Kolkata,Google Ads,
+U0135,2026-03-24,2026-03-26,,Mumbai,Google Ads,1338
+U0136,2026-06-23,2026-07-04,2026-07-07,Delhi,Organic,675
+U0137,2026-11-27,,,Kolkata,Instagram,
+U0138,2026-03-19,2026-03-20,,Pune,WhatsApp,1768
+U0139,2026-07-07,,,Mumbai,Instagram,
+U0140,2026-03-08,,,Pune,Instagram,
+U0141,2026-09-24,2026-09-25,,Delhi,,452
+U0142,2026-06-01,,,Delhi,WhatsApp,
+U0143,2026-09-17,2026-09-29,2026-10-03,Delhi,Google Ads,1894
+U0144,2026-09-23,2026-09-27,2026-10-17,Nagpur,Referral,758
+U0145,2026-10-31,,,Kolkata,Instagram,
+U0146,2026-07-18,2026-07-25,,Delhi,Instagram,1222
+U0147,2026-06-22,,,Chennai,Organic,
+U0148,2026-08-22,2026-09-04,2026-10-07,Jaipur,Organic,878
+U0149,2026-03-07,,,Bengaluru,Google Ads,
+U0150,2026-09-01,2026-09-13,2026-09-16,Jaipur,Google Ads,1145
+U0151,2026-03-10,,,Nagpur,Instagram,
+U0152,2026-07-27,,,Hyderabad,Google Ads,
+U0153,2026-08-30,,,Chennai,Instagram,
+U0154,2026-03-23,,,Pune,Instagram,
+U0155,2026-04-02,,,Bengaluru,Instagram,
+U0156,2026-05-28,,,Bengaluru,WhatsApp,
+U0157,2026-02-03,2026-01-24,2026-02-22,Delhi,Instagram,572
+U0158,2026-06-21,2026-06-23,,Delhi,Google Ads,2526
+U0159,2026-03-10,2026-03-11,,Jaipur,Google Ads,289
+U0160,2026-01-04,,,Delhi,Google Ads,
+U0161,2026-02-02,2026-02-04,2026-02-25,Chennai,Organic,2002
+U0162,2026-04-09,2026-04-15,2026-04-17,Delhi,Organic,999
+U0163,2026-07-08,2026-07-13,,Kolkata,Instagram,1147
+U0164,2026-04-30,2026-05-03,2026-05-07,Kolkata,WhatsApp,843
+U0165,2026-03-13,2026-03-18,,Mumbai,Organic,1218
+U0166,2026-01-04,2026-01-05,2026-02-17,Mumbai,Referral,1997
+U0167,2026-05-25,2026-05-27,2026-06-24,Chennai,WhatsApp,1181
+U0168,2026-07-07,,,Pune,Google Ads,
+U0169,2026-08-11,,,Mumbai,Organic,
+U0170,2026-07-03,,,Pune,Google Ads,
+U0171,2026-04-09,,,Kolkata,Referral,
+U0172,2026-01-30,2026-01-30,2026-04-22,Kolkata,Organic,1523
+U0173,2026-07-13,2026-07-16,,Mumbai,Organic,369
+U0174,2026-03-25,,,Hyderabad,Instagram,
+U0175,2026-01-17,2026-01-17,,Mumbai,Referral,1008
+U0176,2026-10-30,,,Hyderabad,Instagram,
+U0177,2026-06-23,2026-06-23,2026-08-20,Jaipur,Instagram,557
+U0178,2026-05-27,2026-05-31,2026-07-09,Mumbai,Instagram,711
+U0179,2026-03-07,2026-03-08,,Bengaluru,Google Ads,958
+U0180,2026-03-28,,,Delhi,Google Ads,
+U0181,2026-06-26,,,Hyderabad,Instagram,
+U0182,2026-10-16,2026-10-17,,Delhi,Instagram,2524
+U0183,2026-01-14,,,Mumbai,Referral,
+U0184,2026-06-02,2026-06-02,,Mumbai,Google Ads,1641
+U0185,2026-01-11,2026-01-17,2026-01-27,Bengaluru,Google Ads,1171
+U0186,2026-07-28,2026-08-01,,Hyderabad,Google Ads,648
+U0187,2026-11-04,,,Delhi,Referral,
+U0188,2026-10-29,,,Chennai,Google Ads,
+U0189,2026-06-28,,,Chennai,Organic,
+U0190,2026-07-02,2026-07-05,2026-09-21,Mumbai,Instagram,1166
+U0191,2026-06-02,,,Indore,Google Ads,
+U0192,2026-02-22,2026-02-23,,Kolkata,Instagram,1909
+U0193,2026-01-12,2026-01-25,,Bengaluru,WhatsApp,1110
+U0194,2026-08-27,,,Jaipur,Organic,
+U0195,2026-01-17,2026-01-07,,Delhi,Referral,1964
+U0196,2026-11-09,2026-11-13,,Mumbai,WhatsApp,1209
+U0197,2026-09-17,2026-10-01,,Kolkata,Referral,436
+U0198,2026-05-20,2026-05-29,,Mumbai,WhatsApp,593
+U0199,2026-10-30,2026-11-06,,Mumbai,Instagram,452
+U0200,2026-08-10,2026-08-12,,Chennai,Google Ads,535
+U0201,2026-06-21,2026-07-02,,Hyderabad,Organic,1790
+U0202,2026-10-20,,,Bengaluru,Google Ads,
+U0203,2026-04-18,,,Kolkata,Organic,
+U0204,2026-02-22,2026-02-28,2026-03-12,Nagpur,Google Ads,535
+U0205,2026-05-13,2026-05-18,2026-06-28,Kolkata,Google Ads,1044
+U0206,2026-09-19,2026-09-24,2026-11-30,Mumbai,Organic,250
+U0207,2026-07-23,2026-07-30,2026-08-02,Delhi,Google Ads,606
+U0208,2026-06-08,2026-06-22,,Hyderabad,Referral,1919
+U0209,2026-05-08,2026-05-11,2026-05-17,Delhi,Google Ads,1576
+U0210,2026-07-04,,,Hyderabad,WhatsApp,
+U0211,2026-10-28,,,Pune,WhatsApp,
+U0212,2026-11-05,,,Kolkata,Instagram,
+U0213,2026-04-21,2026-05-03,2026-05-05,Delhi,Google Ads,2920
+U0214,2026-09-29,2026-09-30,,Mumbai,Organic,619
+U0215,2026-11-24,2026-11-26,,Bengaluru,Google Ads,1401
+U0216,2026-02-14,,,Mumbai,Organic,
+U0217,2026-04-17,,,Kolkata,Google Ads,
+U0218,2026-05-19,2026-05-21,,Hyderabad,Referral,1154
+U0219,2026-05-27,2026-06-14,,Nagpur,Instagram,2531
+U0220,2026-08-14,2026-08-20,,Hyderabad,,796
+U0221,2026-02-10,2026-02-14,2026-03-09,Pune,Organic,1320
+U0222,2026-09-29,,,Delhi,Organic,
+U0223,2026-05-20,,,Bengaluru,Google Ads,
+U0224,2026-02-23,,2026-03-29,Kolkata,Instagram,
+U0225,2026-03-04,,,Bengaluru,Google Ads,
+U0226,2026-08-23,2026-08-25,,Delhi,Google Ads,2769
+U0227,2026-09-28,2026-09-28,,Hyderabad,Instagram,652
+U0228,2026-06-23,,,Delhi,Google Ads,
+U0229,2026-05-08,2026-05-09,,Mumbai,Organic,421
+U0230,2026-01-26,,,Jaipur,WhatsApp,
+U0231,2026-07-30,2026-08-03,2026-08-18,Mumbai,Google Ads,687
+U0232,2026-06-23,2026-06-29,,Kolkata,Organic,1761
+U0233,2026-01-10,,,Bengaluru,WhatsApp,
+U0234,2026-05-30,,,Jaipur,Google Ads,
+U0235,2026-03-24,2026-03-26,2026-04-16,Hyderabad,Organic,2320
+U0236,2026-05-29,2026-06-02,2026-07-05,Hyderabad,Referral,760
+U0237,2026-05-31,2026-06-09,2026-10-24,Jaipur,Google Ads,3520
+U0238,2026-03-31,2026-03-31,,Bengaluru,Google Ads,674
+U0239,2026-06-10,,,Chennai,Referral,
+U0240,2026-05-02,,,Hyderabad,Organic,
+U0241,2026-09-04,,,Hyderabad,Google Ads,
+U0242,2026-09-12,2026-09-12,,Delhi,Google Ads,985
+U0243,2026-05-23,,,Jaipur,Instagram,
+U0244,2026-04-25,2026-05-02,,Mumbai,Instagram,591
+U0245,2026-01-09,,,Delhi,Instagram,
+U0246,2026-10-14,,,Bengaluru,WhatsApp,
+U0247,2026-05-07,,,Delhi,Google Ads,
+U0248,2026-08-23,,,Bengaluru,Instagram,
+U0249,2026-03-28,,,Hyderabad,WhatsApp,
+U0250,2026-09-09,2026-09-10,2026-10-21,Bengaluru,Organic,995
+U0251,2026-06-15,,,Indore,WhatsApp,
+U0252,2026-05-15,2026-05-19,2026-05-20,Pune,Google Ads,588
+U0253,2026-08-13,,,Mumbai,Instagram,
+U0254,2026-02-27,,,Hyderabad,Instagram,
+U0255,2026-08-13,2026-08-20,2026-09-07,Bengaluru,Instagram,1047
+U0256,2026-01-04,2026-01-13,,Pune,Organic,2337
+U0257,2026-11-20,2026-11-21,,Bengaluru,WhatsApp,394
+U0258,2026-05-16,,,Mumbai,Organic,
+U0259,2026-11-11,2026-11-12,2026-11-27,Delhi,Instagram,1539
+U0260,2026-06-05,,,Pune,Google Ads,
+U0261,2026-05-16,2026-06-01,2026-06-12,Hyderabad,Organic,991
+U0262,2026-05-09,,,Bengaluru,Google Ads,
+U0263,2026-03-26,2026-03-27,2026-04-11,Delhi,Google Ads,943
+U0264,2026-02-04,,,Hyderabad,Referral,
+U0265,2026-02-06,2026-02-07,,Mumbai,Instagram,467
+U0266,2026-01-15,,,Mumbai,Organic,
+U0267,2026-08-10,2026-08-10,,Mumbai,Google Ads,1308
+U0268,2026-10-21,2026-10-21,,Bengaluru,Referral,2895
+U0269,2026-01-10,2026-01-18,2026-02-09,Bengaluru,Referral,2620
+U0270,2026-05-11,2026-05-17,,Pune,Google Ads,2122
+U0271,2026-09-30,2026-10-14,,Delhi,WhatsApp,1116
+U0272,2026-10-17,,,Mumbai,Instagram,
+U0273,2026-05-21,,,Nagpur,Google Ads,
+U0274,2026-10-06,,,Pune,WhatsApp,
+U0275,2026-07-23,2026-07-27,2026-07-30,Kolkata,Google Ads,1693
+U0276,2026-07-11,,,Hyderabad,Instagram,
+U0277,2026-04-24,,,Chennai,Google Ads,
+U0278,2026-10-16,2026-10-21,,Kolkata,Instagram,843
+U0279,2026-03-17,2026-03-17,2026-04-05,Bengaluru,Instagram,596
+U0280,2026-11-14,,,Pune,Instagram,
+U0281,2026-01-07,,,Bengaluru,Organic,
+U0282,2026-08-01,2026-08-03,,Pune,Google Ads,1512
+U0283,2026-10-06,,,Chennai,Google Ads,
+U0284,2026-01-01,,,Bengaluru,Instagram,
+U0285,2026-09-29,2026-10-04,2026-10-06,Mumbai,Organic,1466
+U0286,2026-08-03,,,Indore,Google Ads,
+U0287,2026-02-23,2026-03-01,,Pune,Google Ads,708
+U0288,2026-06-14,,,Jaipur,Google Ads,
+U0289,2026-03-12,2026-03-12,,Bengaluru,WhatsApp,383
+U0290,2026-09-22,,,Kolkata,Organic,
+U0291,2026-07-29,,,Indore,Google Ads,
+U0292,2026-04-30,2026-04-20,,Hyderabad,Referral,867
+U0293,2026-07-21,2026-07-24,2026-07-30,Bengaluru,Google Ads,559
+U0294,2026-08-20,2026-08-20,,Chennai,Google Ads,1701
+U0295,2026-08-14,2026-08-19,2026-08-20,Mumbai,WhatsApp,563
+U0296,2026-05-02,2026-05-10,2026-08-11,Delhi,Instagram,863
+U0297,2026-09-28,2026-09-29,2026-10-23,Pune,Google Ads,1295
+U0298,2026-07-15,2026-07-17,,Delhi,WhatsApp,1584
+U0299,2026-01-07,2026-01-09,2026-02-27,Delhi,Referral,1946
+U0300,2026-05-31,,,Pune,Organic,
+U0301,2026-05-13,2026-05-19,2026-09-16,Bengaluru,Instagram,867
+U0302,2026-03-12,2026-03-19,2026-03-21,Bengaluru,Google Ads,709
+U0303,2026-10-10,,,Delhi,Organic,
+U0304,2026-04-17,2026-04-18,2026-06-03,Bengaluru,Referral,1446
+U0305,2026-01-14,2026-01-14,,Bengaluru,Referral,614
+U0306,2026-01-22,2026-02-13,,Jaipur,Organic,405
+U0307,2026-03-15,,,Delhi,WhatsApp,
+U0308,2026-07-28,2026-07-28,,Delhi,Google Ads,1358
+U0309,2026-03-17,2026-03-29,,Chennai,Referral,1108
+U0310,2026-10-26,,,Bengaluru,Google Ads,
+U0311,2026-02-02,2026-02-05,,Hyderabad,Instagram,623
+U0312,2026-07-18,2026-07-18,,Indore,Instagram,1243
+U0313,2026-11-17,,,Indore,Google Ads,
+U0314,2026-02-26,2026-03-03,,Indore,WhatsApp,441
+U0315,2026-11-24,,,Bengaluru,Instagram,
+U0316,2026-06-29,2026-07-02,2026-08-17,Mumbai,WhatsApp,1122
+U0317,2026-07-27,2026-08-02,,Indore,WhatsApp,484
+U0318,2026-03-28,2026-04-03,,Delhi,Google Ads,951
+U0319,2026-07-27,2026-08-05,,Pune,Referral,1211
+U0320,2026-05-09,2026-05-26,2026-07-17,Bengaluru,Instagram,1610
+U0321,2026-04-17,2026-04-17,,Hyderabad,Instagram,360
+U0322,2026-01-01,,,Bengaluru,Google Ads,
+U0323,2026-05-04,2026-05-05,,Kolkata,Google Ads,1280
+U0324,2026-11-17,2026-11-18,,Kolkata,Organic,1209
+U0325,2026-07-22,,,Delhi,Organic,
+U0326,2026-06-24,2026-06-29,,Kolkata,Referral,567
+U0327,2026-07-29,2026-08-01,,Pune,Referral,1320
+U0328,2026-07-10,,,Jaipur,Instagram,
+U0329,2026-02-22,2026-02-24,,Mumbai,Referral,479
+U0330,2026-02-01,2026-01-30,,Mumbai,Google Ads,2216
+U0331,2026-11-09,,,Chennai,WhatsApp,
+U0332,2026-02-14,2026-03-11,2026-04-05,Pune,Google Ads,641
+U0333,2026-08-21,2026-08-22,2026-08-23,Chennai,,1556
+U0334,2026-10-22,,,Nagpur,Google Ads,
+U0335,2026-05-10,,,Chennai,Google Ads,
+U0336,2026-10-10,2026-10-10,,Bengaluru,Google Ads,1279
+U0337,2026-10-05,,,Pune,Google Ads,
+U0338,2026-08-13,,,Bengaluru,Google Ads,
+U0339,2026-08-03,,,Bengaluru,Instagram,
+U0340,2026-08-21,2026-08-25,,Mumbai,WhatsApp,524
+U0341,2026-07-27,,,Delhi,Google Ads,
+U0342,2026-11-08,2026-11-11,,Chennai,Instagram,250
+U0343,2026-08-22,2026-08-27,,Hyderabad,Referral,1978
+U0344,2026-08-14,,,Pune,Instagram,
+U0345,2026-08-04,2026-07-29,2026-08-10,Nagpur,Organic,2114
+U0346,2026-07-20,2026-07-30,2026-08-09,Delhi,Google Ads,1397
+U0347,2026-05-11,,,Pune,Instagram,
+U0348,2026-02-19,,,Mumbai,Google Ads,
+U0349,2026-07-30,,,Bengaluru,Organic,
+U0350,2026-03-18,2026-03-24,,Delhi,Referral,1083
+U0351,2026-07-19,2026-07-19,2026-08-30,Hyderabad,Instagram,1087
+U0352,2026-03-15,2026-03-16,,Nagpur,Instagram,646
+U0353,2026-06-15,2026-06-16,,Mumbai,Referral,1051
+U0354,2026-01-15,,,Delhi,Google Ads,
+U0355,2026-07-01,2026-07-03,,Bengaluru,Google Ads,1068
+U0356,2026-05-19,,,Delhi,Referral,
+U0357,2026-02-07,2026-02-24,,Delhi,WhatsApp,3009
+U0358,2026-01-16,2026-01-16,,Nagpur,Organic,1135
+U0359,2026-10-17,,,Kolkata,Instagram,
+U0360,2026-10-31,,,Chennai,Organic,
+U0361,2026-01-28,,,Chennai,Organic,
+U0362,2026-07-28,,,Delhi,Instagram,
+U0363,2026-08-08,2026-08-09,,Jaipur,Organic,1039
+U0364,2026-04-22,2026-04-24,,Chennai,Organic,652
+U0365,2026-05-18,,,Nagpur,Instagram,
+U0366,2026-03-30,2026-04-03,,Delhi,Instagram,1771
+U0367,2026-07-06,2026-07-09,,Kolkata,Instagram,392
+U0368,2026-09-04,2026-08-28,,Mumbai,Instagram,323
+U0369,2026-11-27,2026-11-29,,Delhi,Referral,854
+U0370,2026-10-28,2026-11-11,,Bengaluru,WhatsApp,1513
+U0371,2026-08-25,2026-09-02,,Jaipur,Referral,877
+U0372,2026-11-29,,,Bengaluru,Organic,
+U0373,2026-01-21,2026-02-03,2026-02-12,Delhi,Referral,656
+U0374,2026-01-29,2026-02-13,,Mumbai,Organic,716
+U0375,2026-02-22,,,Bengaluru,Google Ads,
+U0376,2026-05-29,,,Hyderabad,Instagram,
+U0377,2026-06-13,,,Kolkata,Organic,
+U0378,2026-11-22,2026-11-23,,Hyderabad,WhatsApp,1712
+U0379,2026-02-04,,,Bengaluru,Google Ads,
+U0380,2026-07-16,,,Delhi,Organic,
+U0381,2026-06-09,,,Jaipur,Organic,
+U0382,2026-09-25,,,Kolkata,Instagram,
+U0383,2026-07-13,,,Delhi,Instagram,
+U0384,2026-05-09,,,Pune,WhatsApp,
+U0385,2026-08-24,2026-08-30,,Jaipur,Google Ads,433
+U0386,2026-10-20,,,Bengaluru,Google Ads,
+U0387,2026-07-31,2026-08-03,2026-10-18,Mumbai,Referral,1050
+U0388,2026-11-19,,,Chennai,Organic,
+U0389,2026-04-06,,,Bengaluru,Instagram,
+U0390,2026-03-31,,,Bengaluru,Instagram,
+U0391,2026-11-26,2026-11-27,,Hyderabad,Organic,2975
+U0392,2026-04-22,2026-04-28,2026-05-25,Hyderabad,Google Ads,940
+U0393,2026-08-13,2026-08-13,,Pune,Organic,1765
+U0394,2026-05-20,,,Bengaluru,Instagram,
+U0395,2026-10-19,,,Mumbai,Instagram,
+U0396,2026-11-18,,,Hyderabad,Google Ads,
+U0397,2026-11-02,,,Kolkata,Referral,
+U0398,2026-01-23,2026-02-16,2026-02-22,Delhi,WhatsApp,1798
+U0399,2026-05-10,2026-05-17,2026-07-18,Pune,WhatsApp,632
+U0400,2026-07-22,,,Pune,Organic,
+U0401,2026-05-15,,,Chennai,Instagram,
+U0402,2026-07-12,2026-07-27,2026-08-20,Indore,Google Ads,713
+U0403,2026-10-25,2026-11-02,,Pune,Organic,2320
+U0404,2026-09-14,2026-09-14,2026-09-22,Bengaluru,Google Ads,1441
+U0405,2026-04-01,2026-04-04,,Delhi,Referral,1474
+U0406,2026-01-27,2026-02-03,2026-02-05,Mumbai,Instagram,1127
+U0407,2026-04-28,2026-05-05,,Kolkata,Instagram,3156
+U0408,2026-02-23,,,Mumbai,WhatsApp,
+U0409,2026-06-20,,,Kolkata,Google Ads,
+U0410,2026-09-22,,,Bengaluru,Instagram,
+U0411,2026-01-20,,,Indore,Organic,
+U0412,2026-11-12,,,Mumbai,Google Ads,
+U0413,2026-10-31,2026-11-08,,Hyderabad,Instagram,1496
+U0414,2026-06-30,,,Mumbai,Instagram,
+U0415,2026-09-24,2026-10-02,2026-10-12,Mumbai,WhatsApp,1460
+U0416,2026-06-22,2026-06-27,,Mumbai,WhatsApp,1435
+U0417,2026-09-28,2026-10-02,,Delhi,Organic,689
+U0418,2026-08-26,,,Bengaluru,Google Ads,
+U0419,2026-03-26,2026-03-29,2026-04-02,Mumbai,Organic,874
+U0420,2026-03-08,2026-03-08,,Bengaluru,Referral,1608
+U0421,2026-04-19,,,Delhi,Referral,
+U0422,2026-10-04,,,Nagpur,Google Ads,
+U0423,2026-01-22,2026-02-12,,Pune,Organic,1373
+U0424,2026-01-09,2026-01-15,,Bengaluru,Google Ads,500
+U0425,2026-11-08,,,Pune,Organic,
+U0426,2026-07-30,2026-08-02,,Bengaluru,Referral,2824
+U0427,2026-03-12,2026-03-27,,Hyderabad,Instagram,1229
+U0428,2026-10-09,,,Hyderabad,Instagram,
+U0429,2026-11-21,2026-11-28,,Pune,Google Ads,965
+U0430,2026-02-12,,,Bengaluru,WhatsApp,
+U0431,2026-05-13,,,Chennai,Instagram,
+U0432,2026-05-01,2026-05-02,,Bengaluru,Instagram,927
+U0433,2026-07-20,2026-08-04,,Mumbai,Instagram,1067
+U0434,2026-04-02,,,Pune,Referral,
+U0435,2026-01-14,2026-01-19,,Nagpur,Referral,659
+U0436,2026-09-17,,,Bengaluru,Organic,
+U0437,2026-10-16,2026-10-17,,Pune,Instagram,1357
+U0438,2026-03-01,2026-03-05,,Delhi,Organic,1243
+U0439,2026-10-31,2026-11-05,2026-11-16,Pune,WhatsApp,1170
+U0440,2026-05-14,2026-05-14,,Bengaluru,Organic,2215
+U0441,2026-03-25,,,Indore,WhatsApp,
+U0442,2026-07-14,,,Bengaluru,Referral,
+U0443,2026-05-28,2026-05-28,,Chennai,WhatsApp,815
+U0444,2026-01-14,2026-01-15,,Bengaluru,Instagram,1785
+U0445,2026-07-31,2026-07-31,2026-08-03,Hyderabad,Organic,2152
+U0446,2026-05-06,,,Mumbai,Google Ads,
+U0447,2026-07-16,2026-07-21,,Mumbai,Referral,250
+U0448,2026-02-28,,,Delhi,Google Ads,
+U0449,2026-01-11,2026-01-11,,Delhi,Instagram,1184
+U0450,2026-03-31,,,Pune,Organic,
+U0451,2026-04-20,2026-04-22,,Jaipur,Google Ads,1885
+U0452,2026-02-26,2026-03-03,2026-03-05,Kolkata,Instagram,2605
+U0453,2026-06-24,2026-07-03,2026-08-22,Pune,Referral,441
+U0454,2026-05-11,,,Pune,Organic,
+U0455,2026-02-26,2026-02-26,,Bengaluru,Instagram,1488
+U0456,2026-01-14,,,Kolkata,Instagram,
+U0457,2026-08-09,2026-08-12,,Indore,Instagram,810
+U0458,2026-03-23,2026-03-25,,Pune,Instagram,3478
+U0459,2026-02-05,2026-02-12,2026-04-18,Indore,Referral,372
+U0460,2026-03-14,,,Bengaluru,Instagram,
+U0461,2026-07-02,,,Chennai,Instagram,
+U0462,2026-08-15,,,Mumbai,Instagram,
+U0463,2026-03-03,,,Mumbai,Instagram,
+U0464,2026-08-18,2026-08-23,,Delhi,Referral,1617
+U0465,2026-08-09,,,Mumbai,Organic,
+U0466,2026-05-17,2026-05-26,2026-07-14,Nagpur,Referral,2603
+U0467,2026-03-16,,,Mumbai,Instagram,
+U0468,,,,Pune,Google Ads,
+U0469,2026-05-04,2026-05-23,,Kolkata,WhatsApp,950
+U0470,2026-06-26,,,Chennai,Google Ads,
+U0471,2026-02-08,,,Bengaluru,Instagram,
+U0472,2026-06-23,2026-06-26,2026-08-05,Jaipur,Organic,2713
+U0473,2026-07-16,,,Hyderabad,Instagram,
+U0474,2026-06-22,2026-06-29,,Delhi,Referral,1251
+U0475,2026-06-16,,,Bengaluru,Organic,
+U0476,2026-05-07,2026-05-09,2026-06-27,Mumbai,WhatsApp,1131
+U0477,2026-11-19,,,Bengaluru,Instagram,
+U0478,2026-04-01,2026-04-11,2026-04-14,Delhi,WhatsApp,984
+U0479,2026-07-06,,,Pune,Instagram,
+U0480,2026-01-07,2026-01-08,,Chennai,Google Ads,716
+U0481,2026-11-23,2026-11-24,,Hyderabad,Instagram,520
+U0482,2026-02-13,,,Pune,Google Ads,
+U0483,2026-02-27,2026-03-09,2026-04-26,Mumbai,,884
+U0484,2026-02-16,,,Hyderabad,Google Ads,
+U0485,2026-07-14,,,Pune,WhatsApp,
+U0486,2026-04-14,2026-04-15,2026-04-21,Bengaluru,WhatsApp,2013
+U0487,2026-10-12,,,Mumbai,Google Ads,
+U0488,2026-04-01,2026-04-19,2026-05-11,Bengaluru,Organic,855
+U0489,2026-03-27,2026-04-10,2026-05-18,Kolkata,Google Ads,834
+U0490,2026-05-25,2026-06-01,2026-10-15,Delhi,WhatsApp,2493
+U0491,2026-07-22,2026-08-03,2026-08-25,Delhi,Google Ads,1426
+U0492,2026-10-16,,,Bengaluru,Referral,
+U0493,2026-03-12,2026-03-13,2026-05-31,Pune,Referral,1413
+U0494,2026-11-04,2026-11-06,,Nagpur,Referral,1707
+U0495,2026-05-26,2026-05-25,,Chennai,WhatsApp,612
+U0496,2026-05-11,,,Delhi,Google Ads,
+U0497,2026-03-26,,,Pune,Google Ads,
+U0498,2026-07-08,2026-07-16,2026-08-23,Bengaluru,Instagram,1038
+U0499,2026-03-01,,,Nagpur,Instagram,
+U0500,2026-11-09,2026-11-17,2026-11-28,Delhi,Google Ads,1357
+U0501,2026-06-16,2026-06-18,2026-07-28,Mumbai,Organic,1777
+U0502,2026-08-14,2026-08-14,2026-11-09,Chennai,Organic,1413
+U0503,2026-09-20,,,Mumbai,Google Ads,
+U0504,2026-01-16,,,Kolkata,Organic,
+U0505,2026-05-26,,,Hyderabad,Google Ads,
+U0506,2026-05-22,2026-05-24,,Mumbai,Google Ads,1012
+U0507,2026-01-07,,,Pune,WhatsApp,
+U0508,2026-09-16,2026-10-18,,Kolkata,Google Ads,293
+U0509,2026-01-02,,,Delhi,Organic,
+U0510,2026-05-12,,,Delhi,Google Ads,
+U0511,2026-03-08,,,Delhi,Google Ads,
+U0512,2026-11-10,2026-11-10,,Jaipur,Google Ads,2299
+U0513,2026-01-03,,,Delhi,Google Ads,
+U0514,2026-03-16,,,Bengaluru,Referral,
+U0515,2026-08-18,,,Mumbai,Referral,
+U0516,2026-09-17,,,Chennai,Organic,
+U0517,2026-11-23,,,Nagpur,Organic,
+U0518,2026-08-12,2026-08-25,,Delhi,WhatsApp,899
+U0519,2026-01-11,2026-01-28,,Chennai,WhatsApp,646
+U0520,2026-08-12,2026-08-12,,Nagpur,Instagram,338
+U0521,2026-01-25,2026-01-25,,Delhi,Referral,600
+U0522,2026-04-20,,,Chennai,Google Ads,
+U0523,2026-01-13,2026-01-13,,Chennai,Organic,4000
+U0524,2026-04-14,2026-04-16,,Jaipur,Google Ads,1353
+U0525,2026-10-26,2026-10-29,,Delhi,Instagram,1619
+U0526,2026-05-24,2026-06-08,,Kolkata,Instagram,1332
+U0527,2026-08-03,,,Pune,Google Ads,
+U0528,2026-08-19,2026-08-20,,Delhi,Google Ads,2263
+U0529,2026-06-20,,,Hyderabad,WhatsApp,
+U0530,2026-05-04,,,Delhi,Google Ads,
+U0531,2026-08-04,,,Hyderabad,Google Ads,
+U0532,2026-11-17,2026-11-21,2026-11-24,Bengaluru,Organic,748
+U0533,2026-03-28,2026-03-28,,Chennai,Google Ads,1692
+U0534,2026-07-18,2026-07-20,,Bengaluru,Organic,979
+U0535,2026-10-12,2026-10-21,,Indore,Instagram,2408
+U0536,2026-05-27,2026-06-06,2026-06-11,Nagpur,Google Ads,873
+U0537,2026-06-02,,,Delhi,Google Ads,
+U0538,2026-07-31,2026-08-26,2026-08-27,Pune,WhatsApp,1200
+U0539,2026-03-17,2026-03-26,,Pune,Referral,773
+U0540,2026-02-13,2026-02-15,2026-03-16,Mumbai,Referral,2099
+U0541,2026-10-12,,,Delhi,Google Ads,
+U0542,2026-08-23,,,Delhi,WhatsApp,
+U0543,2026-06-10,,,Delhi,Google Ads,
+U0544,2026-02-19,2026-02-21,2026-03-09,Delhi,Google Ads,1561
+U0545,2026-04-29,2026-05-21,2026-05-24,Delhi,Organic,1821
+U0546,2026-10-01,2026-10-09,,Nagpur,Referral,2208
+U0547,2026-01-26,,,Hyderabad,WhatsApp,
+U0548,2026-01-18,2026-01-20,2026-01-24,Bengaluru,Google Ads,673
+U0549,2026-01-08,,,Mumbai,WhatsApp,
+U0550,2026-08-13,2026-08-13,2026-09-09,Delhi,Instagram,1292
+U0551,2026-01-20,2026-01-20,2026-02-15,Mumbai,Google Ads,1370
+U0552,2026-09-10,,,Kolkata,Referral,
+U0553,2026-01-26,2026-01-27,2026-02-20,Chennai,Organic,4000
+U0554,2026-03-08,,,Nagpur,Google Ads,
+U0555,2026-07-08,2026-07-09,2026-10-01,Delhi,Referral,771
+U0556,2026-02-09,,,Mumbai,WhatsApp,
+U0557,2026-11-22,,,Bengaluru,WhatsApp,
+U0558,2026-09-11,,,Mumbai,Google Ads,
+U0559,2026-07-21,2026-07-23,2026-08-09,Bengaluru,Instagram,1217
+U0560,2026-04-07,2026-04-13,,Mumbai,Instagram,288
+U0561,2026-03-09,2026-03-09,,Indore,Google Ads,1049
+U0562,2026-06-17,2026-07-06,2026-09-11,Nagpur,,436
+U0563,2026-04-14,,,Bengaluru,Google Ads,
+U0564,2026-04-22,2026-04-24,2026-05-18,Hyderabad,Instagram,593
+U0565,2026-03-14,,,Nagpur,Referral,
+U0566,2026-02-24,,,Bengaluru,Google Ads,
+U0567,2026-03-05,2026-03-11,,Hyderabad,Google Ads,1041
+U0568,2026-11-14,,,Mumbai,Google Ads,
+U0569,2026-10-30,2026-10-30,,Mumbai,Instagram,838
+U0570,2026-04-15,,,Mumbai,Referral,
+U0571,2026-03-19,,,Delhi,Google Ads,
+U0572,2026-06-08,2026-06-21,,Pune,Instagram,426
+U0573,2026-04-16,2026-04-16,,Mumbai,Referral,931
+U0574,2026-05-03,2026-05-07,,Kolkata,Referral,1927
+U0575,2026-10-07,,,Pune,Instagram,
+U0576,2026-10-02,,,Mumbai,Instagram,
+U0577,2026-07-22,,,Kolkata,Google Ads,
+U0578,2026-09-28,2026-10-11,,Delhi,Referral,4000
+U0579,2026-09-08,2026-09-10,,Delhi,Google Ads,1476
+U0580,2026-10-17,2026-10-17,,Indore,Referral,891
+U0581,2026-10-31,2026-11-21,,Mumbai,Google Ads,280
+U0582,2026-04-07,,,Pune,Instagram,
+U0583,2026-11-04,2026-11-04,,Chennai,Google Ads,545
+U0584,2026-07-29,,,Delhi,Instagram,
+U0585,2026-06-24,2026-06-24,2026-08-04,Jaipur,WhatsApp,1259
+U0586,2026-01-04,,,Mumbai,Organic,
+U0587,2026-01-26,,,Kolkata,Organic,
+U0588,2026-04-03,2026-04-04,,Jaipur,Referral,1213
+U0589,2026-06-15,2026-06-25,,Pune,Instagram,1544
+U0590,2026-06-23,,,Kolkata,Google Ads,
+U0591,2026-05-01,2026-05-03,2026-05-30,Jaipur,Google Ads,462
+U0592,2026-04-22,,,Kolkata,Referral,
+U0593,2026-07-01,,,Hyderabad,Referral,
+U0594,2026-11-26,2026-11-30,,Pune,Instagram,1240
+U0595,2026-11-16,,,Mumbai,Referral,
+U0596,2026-08-08,,,Delhi,Organic,
+U0597,2026-06-14,2026-06-15,2026-07-09,Hyderabad,Google Ads,1101
+U0598,2026-11-05,2026-11-26,,Delhi,Instagram,1575
+U0599,2026-01-01,2026-01-04,,Kolkata,Instagram,517
+U0600,2026-03-15,,,Mumbai,Google Ads,
+U0601,2026-04-14,2026-04-17,2026-05-22,Delhi,WhatsApp,939
+U0602,2026-07-31,2026-08-04,,Hyderabad,Google Ads,1399
+U0603,2026-06-04,,,Pune,Google Ads,
+U0604,,,,Delhi,Instagram,
+U0605,2026-06-28,2026-06-30,2026-07-08,Chennai,Referral,3421
+U0606,2026-08-13,2026-08-13,2026-09-15,Bengaluru,Referral,1490
+U0607,2026-08-03,,,Mumbai,,
+U0608,2026-09-06,2026-09-10,,Bengaluru,WhatsApp,1073
+U0609,2026-08-15,,,Delhi,Instagram,
+U0610,2026-08-29,,,Mumbai,Google Ads,
+U0611,2026-01-06,2026-01-15,2026-02-21,Chennai,Instagram,1035
+U0612,,2026-04-20,2026-07-01,Pune,Google Ads,629
+U0613,2026-10-02,2026-10-09,,Mumbai,Organic,1450
+U0614,2026-10-20,,,Hyderabad,Google Ads,
+U0615,2026-04-23,2026-04-29,,Chennai,Instagram,2430
+U0616,2026-05-07,,,Bengaluru,Google Ads,
+U0617,2026-02-09,,,Kolkata,Instagram,
+U0618,2026-07-14,2026-07-18,,Hyderabad,Instagram,1318
+U0619,2026-09-13,,,Chennai,Google Ads,
+U0620,2026-11-11,,,Nagpur,Google Ads,
+U0621,2026-01-24,2026-01-25,2026-02-09,Pune,Referral,809
+U0622,2026-09-21,2026-09-11,,Bengaluru,Instagram,926
+U0623,2026-06-25,,,Bengaluru,Google Ads,
+U0624,2026-02-28,,,Bengaluru,Google Ads,
+U0625,2026-11-20,,,Hyderabad,WhatsApp,
+U0626,2026-09-23,,,Pune,Google Ads,
+U0627,2026-03-06,2026-03-07,2026-03-11,Jaipur,Instagram,2007
+U0628,2026-04-13,,,Mumbai,Organic,
+U0629,2026-04-24,2026-05-02,2026-07-11,Hyderabad,Google Ads,1602
+U0630,2026-04-17,,,Hyderabad,,
+U0631,2026-02-25,,,Bengaluru,WhatsApp,
+U0632,2026-05-05,2026-05-06,2026-09-10,Jaipur,Organic,1243
+U0633,2026-11-25,,,Chennai,Instagram,
+U0634,2026-05-21,2026-05-27,,Hyderabad,Instagram,802
+U0635,2026-02-02,,2026-02-28,Mumbai,Organic,
+U0636,2026-10-24,2026-10-24,,Mumbai,Referral,1094
+U0637,2026-04-30,2026-04-30,,Nagpur,Organic,484
+U0638,2026-07-20,,,Bengaluru,Organic,
+U0639,2026-10-30,2026-11-01,2026-11-25,Hyderabad,Google Ads,650
+U0640,2026-04-19,2026-04-22,,Pune,Referral,652
+U0641,2026-02-22,,,Delhi,Google Ads,
+U0642,2026-03-28,2026-03-28,2026-07-09,Pune,Google Ads,934
+U0643,2026-05-31,,,Pune,Google Ads,
+U0644,2026-10-26,2026-10-27,2026-11-17,Pune,Google Ads,1575
+U0645,2026-08-06,2026-08-10,,Delhi,Instagram,985
+U0646,2026-01-13,2026-01-16,2026-01-26,Bengaluru,WhatsApp,935
+U0647,2026-10-28,,,Pune,Instagram,
+U0648,2026-02-10,,,Mumbai,Google Ads,
+U0649,2026-07-26,,,Nagpur,Instagram,
+U0650,2026-11-09,,,Bengaluru,Organic,
+U0651,2026-06-09,2026-06-13,2026-07-28,Bengaluru,Referral,2105
+U0652,2026-08-22,2026-09-03,,Mumbai,Organic,2609
+U0653,2026-06-10,,,Delhi,Referral,
+U0654,2026-08-19,2026-08-23,,Jaipur,Referral,550
+U0655,2026-11-13,,,Pune,WhatsApp,
+U0656,2026-07-10,,,Jaipur,Referral,
+U0657,2026-07-27,,,Mumbai,Organic,
+U0658,2026-01-29,2026-02-03,2026-02-08,Hyderabad,Organic,3437
+U0659,2026-03-12,,,Nagpur,Google Ads,
+U0660,2026-05-03,2026-05-03,,Hyderabad,Instagram,4000
+U0661,2026-08-16,,,Pune,Instagram,
+U0662,2026-04-30,,,Kolkata,Referral,
+U0663,2026-09-08,2026-10-08,,Mumbai,Google Ads,1397
+U0664,2026-05-16,2026-05-16,2026-06-03,Mumbai,Referral,1179
+U0665,2026-07-20,,,Bengaluru,Google Ads,
+U0666,2026-05-26,2026-05-26,2026-09-24,Bengaluru,Referral,1008
+U0667,2026-04-26,,,Mumbai,Referral,
+U0668,2026-08-25,,,Mumbai,WhatsApp,
+U0669,2026-04-17,,,Mumbai,Google Ads,
+U0670,2026-01-01,2026-01-04,,Delhi,WhatsApp,1528
+U0671,2026-03-15,,,Delhi,,
+U0672,2026-07-16,,,Indore,WhatsApp,
+U0673,2026-11-30,,,Chennai,Organic,
+U0674,2026-08-31,2026-08-31,2026-09-07,Pune,Organic,1365
+U0675,2026-06-23,2026-06-30,,Delhi,Referral,1099
+U0676,2026-09-04,,,Mumbai,Organic,
+U0677,2026-09-01,,,Chennai,Instagram,
+U0678,2026-01-24,,,Bengaluru,WhatsApp,
+U0679,2026-02-03,2026-02-24,,Chennai,Instagram,1012
+U0680,2026-02-10,2026-02-10,,Pune,WhatsApp,1567
+U0681,2026-08-31,,,Nagpur,Google Ads,
+U0682,2026-02-11,2026-02-18,2026-03-28,Bengaluru,Google Ads,1420
+U0683,2026-06-30,,,Jaipur,Organic,
+U0684,2026-04-30,2026-05-19,,Mumbai,Referral,715
+U0685,2026-06-18,2026-06-20,,Jaipur,Instagram,2656
+U0686,2026-04-07,,,Pune,Instagram,
+U0687,2026-08-12,,,Mumbai,Organic,
+U0688,2026-04-14,2026-04-18,,Delhi,Google Ads,342
+U0689,2026-10-07,,,Mumbai,Instagram,
+U0690,2026-04-02,,,Delhi,Organic,
+U0691,2026-09-11,2026-09-11,,Pune,Referral,3243
+U0692,2026-03-20,2026-03-23,2026-03-26,Hyderabad,Google Ads,364
+U0693,2026-08-01,2026-08-02,2026-08-11,Hyderabad,Referral,1613
+U0694,2026-07-15,,,Hyderabad,Instagram,
+U0695,2026-04-01,2026-04-02,,Kolkata,Google Ads,405
+U0696,2026-04-25,,,Pune,Organic,
+U0697,2026-07-19,2026-07-29,,Kolkata,Instagram,2036
+U0698,2026-05-12,2026-05-12,,Bengaluru,,847
+U0699,2026-06-06,2026-06-07,2026-06-26,Indore,Instagram,663
+U0700,2026-05-07,2026-05-10,2026-05-24,Bengaluru,WhatsApp,1687
+U0701,2026-05-30,,,Chennai,Instagram,
+U0702,2026-09-15,2026-09-21,2026-10-25,Hyderabad,Organic,490
+U0703,2026-09-07,,,Delhi,Google Ads,
+U0704,2026-07-08,,2026-07-15,Pune,Referral,
+U0705,2026-02-16,,,Kolkata,Google Ads,
+U0706,2026-07-31,,,Pune,WhatsApp,
+U0707,2026-02-26,2026-02-28,,Bengaluru,Google Ads,741
+U0708,2026-07-28,,,Nagpur,Instagram,
+U0709,2026-04-13,,,Delhi,Organic,
+U0710,2026-03-30,2026-04-02,2026-05-01,Bengaluru,Organic,1489
+U0711,2026-07-11,2026-07-17,2026-08-21,Kolkata,Google Ads,1268
+U0712,2026-07-12,,,Mumbai,Google Ads,
+U0713,2026-01-01,,,Mumbai,Referral,
+U0714,2026-09-27,,,Hyderabad,Organic,
+U0715,2026-03-21,,,Pune,Instagram,
+U0716,2026-05-17,2026-05-20,,Hyderabad,Referral,1813
+U0717,2026-06-07,2026-06-07,2026-08-03,Chennai,Referral,1866
+U0718,2026-04-24,2026-04-30,,Bengaluru,Instagram,283
+U0719,2026-07-07,2026-07-10,,Bengaluru,Referral,680
+U0720,2026-05-30,,,Chennai,Referral,
+U0721,2026-08-01,,,Nagpur,Google Ads,
+U0722,2026-03-30,2026-04-13,2026-06-30,Delhi,Referral,1070
+U0723,2026-08-15,2026-08-17,2026-09-26,Chennai,Referral,250
+U0724,2026-09-12,2026-09-17,,Mumbai,Organic,768
+U0725,2026-04-08,,,Hyderabad,Google Ads,
+U0726,2026-08-18,2026-08-26,,Bengaluru,WhatsApp,3395
+U0727,2026-05-25,2026-05-26,2026-07-16,Mumbai,Organic,2972
+U0728,2026-11-08,,,Kolkata,Instagram,
+U0729,2026-04-25,,,Bengaluru,Instagram,
+U0730,2026-04-06,,,Nagpur,Organic,
+U0731,2026-01-28,2026-02-04,,Mumbai,Organic,825
+U0732,2026-07-27,2026-08-03,2026-08-16,Delhi,Referral,1099
+U0733,2026-01-07,2026-01-07,,Delhi,Referral,846
+U0734,2026-07-04,2026-07-11,,Indore,Referral,1862
+U0735,2026-01-16,2026-01-26,,Chennai,Referral,832
+U0736,2026-01-15,,,Kolkata,Referral,
+U0737,2026-06-29,2026-06-29,,Pune,Referral,613
+U0738,2026-01-21,2026-01-25,2026-03-03,Bengaluru,Google Ads,1203
+U0739,2026-05-08,2026-05-08,,Delhi,Organic,730
+U0740,2026-08-30,2026-09-03,,Bengaluru,Referral,647
+U0741,2026-02-06,2026-02-08,,Hyderabad,Google Ads,1977
+U0742,2026-02-17,,,Delhi,Organic,
+U0743,2026-11-04,2026-11-05,,Chennai,WhatsApp,3684
+U0744,2026-08-01,2026-08-06,2026-08-14,Hyderabad,WhatsApp,383
+U0745,2026-05-01,2026-05-02,,Kolkata,Instagram,641
+U0746,2026-06-22,,,Kolkata,Referral,
+U0747,2026-04-24,,,Mumbai,Organic,
+U0748,2026-09-05,2026-09-06,,Delhi,WhatsApp,2124
+U0749,2026-08-03,,,Delhi,Instagram,
+U0750,2026-02-09,2026-03-10,,Delhi,Google Ads,2021
+U0751,2026-01-21,2026-02-04,2026-02-13,Nagpur,Referral,1191
+U0752,2026-07-26,2026-07-28,2026-09-04,Bengaluru,Instagram,1993
+U0753,2026-11-07,2026-11-07,,Mumbai,Instagram,2055
+U0754,2026-07-03,2026-07-08,2026-07-18,Jaipur,WhatsApp,1154
+U0755,2026-03-30,,,Delhi,Instagram,
+U0756,2026-01-28,,,Pune,Google Ads,
+U0757,2026-06-10,,,Chennai,Instagram,
+U0758,2026-11-20,2026-11-27,,Mumbai,Organic,672
+U0759,2026-04-30,2026-05-08,2026-06-02,Delhi,Organic,4000
+U0760,2026-02-13,2026-02-15,2026-03-17,Delhi,Instagram,1032
+U0761,2026-07-06,,,Delhi,Referral,
+U0762,2026-11-20,2026-11-25,,Mumbai,Google Ads,974
+U0763,2026-02-14,,,Kolkata,Google Ads,
+U0764,2026-01-01,2026-01-12,,Bengaluru,WhatsApp,1749
+U0765,2026-08-23,2026-08-25,2026-09-07,Pune,WhatsApp,1605
+U0766,2026-03-03,,,Bengaluru,Instagram,
+U0767,2026-10-04,2026-10-13,,Pune,Google Ads,1927
+U0768,2026-07-17,2026-07-17,2026-07-25,Delhi,WhatsApp,881
+U0769,,,,Pune,Instagram,
+U0770,2026-10-27,2026-10-29,,Indore,Referral,1660
+U0771,2026-11-20,,,Mumbai,WhatsApp,
+U0772,2026-11-14,2026-11-24,,Chennai,Organic,1151
+U0773,2026-11-15,2026-11-20,,Delhi,Instagram,777
+U0774,2026-05-12,,,Bengaluru,Google Ads,
+U0775,2026-04-18,2026-04-18,,Nagpur,Organic,1234
+U0776,2026-02-06,,,Kolkata,WhatsApp,
+U0777,2026-03-02,,2026-04-11,Mumbai,Instagram,
+U0778,2026-08-11,,,Jaipur,Instagram,
+U0779,2026-04-14,2026-04-17,2026-05-05,Hyderabad,WhatsApp,1243
+U0780,2026-10-30,2026-11-03,2026-11-24,Jaipur,Google Ads,471
+U0781,2026-02-04,,,Nagpur,Google Ads,
+U0782,2026-11-22,2026-11-25,,Kolkata,Organic,977
+U0783,2026-06-30,,,Delhi,Instagram,
+U0784,2026-04-04,2026-04-26,,Mumbai,Referral,1982
+U0785,2026-07-26,2026-07-28,,Pune,Organic,1997
+U0786,2026-01-09,2026-01-09,,Bengaluru,Google Ads,1085
+U0787,2026-07-27,,,Delhi,Instagram,
+U0788,2026-06-12,2026-06-14,,Hyderabad,Referral,4000
+U0789,2026-07-19,,,Mumbai,WhatsApp,
+U0790,2026-11-07,2026-11-13,2026-11-26,Bengaluru,Organic,985
+U0791,2026-01-09,,,Bengaluru,Google Ads,
+U0792,2026-07-26,,,Hyderabad,WhatsApp,
+U0793,2026-11-14,,,Pune,Google Ads,
+U0794,2026-06-20,2026-06-22,,Chennai,Google Ads,1943
+U0795,2026-06-06,,,Nagpur,Google Ads,
+U0796,2026-11-29,,,Kolkata,Referral,
+U0797,2026-08-23,,,Mumbai,Google Ads,
+U0798,2026-03-21,,,Hyderabad,Referral,
+U0799,2026-09-20,,,Bengaluru,Google Ads,
+U0800,2026-02-06,,,Mumbai,Organic,
+U0801,2026-10-23,2026-11-01,,Nagpur,Organic,1172
+U0802,2026-06-09,,,Mumbai,Instagram,
+U0803,2026-01-03,2026-01-11,2026-04-05,Chennai,WhatsApp,1691
+U0804,2026-10-29,2026-11-18,,Pune,Google Ads,284
+U0805,2026-02-23,2026-03-06,2026-03-26,Kolkata,Instagram,1133
+U0806,2026-03-23,2026-03-27,,Pune,Google Ads,2506
+U0807,2026-11-15,,,Jaipur,Google Ads,
+U0808,2026-07-07,,,Delhi,Organic,
+U0809,2026-02-16,,,Chennai,Referral,
+U0810,2026-11-13,2026-11-08,,Delhi,Instagram,591
+U0811,2026-06-02,,,Pune,Instagram,
+U0812,2026-02-07,2026-02-07,,Mumbai,Google Ads,1394
+U0813,2026-04-09,2026-04-16,,Mumbai,Referral,684
+U0814,,2026-11-16,,Indore,Google Ads,975
+U0815,2026-10-16,2026-10-17,2026-11-04,Delhi,WhatsApp,447
+U0816,2026-02-14,2026-02-15,2026-04-24,Chennai,Google Ads,741
+U0817,2026-01-02,2026-01-10,,Bengaluru,Organic,1452
+U0818,2026-01-23,,,Kolkata,Organic,
+U0819,2026-06-04,2026-06-15,2026-07-09,Mumbai,Google Ads,1325
+U0820,2026-05-06,,,Mumbai,Google Ads,
+U0821,2026-09-08,2026-09-08,2026-10-26,Delhi,Google Ads,1236
+U0822,2026-10-09,2026-10-11,,Mumbai,Referral,1300
+U0823,2026-06-12,,,Nagpur,WhatsApp,
+U0824,2026-07-09,2026-07-17,,Mumbai,Organic,2651
+U0825,2026-09-01,2026-09-13,,Kolkata,Referral,1847
+U0826,2026-01-13,,,Hyderabad,Google Ads,
+U0827,2026-05-21,2026-05-30,2026-07-15,Pune,Google Ads,300
+U0828,2026-07-13,,,Bengaluru,Instagram,
+U0829,2026-11-08,2026-11-13,2026-11-29,Chennai,WhatsApp,590
+U0830,2026-02-20,2026-03-10,,Delhi,Organic,1175
+U0831,2026-11-09,2026-11-12,,Jaipur,WhatsApp,434
+U0832,2026-03-04,2026-03-04,,Bengaluru,Google Ads,1092
+U0833,2026-11-23,,,Mumbai,Google Ads,
+U0834,2026-09-22,2026-10-04,2026-11-05,Bengaluru,Organic,3020
+U0835,2026-10-23,,,Hyderabad,Organic,
+U0836,2026-07-16,,,Mumbai,Google Ads,
+U0837,2026-09-20,,,Delhi,Google Ads,
+U0838,2026-09-06,2026-09-07,2026-10-02,Hyderabad,Organic,715
+U0839,2026-08-31,2026-09-18,,Mumbai,Instagram,1872
+U0840,2026-01-17,2026-01-20,,Jaipur,Instagram,566
+U0841,2026-03-21,2026-03-28,,Pune,Organic,3148
+U0842,2026-03-15,,,Delhi,Google Ads,
+U0843,2026-08-19,,,Delhi,WhatsApp,
+U0844,2026-11-26,,,Hyderabad,Google Ads,
+U0845,2026-11-19,,,Kolkata,Organic,
+U0846,2026-11-09,2026-11-10,,Jaipur,Google Ads,965
+U0847,2026-02-19,2026-02-19,,Pune,Instagram,1952
+U0848,2026-06-10,,,Jaipur,Referral,
+U0849,2026-08-03,2026-08-05,2026-08-08,Bengaluru,WhatsApp,2273
+U0850,2026-10-20,,,Mumbai,Instagram,
+U0851,2026-11-20,2026-11-20,2026-11-26,Mumbai,Instagram,619
+U0852,2026-08-05,2026-08-09,,Indore,Instagram,428
+U0853,2026-06-04,2026-06-08,,Kolkata,Google Ads,998
+U0854,2026-11-06,2026-11-13,2026-11-30,Mumbai,Instagram,837
+U0855,2026-01-30,2026-01-30,,Mumbai,Referral,1509
+U0856,2026-06-23,,,Jaipur,Referral,
+U0857,2026-08-30,2026-09-10,2026-10-01,Delhi,WhatsApp,1223
+U0858,2026-07-28,,,Indore,Instagram,
+U0859,2026-11-04,2026-11-05,2026-11-22,Mumbai,Referral,391
+U0860,2026-06-20,2026-06-26,2026-08-28,Mumbai,WhatsApp,818
+U0861,2026-11-10,,,Kolkata,Google Ads,
+U0862,2026-01-22,2026-01-25,,Mumbai,Organic,1100
+U0863,2026-04-16,2026-04-17,,Mumbai,Referral,525
+U0864,2026-07-08,2026-07-13,,Jaipur,Google Ads,1341
+U0865,2026-06-21,,,Pune,Google Ads,
+U0866,2026-06-17,,,Mumbai,,
+U0867,2026-02-08,2026-02-09,,Pune,Instagram,1015
+U0868,2026-05-29,2026-05-31,,Jaipur,Instagram,1498
+U0869,2026-01-07,2026-01-15,2026-01-25,Jaipur,Instagram,733
+U0870,2026-03-19,,,Kolkata,Instagram,
+U0871,2026-01-31,2026-02-05,2026-05-19,Delhi,Google Ads,582
+U0872,2026-06-20,,,Delhi,Instagram,
+U0873,2026-08-31,,,Delhi,Instagram,
+U0874,2026-10-16,2026-10-19,,Indore,Google Ads,1470
+U0875,2026-08-11,,,Nagpur,Organic,
+U0876,2026-05-22,2026-05-24,2026-06-11,Kolkata,Instagram,1583
+U0877,2026-01-14,,,Hyderabad,WhatsApp,
+U0878,2026-01-20,2026-01-26,2026-02-16,Bengaluru,Google Ads,4000
+U0879,2026-04-23,,,Chennai,Instagram,
+U0880,2026-08-05,,,Pune,Google Ads,
+U0881,2026-11-13,,,Mumbai,Organic,
+U0882,2026-10-24,2026-10-24,,Kolkata,Instagram,1943
+U0883,2026-05-20,,,Pune,Instagram,
+U0884,2026-06-02,,,Delhi,Google Ads,
+U0885,2026-09-27,,,Delhi,Instagram,
+U0886,2026-05-11,2026-05-27,2026-06-10,Hyderabad,Instagram,1557
+U0887,2026-11-15,,,Pune,Google Ads,
+U0888,2026-06-25,,,Mumbai,Organic,
+U0889,2026-05-10,,,Pune,Instagram,
+U0890,2026-03-11,2026-03-18,2026-05-18,Kolkata,WhatsApp,750
+U0891,2026-11-17,,,Delhi,Google Ads,
+U0892,2026-11-16,2026-11-16,2026-11-24,Chennai,Google Ads,392
+U0893,2026-06-20,2026-07-13,2026-08-20,Mumbai,Referral,826
+U0894,2026-04-19,,,Pune,Instagram,
+U0895,2026-10-07,2026-10-16,,Mumbai,Referral,800
+U0896,2026-08-24,,,Mumbai,Instagram,
+U0897,2026-05-13,2026-05-20,,Bengaluru,Referral,749
+U0898,2026-06-13,2026-06-28,,Bengaluru,Instagram,1731
+U0899,2026-10-02,2026-10-06,,Pune,Instagram,578
+U0900,2026-10-14,2026-10-14,,Bengaluru,Referral,696
+U0901,2026-01-18,,,Jaipur,Google Ads,
+U0902,,,,Hyderabad,Google Ads,
+U0903,2026-09-29,,,Mumbai,Instagram,
+U0904,2026-07-07,,,Delhi,Organic,
+U0905,2026-02-08,,,Mumbai,Referral,
+U0906,2026-02-21,2026-02-21,2026-03-23,Mumbai,Referral,462
+U0907,2026-06-13,2026-06-13,,Jaipur,Instagram,1736
+U0908,2026-05-11,,,Nagpur,Instagram,
+U0909,2026-10-11,2026-10-18,2026-10-27,Indore,Organic,2964
+U0910,2026-03-14,,,Mumbai,Google Ads,
+U0911,2026-10-31,,,Delhi,Instagram,
+U0912,2026-05-26,,,Bengaluru,Instagram,
+U0913,2026-02-26,,,Pune,Google Ads,
+U0914,2026-03-30,,,Hyderabad,Instagram,
+U0915,2026-09-14,2026-09-23,,Kolkata,Organic,1397
+U0916,2026-02-02,,,Indore,Organic,
+U0917,2026-02-12,2026-02-24,,Chennai,Organic,586
+U0918,2026-08-17,2026-08-26,,Pune,Google Ads,536
+U0919,2026-04-09,,,Mumbai,Instagram,
+U0920,2026-05-24,,,Pune,Organic,
+U0921,2026-04-21,2026-05-07,,Pune,Instagram,1729
+U0922,2026-08-27,2026-08-31,,Mumbai,Organic,713
+U0923,2026-04-24,2026-04-24,2026-05-12,Nagpur,Google Ads,2491
+U0924,2026-01-18,2026-01-30,2026-02-24,Delhi,Organic,698
+U0925,2026-10-13,,,Delhi,Referral,
+U0926,2026-09-21,2026-09-29,,Mumbai,Referral,777
+U0927,2026-01-14,2026-01-15,,Bengaluru,Referral,859
+U0928,2026-11-05,2026-11-06,,Bengaluru,Referral,678
+U0929,2026-06-13,,,Indore,Instagram,
+U0930,2026-01-18,,,Hyderabad,Organic,
+U0931,2026-03-19,2026-03-19,2026-07-12,Bengaluru,Referral,1087
+U0932,2026-08-25,,,Bengaluru,Google Ads,
+U0933,2026-08-22,,,Delhi,Instagram,
+U0934,2026-10-14,,,Mumbai,Referral,
+U0935,2026-06-02,,,Indore,Organic,
+U0936,2026-02-05,2026-02-28,,Delhi,Google Ads,2262
+U0937,2026-10-20,2026-10-22,,Pune,Organic,521
+U0938,2026-01-02,,,Bengaluru,Organic,
+U0939,2026-10-08,,,Delhi,Organic,
+U0940,2026-03-17,,,Mumbai,Instagram,
+U0941,2026-05-26,2026-05-28,2026-07-01,Jaipur,Organic,648
+U0942,2026-05-30,2026-06-02,,Bengaluru,Google Ads,1572
+U0943,2026-07-04,2026-07-06,2026-08-08,Delhi,Referral,1835
+U0944,2026-05-12,2026-05-14,2026-05-18,Delhi,Google Ads,1227
+U0945,2026-02-26,,,Kolkata,Organic,
+U0946,2026-01-15,2026-01-15,2026-02-21,Delhi,WhatsApp,1692
+U0947,2026-06-26,,,Delhi,Organic,
+U0948,2026-11-24,,,Bengaluru,Google Ads,
+U0949,2026-05-03,,,Mumbai,Google Ads,
+U0950,2026-08-25,,,Pune,Referral,
+U0951,2026-02-13,2026-02-16,2026-04-29,Bengaluru,Google Ads,700
+U0952,2026-11-13,2026-11-26,,Nagpur,Instagram,4000
+U0953,2026-03-10,2026-03-11,,Mumbai,Instagram,822
+U0954,2026-05-22,,,Mumbai,WhatsApp,
+U0955,2026-01-27,2026-01-30,2026-02-19,Mumbai,Google Ads,4000
+U0956,2026-08-18,,,Mumbai,Google Ads,
+U0957,2026-01-22,2026-01-27,2026-03-29,Chennai,Organic,1309
+U0958,2026-05-16,2026-05-18,2026-09-19,Bengaluru,,1348
+U0959,2026-01-01,2026-01-15,2026-04-26,Pune,Instagram,830
+U0960,2026-02-10,2026-02-11,2026-03-26,Jaipur,Google Ads,1771
+U0961,2026-10-04,2026-10-12,,Bengaluru,WhatsApp,776
+U0962,2026-11-15,2026-11-30,,Delhi,Instagram,1448
+U0963,2026-01-30,2026-02-02,2026-02-17,Mumbai,Instagram,3028
+U0964,2026-11-26,,,Bengaluru,Instagram,
+U0965,2026-10-20,,,Mumbai,Organic,
+U0966,2026-01-08,2026-01-08,2026-01-16,Indore,Referral,250
+U0967,2026-06-17,2026-06-25,,Delhi,Google Ads,1944
+U0968,2026-09-24,,2026-10-29,Chennai,WhatsApp,
+U0969,2026-04-08,2026-05-10,,Pune,Instagram,374
+U0970,2026-06-12,,,Hyderabad,Google Ads,
+U0971,2026-05-26,2026-06-02,,Delhi,WhatsApp,2046
+U0972,2026-03-02,2026-03-04,,Mumbai,Google Ads,450
+U0973,2026-06-01,2026-06-04,2026-07-25,Hyderabad,Organic,1833
+U0974,2026-11-09,2026-11-14,,Delhi,Referral,2068
+U0975,2026-01-03,2026-01-10,,Delhi,WhatsApp,918
+U0976,2026-04-09,,,Mumbai,Google Ads,
+U0977,2026-08-25,,,Pune,Organic,
+U0978,2026-04-20,2026-04-30,2026-05-05,Nagpur,WhatsApp,2240
+U0979,2026-02-01,2026-02-22,2026-03-07,Delhi,Referral,1053
+U0980,2026-11-22,2026-11-26,,Hyderabad,Organic,817
+U0981,2026-09-09,2026-09-10,2026-11-11,Delhi,Google Ads,370
+U0982,2026-05-13,,,Mumbai,WhatsApp,
+U0983,2026-05-29,2026-06-10,,Delhi,Organic,683
+U0984,2026-11-19,2026-11-23,,Mumbai,Google Ads,647
+U0985,2026-03-17,,,Jaipur,Google Ads,
+U0986,2026-01-01,2026-01-03,,Hyderabad,WhatsApp,1243
+U0987,2026-10-12,2026-10-16,,Bengaluru,Instagram,766
+U0988,2026-02-14,,2026-03-16,Pune,Google Ads,
+U0989,2026-05-03,,,Jaipur,Instagram,
+U0990,2026-07-10,,,Delhi,Google Ads,
+U0991,2026-09-11,2026-09-14,,Chennai,Referral,1075
+U0992,2026-07-11,2026-07-29,,Mumbai,Google Ads,671
+U0993,2026-02-19,2026-03-02,2026-03-10,Bengaluru,Organic,1008
+U0994,2026-06-20,2026-07-03,,Indore,WhatsApp,1074
+U0995,2026-11-20,,,Mumbai,WhatsApp,
+U0996,2026-09-18,2026-09-23,,Mumbai,Organic,829
+U0997,2026-03-26,2026-04-10,,Chennai,Organic,2483
+U0998,2026-08-02,2026-08-04,,Bengaluru,Referral,431
+U0999,2026-05-24,2026-05-26,2026-08-03,Kolkata,Instagram,914
+U1000,2026-06-10,2026-06-28,,Chennai,Organic,335
+U1001,2026-05-17,,,Mumbai,Instagram,
+U1002,2026-03-16,,,Delhi,Organic,
+U1003,2026-10-16,2026-10-20,,Indore,Organic,1132
+U1004,2026-01-18,,,Mumbai,Google Ads,
+U1005,2026-06-10,2026-06-11,2026-08-10,Delhi,Referral,1199
+U1006,2026-04-13,,,Kolkata,Instagram,
+U1007,2026-01-09,2026-01-09,2026-01-25,Kolkata,Google Ads,864
+U1008,2026-02-17,2026-02-22,2026-03-03,Indore,Referral,1086
+U1009,2026-09-06,,,Mumbai,WhatsApp,
+U1010,2026-07-30,2026-08-03,2026-08-07,Hyderabad,Google Ads,843
+U1011,2026-01-21,,,Mumbai,Instagram,
+U1012,2026-09-19,,,Mumbai,Organic,
+U1013,2026-07-18,2026-07-25,2026-11-29,Chennai,Google Ads,533
+U1014,2026-09-20,2026-10-02,2026-10-30,Kolkata,Organic,1062
+U1015,2026-01-11,2026-01-11,,Bengaluru,Organic,1541
+U1016,2026-09-29,,,Bengaluru,Instagram,
+U1017,2026-09-04,,,Chennai,Organic,
+U1018,2026-05-03,,,Nagpur,Google Ads,
+U1019,2026-09-14,,,Bengaluru,Instagram,
+U1020,2026-11-19,,,Delhi,Instagram,
+U1021,2026-11-28,,,Kolkata,Google Ads,
+U1022,2026-07-17,2026-09-06,2026-09-13,Delhi,Google Ads,3639
+U1023,2026-01-15,,,Jaipur,Google Ads,
+U1024,2026-09-29,2026-10-20,,Mumbai,Referral,2063
+U1025,2026-05-10,,,Delhi,Organic,
+U1026,2026-11-23,,,Bengaluru,Organic,
+U1027,2026-03-09,,,Bengaluru,Google Ads,
+U1028,2026-08-30,2026-08-30,2026-09-14,Indore,Instagram,2643
+U1029,2026-05-13,,,Delhi,Google Ads,
+U1030,2026-09-15,2026-09-15,,Bengaluru,Google Ads,2742
+U1031,2026-09-01,2026-09-15,,Bengaluru,Instagram,2005
+U1032,2026-09-25,,,Chennai,Referral,
+U1033,2026-06-03,,,Mumbai,,
+U1034,2026-09-12,2026-09-12,2026-11-24,Mumbai,Google Ads,716
+U1035,2026-08-25,2026-08-29,,Mumbai,Organic,1181
+U1036,2026-11-07,,,Jaipur,,
+U1037,2026-04-02,2026-04-12,2026-04-21,Pune,WhatsApp,2093
+U1038,2026-04-12,,,Bengaluru,Instagram,
+U1039,2026-05-17,2026-05-20,,Jaipur,Organic,1233
+U1040,2026-07-10,2026-07-12,2026-08-02,Mumbai,Google Ads,2613
+U1041,2026-07-16,,,Delhi,Instagram,
+U1042,2026-04-25,,,Bengaluru,Organic,
+U1043,2026-09-13,,,Mumbai,WhatsApp,
+U1044,2026-07-24,,,Bengaluru,Google Ads,
+U1045,2026-11-01,2026-11-03,,Mumbai,Instagram,704
+U1046,2026-04-01,,,Mumbai,Instagram,
+U1047,2026-06-24,2026-07-10,,Indore,Referral,2000
+U1048,2026-10-16,2026-10-19,2026-11-01,Mumbai,Organic,299
+U1049,2026-05-19,2026-05-19,2026-06-02,Chennai,Google Ads,378
+U1050,2026-06-03,2026-06-26,,Indore,Google Ads,932
+U1051,2026-05-20,,,Bengaluru,Instagram,
+U1052,2026-11-27,,,Hyderabad,Organic,
+U1053,2026-08-19,2026-09-01,,Indore,Referral,1232
+U1054,2026-04-08,2026-04-13,2026-07-16,Jaipur,Instagram,663
+U1055,2026-09-17,2026-09-17,,Bengaluru,Referral,1557
+U1056,2026-09-17,2026-09-24,2026-10-09,Delhi,Google Ads,786
+U1057,2026-09-23,,,Kolkata,Referral,
+U1058,2026-04-27,2026-05-03,,Chennai,Google Ads,1525
+U1059,2026-02-04,2026-02-05,2026-03-10,Mumbai,Google Ads,771
+U1060,2026-07-25,,,Delhi,,
+U1061,2026-09-16,2026-09-18,2026-10-28,Delhi,Instagram,801
+U1062,2026-06-05,2026-06-14,2026-08-21,Chennai,Instagram,841
+U1063,2026-09-19,,,Hyderabad,Google Ads,
+U1064,2026-02-04,2026-02-06,,Delhi,Organic,1973
+U1065,2026-07-15,2026-07-15,2026-07-24,Nagpur,Instagram,1843
+U1066,2026-08-15,,,Chennai,,
+U1067,2026-05-27,2026-05-27,,Delhi,Instagram,2671
+U1068,2026-11-14,,,Jaipur,Organic,
+U1069,2026-11-10,2026-11-18,,Delhi,Google Ads,658
+U1070,2026-03-23,2026-03-30,,Mumbai,Instagram,846
+U1071,2026-10-01,,,Pune,Instagram,
+U1072,2026-02-07,2026-02-07,2026-03-19,Kolkata,Organic,1074
+U1073,2026-03-07,2026-03-13,2026-04-18,Bengaluru,Organic,1137
+U1074,2026-01-23,,,Hyderabad,Google Ads,
+U1075,2026-11-14,,,Kolkata,Organic,
+U1076,2026-08-22,,,Mumbai,Google Ads,
+U1077,2026-10-31,2026-11-05,,Delhi,Referral,665
+U1078,2026-11-19,2026-11-20,,Mumbai,Instagram,374
+U1079,2026-05-11,2026-05-20,,Delhi,WhatsApp,843
+U1080,2026-02-08,,,Pune,Instagram,
+U1081,2026-04-24,2026-05-03,,Pune,Organic,825
+U1082,2026-03-01,,,Delhi,Google Ads,
+U1083,2026-03-16,2026-03-17,,Hyderabad,WhatsApp,708
+U1084,2026-09-22,2026-09-26,,Kolkata,Instagram,1204
+U1085,2026-03-25,,,Bengaluru,Google Ads,
+U1086,2026-05-12,,,Delhi,,
+U1087,2026-11-02,,,Indore,Google Ads,
+U1088,2026-11-01,,,Hyderabad,Instagram,
+U1089,2026-02-05,,,Bengaluru,Google Ads,
+U1090,2026-08-18,,,Kolkata,Instagram,
+U1091,2026-11-16,,,Delhi,Google Ads,
+U1092,2026-09-18,,,Chennai,WhatsApp,
+U1093,2026-08-29,,,Pune,Google Ads,
+U1094,2026-11-11,2026-11-18,,Nagpur,Referral,983
+U1095,2026-01-29,,,Hyderabad,WhatsApp,
+U1096,2026-05-14,2026-05-16,,Jaipur,Organic,854
+U1097,2026-04-22,,,Bengaluru,Google Ads,
+U1098,2026-02-07,,,Pune,Organic,
+U1099,2026-02-12,2026-02-13,2026-04-07,Mumbai,Instagram,885
+U1100,2026-02-20,2026-02-28,2026-04-10,Mumbai,WhatsApp,1324
+U1101,2026-07-15,,,Hyderabad,Google Ads,
+U1102,2026-11-07,2026-11-08,,Hyderabad,WhatsApp,2260
+U1103,2026-06-24,2026-07-02,,Mumbai,Instagram,1236
+U1104,2026-06-27,,,Mumbai,Google Ads,
+U1105,2026-06-16,,,Pune,Google Ads,
+U1106,2026-03-15,2026-03-17,2026-06-07,Mumbai,Google Ads,728
+U1107,2026-04-11,,,Bengaluru,Instagram,
+U1108,2026-11-29,,,Kolkata,Organic,
+U1109,2026-02-22,2026-03-10,2026-06-19,Mumbai,Google Ads,933
+U1110,2026-02-24,2026-02-27,,Nagpur,Google Ads,1824
+U1111,2026-09-10,2026-09-19,,Bengaluru,Google Ads,1732
+U1112,2026-02-07,,,Mumbai,Google Ads,
+U1113,2026-05-13,,,Hyderabad,Instagram,
+U1114,2026-03-03,,,Jaipur,Instagram,
+U1115,2026-09-07,2026-09-11,,Bengaluru,Instagram,1398
+U1116,2026-01-15,,,Bengaluru,Google Ads,
+U1117,2026-09-01,,,Pune,Instagram,
+U1118,2026-05-23,2026-05-25,2026-06-04,Mumbai,Instagram,1164
+U1119,2026-09-05,2026-09-09,,Mumbai,Organic,2785
+U1120,2026-04-28,,,Hyderabad,WhatsApp,
+U1121,2026-01-19,2026-01-20,,Delhi,Google Ads,1572
+U1122,2026-10-09,,,Chennai,WhatsApp,
+U1123,2026-03-11,2026-03-11,2026-03-24,Bengaluru,Organic,1156
+U1124,2026-02-27,,,Delhi,Google Ads,
+U1125,2026-01-23,2026-01-25,,Nagpur,Google Ads,1797
+U1126,2026-02-24,2026-03-20,,Bengaluru,Referral,1475
+U1127,2026-04-22,2026-04-22,,Hyderabad,Organic,976
+U1128,2026-07-28,2026-07-28,,Bengaluru,Instagram,1542
+U1129,2026-02-25,,,Hyderabad,Instagram,
+U1130,2026-05-08,,,Bengaluru,WhatsApp,
+U1131,2026-04-06,2026-04-09,,Delhi,Instagram,2628
+U1132,2026-10-03,,,Delhi,Instagram,
+U1133,2026-09-03,,,Nagpur,Organic,
+U1134,2026-02-01,,,Nagpur,Google Ads,
+U1135,2026-09-29,2026-10-05,,Delhi,Referral,970
+U1136,2026-01-19,,,Delhi,Google Ads,
+U1137,2026-02-01,2026-02-04,2026-02-24,Kolkata,Organic,1043
+U1138,2026-06-27,2026-06-30,2026-08-29,Pune,Google Ads,1527
+U1139,2026-07-02,,,Hyderabad,Instagram,
+U1140,2026-04-29,2026-05-05,,Chennai,WhatsApp,302
+U1141,2026-06-27,2026-07-06,2026-07-17,Kolkata,Google Ads,928
+U1142,2026-05-20,2026-05-22,,Delhi,Google Ads,1326
+U1143,2026-11-26,,,Delhi,Instagram,
+U1144,2026-05-07,2026-05-07,,Jaipur,Google Ads,1234
+U1145,2026-10-07,2026-10-07,2026-10-13,Pune,Organic,4000
+U1146,2026-09-26,,,Mumbai,Organic,
+U1147,2026-01-09,2026-01-13,2026-01-29,Hyderabad,Organic,1245
+U1148,2026-04-08,,,Pune,Organic,
+U1149,2026-10-29,,,Indore,Google Ads,
+U1150,2026-11-30,,,Mumbai,Referral,
+U1151,2026-03-16,2026-03-21,2026-05-26,Kolkata,Instagram,732
+U1152,2026-03-12,2026-03-13,2026-03-19,Delhi,Organic,1798
+U1153,2026-03-11,,,Pune,Organic,
+U1154,2026-03-27,2026-03-30,2026-05-01,Pune,WhatsApp,1476
+U1155,2026-10-09,2026-10-10,2026-10-19,Kolkata,Referral,1448
+U1156,2026-04-17,,,Mumbai,WhatsApp,
+U1157,2026-05-13,2026-05-16,,Indore,WhatsApp,374
+U1158,2026-02-24,2026-03-09,,Mumbai,Google Ads,905
+U1159,2026-02-28,2026-03-11,,Mumbai,Google Ads,905
+U1160,2026-01-19,,,Bengaluru,Referral,
+U1161,2026-06-12,,,Hyderabad,Instagram,
+U1162,2026-09-13,2026-10-02,2026-10-09,Kolkata,Google Ads,989
+U1163,2026-04-01,,,Nagpur,Organic,
+U1164,2026-09-30,,,Bengaluru,Google Ads,
+U1165,2026-05-25,2026-05-29,,Mumbai,Google Ads,797
+U1166,2026-01-11,2026-01-13,2026-01-18,Pune,Referral,2505
+U1167,2026-01-01,,,Indore,Google Ads,
+U1168,2026-03-16,2026-03-20,2026-04-23,Bengaluru,Instagram,920
+U1169,2026-04-09,,,Pune,Organic,
+U1170,2026-08-19,2026-08-27,2026-10-18,Jaipur,WhatsApp,837
+U1171,2026-04-28,2026-05-14,,Chennai,WhatsApp,417
+U1172,2026-04-17,,,Jaipur,Google Ads,
+U1173,2026-04-30,2026-05-15,2026-06-07,Pune,Organic,4000
+U1174,2026-01-17,,,Kolkata,Google Ads,
+U1175,2026-11-29,,,Mumbai,Organic,
+U1176,2026-07-10,2026-07-20,2026-08-19,Nagpur,Referral,568
+U1177,2026-08-30,2026-09-05,,Kolkata,Referral,1090
+U1178,2026-11-25,2026-11-26,,Mumbai,Google Ads,1153
+U1179,2026-10-19,,,Chennai,Instagram,
+U1180,2026-02-26,,,Kolkata,Instagram,
+U1181,2026-04-23,2026-05-03,2026-05-04,Pune,,791
+U1182,2026-08-19,,,Delhi,WhatsApp,
+U1183,2026-10-30,2026-10-31,2026-11-19,Bengaluru,Organic,791
+U1184,2026-07-31,,,Chennai,Organic,
+U1185,2026-05-27,,,Jaipur,,
+U1186,2026-10-15,,,Bengaluru,Google Ads,
+U1187,2026-09-25,,,Pune,Referral,
+U1188,2026-02-14,2026-03-17,,Pune,Google Ads,2174
+U1189,2026-05-22,2026-05-29,,Jaipur,Organic,2025
+U1190,2026-07-16,2026-07-18,,Hyderabad,Organic,250
+U1191,2026-01-09,2026-01-09,,Jaipur,WhatsApp,984
+U1192,2026-03-09,2026-03-13,,Indore,Instagram,584
+U1193,2026-05-14,,,Delhi,Instagram,
+U1194,2026-07-25,,,Chennai,Organic,
+U1195,2026-03-07,2026-03-08,,Indore,Organic,1532
+U1196,2026-02-27,2026-03-03,2026-03-14,Nagpur,Referral,868
+U1197,2026-07-20,2026-07-24,,Mumbai,Referral,1797
+U1198,2026-03-31,,,Jaipur,Organic,
+U1199,2026-02-24,2026-02-28,,Mumbai,Referral,526
+U1200,2026-10-22,,,Bengaluru,Google Ads,
+U1201,2026-10-08,2026-10-31,2026-11-19,Hyderabad,Referral,971
+U1202,2026-10-05,2026-10-06,2026-10-20,Delhi,Google Ads,1289
+U1203,2026-11-16,,,Hyderabad,Google Ads,
+U1204,2026-03-04,,,Mumbai,Google Ads,
+U1205,2026-06-25,2026-07-04,,Bengaluru,WhatsApp,1006
+U1206,2026-07-08,,,Jaipur,Google Ads,
+U1207,2026-10-13,2026-10-13,,Bengaluru,WhatsApp,967
+U1208,2026-07-22,2026-07-29,2026-08-30,Mumbai,Instagram,1586
+U1209,2026-08-24,2026-08-24,2026-09-26,Mumbai,Google Ads,1567
+U1210,2026-04-05,,,Mumbai,Instagram,
+U1211,2026-07-16,2026-07-19,,Mumbai,Organic,654
+U1212,2026-07-14,2026-07-15,2026-08-13,Chennai,Instagram,952
+U1213,2026-06-18,2026-06-08,2026-06-26,Mumbai,Google Ads,648
+U1214,2026-11-03,2026-11-19,,Delhi,Organic,861
+U1215,2026-07-24,2026-07-24,2026-08-19,Delhi,Instagram,383
+U1216,2026-10-16,,,Bengaluru,Instagram,
+U1217,2026-06-08,,,Bengaluru,Google Ads,
+U1218,2026-04-14,,,Delhi,Instagram,
+U1219,2026-05-14,2026-06-09,2026-07-27,Hyderabad,Google Ads,889
+U1220,2026-03-25,2026-03-30,,Pune,Referral,1080
+U1221,2026-04-28,2026-04-29,,Nagpur,Google Ads,1701
+U1222,2026-09-26,,,Mumbai,Google Ads,
+U1223,2026-04-15,2026-04-18,,Pune,Instagram,930
+U1224,2026-10-09,2026-10-25,,Nagpur,Instagram,416
+U1225,2026-07-28,2026-07-30,,Indore,Organic,581
+U1226,2026-09-27,2026-09-29,,Kolkata,Google Ads,950
+U1227,2026-11-02,2026-11-04,,Mumbai,Google Ads,1552
+U1228,2026-06-21,2026-06-21,2026-07-06,Bengaluru,Instagram,3840
+U1229,2026-08-26,,,Chennai,Google Ads,
+U1230,2026-05-04,,,Mumbai,Google Ads,
+U1231,2026-11-12,2026-11-27,,Indore,Organic,1998
+U1232,2026-08-07,2026-08-15,,Bengaluru,Google Ads,1568
+U1233,2026-05-12,2026-05-16,2026-05-28,Kolkata,Referral,1917
+U1234,2026-04-20,,,Delhi,Instagram,
+U1235,2026-09-01,,,Pune,Google Ads,
+U1236,2026-04-15,2026-04-16,2026-07-02,Delhi,Referral,856
+U1237,,2026-01-30,2026-03-21,Mumbai,Instagram,2688
+U1238,2026-11-11,2026-11-28,,Mumbai,Organic,2425
+U1239,2026-11-06,2026-11-09,,Mumbai,Instagram,965
+U1240,2026-11-26,2026-11-30,,Delhi,Referral,1680
+U1241,2026-03-21,,,Mumbai,Organic,
+U1242,2026-03-02,2026-03-02,,Bengaluru,WhatsApp,642
+U1243,2026-11-16,2026-11-18,,Jaipur,Instagram,2001
+U1244,2026-10-15,2026-10-19,,Pune,Organic,1713
+U1245,2026-07-17,,,Hyderabad,Instagram,
+U1246,2026-05-19,2026-05-19,,Mumbai,Referral,2036
+U1247,2026-01-02,,,Nagpur,Instagram,
+U1248,2026-06-09,2026-06-30,2026-09-12,Chennai,Instagram,556
+U1249,2026-11-13,2026-11-15,,Bengaluru,Referral,1070
+U1250,2026-10-22,2026-11-06,,Kolkata,Referral,1156
+U1251,2026-11-22,2026-11-24,,Hyderabad,WhatsApp,733
+U1252,2026-04-24,,,Kolkata,Google Ads,
+U1253,2026-06-17,,,Bengaluru,WhatsApp,
+U1254,2026-06-03,,,Hyderabad,Instagram,
+U1255,2026-04-25,,,Kolkata,Instagram,
+U1256,2026-08-01,,,Delhi,Google Ads,
+U1257,2026-11-15,,,Kolkata,Organic,
+U1258,2026-06-04,2026-06-06,2026-07-17,Chennai,Google Ads,796
+U1259,2026-11-10,,,Hyderabad,Instagram,
+U1260,2026-08-19,,,Chennai,Organic,
+U1261,2026-01-20,,,Hyderabad,Google Ads,
+U1262,2026-09-21,2026-09-23,2026-09-30,Bengaluru,Referral,442
+U1263,2026-07-22,2026-08-03,2026-08-30,Nagpur,Referral,591
+U1264,2026-06-26,,,Indore,Organic,
+U1265,2026-01-13,,,Mumbai,WhatsApp,
+U1266,2026-08-11,2026-08-13,,Bengaluru,Instagram,663
+U1267,2026-01-05,,,Indore,Google Ads,
+U1268,2026-04-18,2026-04-23,,Jaipur,Referral,720
+U1269,2026-01-02,,,Pune,Instagram,
+U1270,2026-04-29,2026-05-03,2026-05-09,Kolkata,WhatsApp,1106
+U1271,2026-06-01,2026-06-03,2026-08-05,Mumbai,Referral,1368
+U1272,2026-02-01,2026-02-03,,Kolkata,Referral,2373
+U1273,2026-07-30,2026-07-30,,Pune,Google Ads,521
+U1274,2026-04-23,2026-04-23,,Nagpur,Google Ads,876
+U1275,2026-02-24,2026-02-25,,Pune,Organic,1221
+U1276,2026-08-05,,,Pune,Google Ads,
+U1277,2026-08-26,2026-09-02,,Chennai,WhatsApp,1251
+U1278,2026-03-29,2026-04-16,2026-05-19,Bengaluru,Google Ads,724
+U1279,2026-04-18,2026-04-19,,Mumbai,Organic,3429
+U1280,2026-09-28,,,Mumbai,Organic,
+U1281,2026-06-15,2026-06-18,,Pune,Instagram,1645
+U1282,2026-01-15,2026-01-11,,Mumbai,Instagram,865
+U1283,2026-09-24,2026-09-28,2026-10-14,Bengaluru,Google Ads,619
+U1284,2026-04-30,,,Indore,WhatsApp,
+U1285,2026-04-09,,,Mumbai,Google Ads,
+U1286,2026-03-01,2026-03-01,2026-03-05,Nagpur,Instagram,2172
+U1287,2026-08-16,,,Kolkata,Organic,
+U1288,2026-06-13,2026-06-15,,Indore,Instagram,1128
+U1289,2026-06-09,2026-06-11,,Chennai,Google Ads,1933
+U1290,2026-07-15,2026-07-18,2026-08-11,Jaipur,Referral,1280
+U1291,2026-09-02,,,Delhi,WhatsApp,
+U1292,2026-11-07,2026-11-08,,Nagpur,Organic,1268
+U1293,2026-10-24,,,Mumbai,Instagram,
+U1294,2026-10-22,,,Hyderabad,Google Ads,
+U1295,2026-03-25,,,Chennai,Google Ads,
+U1296,2026-04-26,2026-04-28,2026-06-08,Bengaluru,Instagram,1086
+U1297,2026-03-23,,,Chennai,WhatsApp,
+U1298,2026-04-21,,,Delhi,Google Ads,
+U1299,2026-03-06,2026-03-06,2026-03-09,Pune,Organic,668
+U1300,2026-10-24,2026-10-28,2026-10-30,Mumbai,Google Ads,1599
+U1301,2026-09-21,2026-09-21,,Mumbai,Instagram,1199
+U1302,2026-05-17,2026-05-19,,Indore,Organic,354
+U1303,2026-07-31,2026-08-03,2026-08-04,Indore,Instagram,488
+U1304,2026-08-20,2026-08-23,,Delhi,Organic,1020
+U1305,2026-09-20,,,Pune,Instagram,
+U1306,2026-02-25,2026-03-11,,Bengaluru,WhatsApp,541
+U1307,,,,Mumbai,Google Ads,
+U1308,2026-05-17,,,Hyderabad,WhatsApp,
+U1309,2026-10-13,2026-10-13,2026-10-24,Chennai,Referral,960
+U1310,2026-02-20,,,Mumbai,Instagram,
+U1311,2026-01-09,2026-01-10,,Pune,Instagram,667
+U1312,2026-05-28,2026-06-05,,Bengaluru,Referral,1201
+U1313,2026-09-26,,,Delhi,Organic,
+U1314,2026-11-28,,,Delhi,Google Ads,
+U1315,2026-03-17,,,Pune,Referral,
+U1316,2026-06-22,2026-06-25,2026-06-28,Nagpur,Instagram,1113
+U1317,2026-02-28,2026-03-13,,Kolkata,Organic,688
+U1318,2026-09-06,,,Bengaluru,Google Ads,
+U1319,2026-04-27,2026-04-28,2026-05-09,Mumbai,Referral,1282
+U1320,2026-01-28,,,Delhi,Google Ads,
+U1321,2026-09-11,,,Jaipur,WhatsApp,
+U1322,2026-03-28,2026-03-31,2026-05-05,Kolkata,,1528
+U1323,2026-05-07,,,Pune,WhatsApp,
+U1324,2026-07-15,2026-07-30,2026-09-12,Bengaluru,,250
+U1325,2026-06-29,2026-06-30,2026-09-06,Hyderabad,Organic,679
+U1326,2026-09-29,,,Mumbai,Google Ads,
+U1327,2026-06-08,2026-06-13,2026-06-18,Hyderabad,Instagram,250
+U1328,2026-11-22,2026-11-30,,Mumbai,Instagram,489
+U1329,2026-09-12,2026-09-14,,Mumbai,Referral,983
+U1330,2026-08-04,,,Nagpur,Organic,
+U1331,2026-01-01,,,Chennai,Organic,
+U1332,2026-09-17,2026-09-21,2026-10-30,Delhi,Instagram,2911
+U1333,2026-09-25,2026-09-15,2026-10-10,Bengaluru,Organic,2250
+U1334,2026-03-08,,,Indore,Instagram,
+U1335,2026-06-14,2026-06-16,,Mumbai,WhatsApp,958
+U1336,2026-08-24,2026-08-30,,Jaipur,Referral,295
+U1337,2026-01-05,2026-01-22,2026-02-03,Delhi,Instagram,1123
+U1338,2026-08-08,2026-08-22,2026-08-29,Pune,Instagram,1452
+U1339,2026-07-12,,,Hyderabad,Google Ads,
+U1340,2026-06-04,,,Pune,Instagram,
+U1341,2026-08-26,,,Jaipur,Organic,
+U1342,2026-02-24,,,Pune,Instagram,
+U1343,2026-03-06,2026-03-09,,Mumbai,Google Ads,2867
+U1344,2026-10-06,2026-10-10,2026-10-15,Bengaluru,Referral,1204
+U1345,2026-11-04,2026-11-19,,Indore,Google Ads,2676
+U1346,2026-07-17,,,Jaipur,WhatsApp,
+U1347,2026-04-04,2026-04-20,2026-06-01,Hyderabad,Instagram,1721
+U1348,2026-01-11,2026-01-19,,Hyderabad,Referral,748
+U1349,2026-09-18,,,Delhi,WhatsApp,
+U1350,2026-04-20,,,Pune,Instagram,
+U1351,2026-06-01,2026-06-01,2026-06-03,Chennai,Google Ads,1620
+U1352,2026-04-23,2026-04-25,2026-06-18,Mumbai,Google Ads,1115
+U1353,2026-01-21,2026-01-21,2026-03-01,Bengaluru,Organic,1220
+U1354,2026-08-13,,,Mumbai,Organic,
+U1355,2026-05-31,,,Bengaluru,Organic,
+U1356,2026-02-13,2026-02-27,2026-04-01,Delhi,WhatsApp,810
+U1357,2026-04-21,2026-04-28,,Jaipur,Google Ads,539
+U1358,2026-09-19,2026-09-19,2026-10-16,Hyderabad,Google Ads,977
+U1359,2026-02-13,,,Delhi,Google Ads,
+U1360,2026-01-15,2026-01-31,,Chennai,Referral,1314
+U1361,2026-04-30,,,Delhi,Instagram,
+U1362,2026-02-04,,,Delhi,Instagram,
+U1363,2026-03-30,2026-04-01,2026-05-07,Chennai,Google Ads,805
+U1364,2026-08-25,,,Bengaluru,Google Ads,
+U1365,2026-05-11,,,Delhi,WhatsApp,
+U1366,2026-05-27,2026-05-28,2026-05-30,Mumbai,Google Ads,1562
+U1367,2026-05-13,,,Delhi,Referral,
+U1368,2026-08-19,2026-08-30,2026-09-14,Delhi,Google Ads,880
+U1369,2026-03-29,,,Mumbai,Instagram,
+U1370,2026-04-02,2026-04-24,2026-05-11,Delhi,Instagram,737
+U1371,2026-11-08,2026-11-10,2026-11-21,Delhi,WhatsApp,741
+U1372,2026-01-26,2026-01-28,,Kolkata,Organic,1735
+U1373,2026-11-15,2026-11-19,2026-11-29,Bengaluru,WhatsApp,4000
+U1374,2026-10-21,2026-10-23,,Pune,Google Ads,599
+U1375,2026-08-03,2026-08-08,2026-08-13,Bengaluru,Referral,593
+U1376,2026-04-12,2026-04-12,,Pune,,1277
+U1377,2026-03-06,,,Mumbai,Google Ads,
+U1378,2026-10-03,,,Mumbai,Google Ads,
+U1379,2026-04-07,,,Bengaluru,Instagram,
+U1380,2026-08-26,,,Delhi,Google Ads,
+U1381,2026-04-05,2026-04-05,2026-07-19,Delhi,Instagram,564
+U1382,2026-03-30,,,Mumbai,Google Ads,
+U1383,2026-10-21,2026-10-23,2026-10-25,Delhi,Instagram,289
+U1384,2026-09-28,,,Pune,Instagram,
+U1385,2026-11-28,,,Jaipur,Google Ads,
+U1386,2026-09-30,,,Mumbai,Instagram,
+U1387,2026-07-04,2026-07-10,2026-08-22,Pune,Google Ads,1574
+U1388,2026-06-25,2026-07-06,,Pune,Instagram,573
+U1389,2026-08-21,,,Delhi,Google Ads,
+U1390,2026-10-10,,,Nagpur,Referral,
+U1391,2026-11-02,2026-11-14,,Pune,Referral,645
+U1392,2026-01-27,,,Jaipur,Organic,
+U1393,2026-06-30,2026-07-04,2026-07-28,Pune,Referral,907
+U1394,2026-09-13,2026-09-19,2026-11-10,Bengaluru,Organic,1092
+U1395,2026-11-24,,,Mumbai,Instagram,
+U1396,2026-06-12,2026-06-28,2026-07-21,Pune,Referral,857
+U1397,2026-02-09,2026-02-26,,Nagpur,WhatsApp,1142
+U1398,2026-07-31,2026-08-05,2026-09-07,Bengaluru,,1070
+U1399,2026-06-01,,,Delhi,Instagram,
+U1400,2026-10-01,2026-10-08,,Mumbai,Referral,1831
+U1401,2026-07-12,,,Bengaluru,Instagram,
+U1402,2026-04-21,2026-04-27,2026-05-28,Chennai,Google Ads,736
+U1403,2026-05-27,2026-06-03,2026-06-12,Delhi,Organic,1287
+U1404,2026-11-04,,,Bengaluru,Organic,
+U1405,2026-04-12,2026-04-11,,Pune,Google Ads,4000
+U1406,2026-11-02,,,Pune,WhatsApp,
+U1407,2026-10-25,,,Jaipur,Google Ads,
+U1408,2026-06-21,2026-06-27,,Delhi,Google Ads,1239
+U1409,2026-07-12,2026-07-15,2026-07-25,Delhi,Referral,954
+U1410,2026-08-26,,,Delhi,WhatsApp,
+U1411,2026-08-10,2026-08-13,2026-10-14,Delhi,Referral,657
+U1412,2026-05-01,,,Chennai,Instagram,
+U1413,2026-04-20,2026-04-20,2026-08-14,Hyderabad,Organic,1379
+U1414,2026-01-20,2026-01-28,2026-02-18,Bengaluru,Referral,1885
+U1415,2026-11-20,2026-11-29,,Hyderabad,,551
+U1416,2026-09-29,2026-10-08,,Jaipur,Organic,1003
+U1417,2026-04-14,,,Nagpur,Instagram,
+U1418,2026-03-19,,,Mumbai,Referral,
+U1419,2026-05-08,,,Hyderabad,Instagram,
+U1420,2026-09-10,2026-09-16,,Hyderabad,Instagram,734
+U1421,2026-10-03,,,Mumbai,WhatsApp,
+U1422,2026-04-29,2026-05-01,,Chennai,Instagram,1705
+U1423,2026-02-24,,,Kolkata,Instagram,
+U1424,2026-02-16,,,Bengaluru,WhatsApp,
+U1425,2026-08-10,,,Kolkata,,
+U1426,2026-10-10,2026-10-15,,Mumbai,WhatsApp,740
+U1427,2026-08-01,2026-08-19,2026-10-11,Bengaluru,Instagram,1091
+U1428,2026-03-10,2026-03-21,,Delhi,Organic,2149
+U1429,2026-08-15,,,Mumbai,Google Ads,
+U1430,2026-10-08,,,Chennai,Instagram,
+U1431,2026-10-17,,,Mumbai,Google Ads,
+U1432,2026-02-10,2026-02-11,,Chennai,Google Ads,808
+U1433,2026-04-09,2026-04-18,2026-05-08,Bengaluru,Instagram,629
+U1434,2026-07-11,2026-07-13,,Chennai,Google Ads,1281
+U1435,2026-05-02,2026-05-04,,Nagpur,Organic,1279
+U1436,2026-11-04,,,Pune,Google Ads,
+U1437,2026-09-15,2026-09-18,,Bengaluru,WhatsApp,2445
+U1438,2026-03-15,,,Hyderabad,Organic,
+U1439,2026-03-18,2026-03-18,2026-05-28,Hyderabad,Google Ads,722
+U1440,2026-01-13,2026-01-16,,Chennai,Referral,2454
+U1441,2026-11-02,2026-11-10,,Mumbai,Organic,3280
+U1442,2026-04-22,,,Pune,Google Ads,
+U1443,2026-04-30,2026-05-03,2026-05-10,Chennai,WhatsApp,266
+U1444,2026-07-25,2026-07-26,2026-08-16,Delhi,Organic,675
+U1445,2026-06-09,2026-06-14,2026-07-24,Hyderabad,Google Ads,3710
+U1446,2026-02-23,2026-02-26,2026-03-31,Indore,Google Ads,706
+U1447,2026-11-28,,,Pune,Referral,
+U1448,2026-05-11,2026-05-25,,Jaipur,Google Ads,3188
+U1449,2026-03-09,2026-03-12,,Pune,Instagram,872
+U1450,2026-08-18,2026-09-14,2026-10-07,Pune,Organic,805
+U1451,2026-06-21,,,Hyderabad,Referral,
+U1452,2026-02-07,2026-02-07,2026-03-14,Mumbai,Google Ads,1208
+U1453,2026-09-14,,,Chennai,,
+U1454,2026-09-23,2026-09-25,,Delhi,Instagram,1182
+U1455,2026-09-04,,,Nagpur,Organic,
+U1456,2026-07-16,2026-07-16,,Hyderabad,Organic,1479
+U1457,2026-01-14,2026-01-20,,Hyderabad,Google Ads,416
+U1458,2026-10-01,,,Kolkata,Google Ads,
+U1459,2026-11-24,2026-11-26,,Kolkata,WhatsApp,2881
+U1460,2026-10-07,2026-10-11,,Hyderabad,Google Ads,1131
+U1461,2026-01-06,2026-01-21,2026-02-04,Kolkata,Referral,682
+U1462,,,,Mumbai,Google Ads,
+U1463,2026-06-20,2026-06-24,,Chennai,Organic,504
+U1464,2026-09-21,2026-09-26,2026-10-14,Bengaluru,Google Ads,2047
+U1465,2026-03-31,2026-04-11,2026-05-17,Bengaluru,WhatsApp,1388
+U1466,2026-05-11,,,Bengaluru,Instagram,
+U1467,2026-09-06,2026-09-07,,Mumbai,WhatsApp,599
+U1468,2026-06-17,2026-06-19,,Nagpur,Organic,295
+U1469,2026-01-18,2026-01-19,2026-02-25,Chennai,Referral,736
+U1470,2026-07-15,,,Delhi,,
+U1471,2026-02-24,2026-02-27,,Pune,Organic,1009
+U1472,2026-09-07,2026-09-16,,Mumbai,Instagram,536
+U1473,2026-01-05,,,Delhi,Instagram,
+U1474,2026-07-11,,,Chennai,Organic,
+U1475,2026-01-06,2026-01-09,,Kolkata,WhatsApp,662
+U1476,2026-05-14,,,Bengaluru,Organic,
+U1477,2026-06-03,2026-06-04,2026-06-14,Mumbai,Google Ads,1523
+U1478,2026-04-20,2026-04-26,,Jaipur,WhatsApp,2786
+U1479,2026-07-29,2026-08-01,,Delhi,Organic,1474
+U1480,2026-10-12,2026-10-14,,Mumbai,Organic,716
+U1481,2026-08-16,,,Mumbai,Referral,
+U1482,2026-02-11,2026-02-26,2026-03-10,Chennai,Google Ads,744
+U1483,2026-04-30,,,Pune,Instagram,
+U1484,2026-04-26,2026-05-06,,Pune,Referral,2134
+U1485,2026-08-27,2026-09-01,,Kolkata,Google Ads,1575
+U1486,2026-04-15,,,Bengaluru,Google Ads,
+U1487,2026-09-12,,,Delhi,Google Ads,
+U1488,2026-02-06,,,Mumbai,Google Ads,
+U1489,2026-09-15,2026-09-25,2026-10-26,Delhi,Instagram,900
+U1490,2026-02-12,2026-02-21,,Mumbai,Google Ads,1459
+U1491,2026-03-06,2026-03-09,,Jaipur,Referral,3410
+U1492,2026-11-27,,,Kolkata,Instagram,
+U1493,2026-08-02,2026-08-04,,Pune,Google Ads,523
+U1494,2026-04-04,2026-04-11,,Mumbai,Referral,931
+U1495,2026-01-01,,,Kolkata,Google Ads,
+U1496,2026-02-05,2026-02-06,2026-02-11,Bengaluru,Organic,2130
+U1497,2026-10-06,,,Mumbai,Google Ads,
+U1498,2026-08-18,2026-08-23,2026-10-15,Bengaluru,Instagram,2571
+U1499,2026-10-18,2026-10-19,2026-10-29,Bengaluru,WhatsApp,743
+U1500,2026-08-21,2026-08-26,2026-09-12,Delhi,Instagram,2128
+U1501,2026-10-06,,,Delhi,Instagram,
+U1502,2026-07-09,,,Mumbai,Referral,
+U1503,2026-01-21,2026-01-22,,Delhi,Referral,1216
+U1504,2026-01-27,,,Hyderabad,Instagram,
+U1505,2026-04-05,,,Pune,Instagram,
+U1506,2026-11-28,,,Indore,Google Ads,
+U1507,2026-01-05,2026-01-08,,Mumbai,Google Ads,2045
+U1508,2026-01-26,,,Pune,WhatsApp,
+U1509,2026-02-12,,,Bengaluru,Google Ads,
+U1510,2026-04-01,2026-04-03,,Delhi,Organic,2719
+U1511,2026-10-17,,,Mumbai,Instagram,
+U1512,2026-05-31,,,Mumbai,Organic,
+U1513,2026-11-14,2026-11-15,,Chennai,WhatsApp,1561
+U1514,2026-04-02,2026-04-04,2026-05-17,Delhi,Instagram,1371
+U1515,2026-01-22,2026-01-31,2026-02-17,Mumbai,Instagram,2075
+U1516,2026-08-07,2026-08-09,2026-08-16,Delhi,Organic,2892
+U1517,2026-03-02,2026-03-07,,Delhi,Instagram,2586
+U1518,2026-06-15,2026-06-16,2026-08-02,Hyderabad,Organic,810
+U1519,2026-06-12,2026-06-13,2026-07-11,Chennai,WhatsApp,1145
+U1520,2026-08-23,2026-08-26,,Mumbai,Organic,2100
+U1521,2026-08-17,2026-08-18,2026-08-22,Chennai,Organic,732
+U1522,2026-09-21,2026-09-24,,Delhi,WhatsApp,1037
+U1523,2026-08-12,,,Indore,Organic,
+U1524,2026-07-22,2026-07-22,,Indore,Organic,1104
+U1525,2026-11-10,,,Pune,WhatsApp,
+U1526,2026-07-29,,,Bengaluru,Referral,
+U1527,2026-08-31,2026-08-31,,Bengaluru,Referral,848
+U1528,2026-04-10,2026-04-11,,Pune,WhatsApp,2880
+U1529,2026-02-23,,,Delhi,Google Ads,
+U1530,2026-01-24,2026-01-26,2026-02-07,Bengaluru,Google Ads,674
+U1531,2026-08-15,2026-08-16,,Nagpur,Instagram,2281
+U1532,2026-10-28,,,Delhi,Google Ads,
+U1533,2026-08-09,2026-08-19,,Bengaluru,Instagram,923
+U1534,2026-06-25,,,Pune,Google Ads,
+U1535,2026-01-05,2026-01-15,,Hyderabad,Organic,822
+U1536,2026-02-19,2026-02-19,,Hyderabad,Instagram,2101
+U1537,2026-09-27,,,Delhi,Organic,
+U1538,2026-03-09,,,Delhi,Organic,
+U1539,2026-05-14,2026-05-17,,Bengaluru,Google Ads,2036
+U1540,2026-04-03,2026-04-17,,Hyderabad,Instagram,2459
+U1541,2026-07-03,,,Mumbai,Organic,
+U1542,2026-10-02,,,Bengaluru,Google Ads,
+U1543,2026-01-14,,,Chennai,Google Ads,
+U1544,2026-08-23,2026-08-28,2026-09-05,Kolkata,Referral,1699
+U1545,2026-04-13,2026-04-17,,Indore,Google Ads,1219
+U1546,2026-09-14,,,Delhi,Google Ads,
+U1547,2026-01-21,,,Pune,Instagram,
+U1548,2026-09-29,,,Delhi,Organic,
+U1549,2026-06-25,,,Kolkata,Instagram,
+U1550,2026-10-25,2026-11-03,,Delhi,WhatsApp,1396
+U1551,2026-04-07,,,Mumbai,Organic,
+U1552,2026-07-19,,,Delhi,Instagram,
+U1553,2026-07-23,,,Delhi,Referral,
+U1554,2026-06-16,,,Mumbai,Organic,
+U1555,2026-06-06,,,Mumbai,Referral,
+U1556,2026-04-16,2026-05-03,,Chennai,Instagram,900
+U1557,2026-07-10,,,Mumbai,Google Ads,
+U1558,2026-09-07,,,Bengaluru,Google Ads,
+U1559,2026-01-12,,,Delhi,Instagram,
+U1560,2026-01-29,,,Pune,Referral,
+U1561,2026-01-07,2026-01-10,2026-01-26,Hyderabad,Instagram,2063
+U1562,2026-03-17,2026-03-20,,Nagpur,WhatsApp,1480
+U1563,2026-10-01,,,Delhi,WhatsApp,
+U1564,2026-02-06,2026-02-07,,Chennai,Google Ads,1041
+U1565,2026-10-30,,,Bengaluru,WhatsApp,
+U1566,2026-07-18,,,Bengaluru,Instagram,
+U1567,2026-10-04,,,Chennai,Instagram,
+U1568,2026-07-24,2026-08-06,,Hyderabad,Organic,2173
+U1569,2026-09-30,,,Pune,Instagram,
+U1570,2026-11-28,2026-11-30,,Pune,WhatsApp,750
+U1571,2026-06-11,2026-06-19,,Kolkata,Google Ads,1418
+U1572,2026-04-13,,,Indore,Google Ads,
+U1573,2026-10-16,,,Chennai,Organic,
+U1574,2026-03-11,,,Pune,WhatsApp,
+U1575,2026-06-25,2026-07-02,,Delhi,Referral,400
+U1576,2026-04-06,2026-04-06,,Pune,Referral,882
+U1577,2026-06-24,,,Pune,Instagram,
+U1578,2026-08-31,2026-09-06,,Bengaluru,Referral,443
+U1579,2026-09-02,2026-08-24,2026-10-09,Indore,Google Ads,1124
+U1580,2026-05-07,2026-05-07,,Hyderabad,Organic,567
+U1581,2026-09-25,2026-09-26,2026-10-28,Mumbai,Organic,896
+U1582,2026-01-07,2026-01-19,,Delhi,Google Ads,709
+U1583,2026-10-21,2026-10-22,,Mumbai,Instagram,1278
+U1584,2026-02-25,,,Hyderabad,Google Ads,
+U1585,2026-01-26,,,Delhi,Google Ads,
+U1586,2026-02-27,2026-03-05,2026-05-06,Delhi,Google Ads,996
+U1587,2026-06-01,,,Mumbai,Organic,
+U1588,2026-10-19,,,Pune,WhatsApp,
+U1589,2026-01-17,2026-01-19,,Delhi,Referral,1534
+U1590,2026-11-26,,,Mumbai,Google Ads,
+U1591,2026-11-01,2026-11-22,,Delhi,Instagram,4000
+U1592,2026-06-12,2026-07-01,2026-07-12,Pune,Organic,250
+U1593,2026-06-20,,,Bengaluru,Organic,
+U1594,2026-06-05,,,Bengaluru,Organic,
+U1595,2026-10-06,,,Chennai,Referral,
+U1596,2026-08-13,2026-08-17,,Delhi,Referral,280
+U1597,2026-08-20,2026-08-26,,Nagpur,Instagram,390
+U1598,2026-10-04,,,Pune,Instagram,
+U1599,2026-05-05,2026-05-09,,Bengaluru,,938
+U1600,2026-08-11,,,Nagpur,WhatsApp,
+U1601,2026-07-07,2026-07-08,,Indore,Referral,1026
+U1602,2026-06-02,2026-06-11,,Pune,Instagram,499
+U1603,2026-07-14,2026-07-14,,Delhi,Referral,1273
+U1604,2026-11-04,2026-11-05,,Bengaluru,Organic,2458
+U1605,2026-02-12,2026-02-18,,Kolkata,Google Ads,943
+U1606,2026-05-12,2026-05-14,,Jaipur,Organic,2134
+U1607,2026-08-21,2026-08-21,,Jaipur,Referral,773
+U1608,2026-04-17,2026-04-30,,Pune,Google Ads,1582
+U1609,2026-10-07,2026-10-12,,Pune,Google Ads,928
+U1610,2026-01-05,2026-01-09,2026-01-25,Nagpur,Referral,4000
+U1611,2026-03-27,,,Mumbai,Instagram,
+U1612,2026-04-17,,,Hyderabad,Google Ads,
+U1613,2026-02-12,2026-03-06,2026-04-11,Delhi,WhatsApp,709
+U1614,2026-02-21,,,Delhi,Instagram,
+U1615,2026-09-02,,,Jaipur,Instagram,
+U1616,2026-08-19,,,Pune,Google Ads,
+U1617,2026-11-06,2026-11-09,,Pune,Organic,1809
+U1618,2026-02-14,,,Mumbai,Organic,
+U1619,2026-07-03,,,Bengaluru,Organic,
+U1620,2026-03-03,,,Hyderabad,Instagram,
+U1621,2026-05-31,2026-06-01,2026-06-15,Delhi,WhatsApp,1173
+U1622,2026-09-11,2026-09-03,,Indore,Organic,424
+U1623,2026-04-22,2026-04-24,2026-04-26,Mumbai,WhatsApp,361
+U1624,2026-11-10,2026-11-14,2026-11-17,Hyderabad,Instagram,1119
+U1625,,2026-10-26,,Mumbai,Instagram,2768
+U1626,2026-04-25,2026-05-04,2026-05-28,Mumbai,WhatsApp,2194
+U1627,2026-10-30,2026-11-02,,Mumbai,Google Ads,329
+U1628,2026-06-15,2026-06-25,,Kolkata,Organic,1677
+U1629,2026-04-18,,,Mumbai,Organic,
+U1630,2026-09-02,2026-09-23,,Hyderabad,Instagram,2988
+U1631,2026-03-24,2026-03-25,,Bengaluru,Referral,1774
+U1632,2026-03-16,2026-03-27,,Hyderabad,Organic,1284
+U1633,2026-08-15,2026-08-18,,Nagpur,WhatsApp,1084
+U1634,2026-05-12,,,Mumbai,Instagram,
+U1635,2026-11-26,2026-11-27,,Delhi,WhatsApp,745
+U1636,2026-08-20,,,Mumbai,Instagram,
+U1637,2026-02-18,,,Kolkata,Referral,
+U1638,2026-10-30,2026-11-07,2026-11-08,Mumbai,,1708
+U1639,2026-04-02,2026-04-04,,Jaipur,Organic,1287
+U1640,2026-09-23,2026-09-27,,Mumbai,Referral,3189
+U1641,2026-11-11,2026-11-14,2026-11-27,Delhi,Instagram,1668
+U1642,2026-11-19,,,Mumbai,Google Ads,
+U1643,2026-06-23,,,Kolkata,Organic,
+U1644,2026-05-19,2026-05-19,,Indore,Google Ads,1342
+U1645,2026-03-30,,,Kolkata,Referral,
+U1646,2026-03-03,2026-03-26,2026-04-07,Jaipur,WhatsApp,640
+U1647,2026-08-15,,,Nagpur,Google Ads,
+U1648,2026-11-30,,,Bengaluru,Organic,
+U1649,2026-06-22,,,Hyderabad,WhatsApp,
+U1650,2026-01-15,2026-01-22,,Kolkata,,879
+U1651,2026-07-29,,,Chennai,Google Ads,
+U1652,2026-04-25,,,Mumbai,Google Ads,
+U1653,2026-02-09,2026-02-13,2026-02-17,Hyderabad,Google Ads,1935
+U1654,2026-01-11,2026-01-16,,Delhi,Referral,1340
+U1655,2026-10-12,2026-10-27,,Mumbai,Organic,873
+U1656,2026-06-07,2026-06-09,,Chennai,Google Ads,3021
+U1657,2026-07-11,,,Chennai,WhatsApp,
+U1658,2026-08-01,2026-08-03,,Delhi,WhatsApp,924
+U1659,2026-05-22,2026-05-30,2026-08-22,Mumbai,Instagram,377
+U1660,2026-10-16,,,Pune,Instagram,
+U1661,2026-07-05,2026-07-16,2026-09-24,Kolkata,Instagram,1050
+U1662,2026-06-23,2026-06-30,2026-07-06,Delhi,Instagram,1070
+U1663,2026-04-20,,,Delhi,Instagram,
+U1664,2026-08-05,2026-08-13,2026-11-28,Kolkata,Referral,726
+U1665,2026-08-02,2026-08-10,,Pune,Referral,445
+U1666,2026-05-13,,,Chennai,Google Ads,
+U1667,2026-10-22,,,Nagpur,Google Ads,
+U1668,2026-07-31,,,Indore,Organic,
+U1669,2026-01-03,2026-02-03,2026-03-24,Delhi,Instagram,369
+U1670,2026-08-02,,,Mumbai,Instagram,
+U1671,2026-04-22,2026-05-08,,Mumbai,Instagram,581
+U1672,2026-10-07,2026-10-12,2026-11-19,Delhi,Google Ads,856
+U1673,2026-03-10,,,Kolkata,WhatsApp,
+U1674,2026-01-29,,,Delhi,Instagram,
+U1675,2026-08-22,2026-08-31,,Mumbai,Organic,2538
+U1676,2026-05-13,,,Bengaluru,Instagram,
+U1677,2026-03-11,2026-03-27,,Bengaluru,Google Ads,1304
+U1678,2026-02-01,2026-02-13,,Chennai,Google Ads,489
+U1679,2026-09-27,,,Nagpur,Google Ads,
+U1680,2026-04-17,2026-04-23,2026-05-01,Delhi,WhatsApp,658
+U1681,2026-07-24,,,Delhi,Google Ads,
+U1682,2026-02-17,2026-02-19,,Mumbai,Organic,1517
+U1683,2026-11-18,2026-11-30,,Kolkata,Referral,2091
+U1684,2026-04-21,,,Delhi,Organic,
+U1685,2026-11-15,,,Mumbai,,
+U1686,2026-07-29,,,Kolkata,Organic,
+U1687,2026-08-13,,,Hyderabad,WhatsApp,
+U1688,2026-08-25,2026-09-09,2026-10-31,Kolkata,WhatsApp,1176
+U1689,2026-05-25,2026-05-26,2026-07-26,Bengaluru,WhatsApp,338
+U1690,2026-06-12,,,Bengaluru,,
+U1691,2026-06-27,2026-06-27,,Nagpur,Instagram,2183
+U1692,2026-03-24,,,Mumbai,Google Ads,
+U1693,2026-06-08,2026-06-09,,Mumbai,Instagram,668
+U1694,2026-04-16,2026-04-20,2026-04-23,Mumbai,Organic,861
+U1695,2026-10-30,,,Indore,Google Ads,
+U1696,2026-01-20,2026-01-26,2026-01-28,Kolkata,Instagram,629
+U1697,2026-09-15,,,Delhi,Google Ads,
+U1698,2026-07-13,2026-08-09,2026-09-21,Hyderabad,WhatsApp,1613
+U1699,2026-09-14,2026-11-05,,Hyderabad,Google Ads,2742
+U1700,2026-04-01,2026-04-03,,Chennai,Referral,1586
+U1701,2026-11-30,,,Kolkata,WhatsApp,
+U1702,2026-08-12,2026-08-12,2026-11-08,Kolkata,Referral,827
+U1703,,,,Mumbai,Google Ads,
+U1704,2026-03-06,,,Mumbai,Referral,
+U1705,2026-03-03,2026-03-09,,Delhi,Organic,2022
+U1706,2026-03-25,,,Mumbai,Instagram,
+U1707,2026-05-05,,,Chennai,Google Ads,
+U1708,2026-01-03,2026-01-09,2026-02-12,Pune,Instagram,619
+U1709,2026-11-18,2026-11-26,,Pune,Google Ads,1040
+U1710,2026-08-30,,,Mumbai,Referral,
+U1711,2026-05-20,,2026-06-11,Bengaluru,Google Ads,
+U1712,2026-09-08,2026-09-19,,Chennai,Organic,463
+U1713,2026-05-18,,,Mumbai,Google Ads,
+U1714,2026-09-01,,,Jaipur,Instagram,
+U1715,2026-03-25,,,Delhi,Referral,
+U1716,2026-09-01,2026-09-04,,Jaipur,Instagram,1318
+U1717,2026-06-10,2026-06-15,2026-09-17,Mumbai,Google Ads,3131
+U1718,2026-03-30,2026-04-06,,Hyderabad,Google Ads,549
+U1719,2026-11-11,,,Jaipur,Instagram,
+U1720,2026-02-26,2026-02-28,,Pune,Google Ads,511
+U1721,2026-11-12,,,Pune,Instagram,
+U1722,2026-10-09,2026-10-12,2026-11-19,Indore,Google Ads,1720
+U1723,2026-06-16,2026-07-04,2026-08-09,Pune,Instagram,542
+U1724,2026-09-22,2026-10-03,,Indore,Organic,1233
+U1725,2026-04-11,,,Mumbai,Google Ads,
+U1726,2026-07-08,2026-07-10,,Bengaluru,Instagram,1446
+U1727,2026-10-26,2026-10-26,2026-11-12,Hyderabad,Instagram,1050
+U1728,2026-10-21,,,Pune,WhatsApp,
+U1729,2026-05-11,2026-05-14,,Mumbai,Referral,1007
+U1730,2026-11-27,2026-11-27,2026-11-28,Mumbai,Instagram,844
+U1731,2026-01-20,2026-01-23,2026-02-09,Delhi,Referral,1422
+U1732,2026-07-26,2026-07-26,,Bengaluru,Organic,1225
+U1733,2026-05-28,,,Delhi,WhatsApp,
+U1734,2026-01-10,2026-01-13,,Pune,Google Ads,794
+U1735,2026-02-26,2026-03-02,,Nagpur,Instagram,1522
+U1736,2026-07-29,2026-08-04,2026-10-29,Pune,Referral,1226
+U1737,2026-07-22,2026-08-04,,Hyderabad,WhatsApp,530
+U1738,2026-01-21,2026-01-24,,Bengaluru,Instagram,637
+U1739,2026-05-14,,,Kolkata,Referral,
+U1740,2026-02-01,,,Delhi,Google Ads,
+U1741,2026-09-13,2026-09-13,,Mumbai,Google Ads,1217
+U1742,2026-09-13,2026-09-16,,Mumbai,Instagram,490
+U1743,2026-08-14,,,Bengaluru,Instagram,
+U1744,2026-08-10,,,Indore,Referral,
+U1745,2026-07-24,2026-07-26,2026-09-24,Pune,Referral,1044
+U1746,2026-11-06,2026-11-09,,Bengaluru,Referral,1407
+U1747,2026-05-01,2026-05-03,,Mumbai,Referral,1325
+U1748,2026-06-09,,,Pune,Google Ads,
+U1749,2026-09-16,2026-09-18,,Jaipur,Instagram,1718
+U1750,2026-03-23,2026-03-25,,Pune,Referral,811
+U1751,2026-02-19,,,Bengaluru,Google Ads,
+U1752,2026-04-16,2026-04-17,2026-06-11,Mumbai,Instagram,2760
+U1753,2026-08-22,2026-08-29,,Mumbai,Google Ads,625
+U1754,2026-08-23,2026-08-27,2026-08-28,Mumbai,Organic,397
+U1755,2026-11-09,2026-11-16,,Hyderabad,Organic,674
+U1756,2026-01-19,2026-01-19,,Mumbai,Instagram,578
+U1757,2026-02-27,2026-02-27,2026-04-13,Bengaluru,WhatsApp,1172
+U1758,2026-11-08,,,Kolkata,Organic,
+U1759,2026-11-13,2026-11-22,,Mumbai,Referral,896
+U1760,2026-08-19,2026-09-02,2026-11-11,Mumbai,Organic,1094
+U1761,2026-06-26,,,Pune,WhatsApp,
+U1762,2026-08-07,2026-08-10,,Indore,Google Ads,1540
+U1763,2026-01-12,,,Hyderabad,Google Ads,
+U1764,2026-09-02,2026-09-02,2026-11-16,Kolkata,Google Ads,629
+U1765,2026-02-11,2026-02-11,2026-03-26,Mumbai,Google Ads,837
+U1766,2026-05-17,,,Jaipur,WhatsApp,
+U1767,2026-07-19,2026-07-25,,Pune,Referral,1186
+U1768,2026-09-23,,,Jaipur,WhatsApp,
+U1769,2026-08-08,,,Bengaluru,Google Ads,
+U1770,2026-04-24,,,Delhi,Instagram,
+U1771,2026-10-21,,,Jaipur,Google Ads,
+U1772,2026-11-07,,,Hyderabad,Instagram,
+U1773,2026-07-18,2026-07-19,,Chennai,Instagram,1338
+U1774,2026-09-08,,,Nagpur,Instagram,
+U1775,2026-06-05,2026-06-17,2026-07-26,Mumbai,Instagram,675
+U1776,2026-01-20,,,Pune,Google Ads,
+U1777,2026-06-09,,,Chennai,Google Ads,
+U1778,2026-04-24,,,Bengaluru,Google Ads,
+U1779,2026-03-24,,,Indore,Organic,
+U1780,2026-06-11,2026-06-11,,Indore,Instagram,919
+U1781,2026-03-21,2026-03-29,,Mumbai,Organic,1359
+U1782,2026-06-16,,,Mumbai,Google Ads,
+U1783,2026-02-15,,,Chennai,Google Ads,
+U1784,2026-05-27,2026-05-27,2026-06-17,Bengaluru,,1885
+U1785,2026-10-04,2026-10-08,,Mumbai,Google Ads,1878
+U1786,2026-03-02,2026-03-02,2026-05-19,Pune,Instagram,1666
+U1787,2026-05-02,2026-05-28,,Mumbai,Organic,666
+U1788,2026-02-16,2026-02-16,2026-03-24,Delhi,Google Ads,599
+U1789,2026-04-28,2026-04-30,2026-06-02,Pune,WhatsApp,1428
+U1790,2026-08-23,2026-09-13,,Jaipur,Google Ads,2181
+U1791,2026-09-22,,,Chennai,Instagram,
+U1792,2026-07-04,,,Mumbai,Google Ads,
+U1793,2026-06-19,2026-06-19,,Nagpur,WhatsApp,594
+U1794,2026-09-15,2026-09-18,,Pune,Organic,3152
+U1795,2026-06-10,,,Bengaluru,Organic,
+U1796,2026-03-19,,,Mumbai,Google Ads,
+U1797,2026-09-21,2026-09-26,,Mumbai,Google Ads,1782
+U1798,2026-03-15,2026-03-15,,Chennai,Organic,2820
+U1799,2026-01-24,2026-01-24,,Mumbai,Instagram,1490
+U1800,2026-08-23,2026-08-27,,Kolkata,Google Ads,2686
+U1801,2026-01-12,,,Delhi,Google Ads,
+U1802,2026-10-01,,,Delhi,Organic,
+U1803,2026-11-28,,,Nagpur,Google Ads,
+U1804,2026-01-14,,,Mumbai,Instagram,
+U1805,2026-02-25,,,Delhi,WhatsApp,
+U1806,2026-11-16,,,Mumbai,Organic,
+U1807,2026-02-12,,,Mumbai,Google Ads,
+U1808,2026-08-22,,,Delhi,Referral,
+U1809,2026-04-26,,,Hyderabad,Google Ads,
+U1810,2026-09-28,,,Mumbai,Google Ads,
+U1811,2026-03-08,,,Delhi,Organic,
+U1812,2026-08-28,,,Pune,Instagram,
+U1813,2026-04-22,2026-05-06,2026-06-18,Bengaluru,Google Ads,1065
+U1814,2026-07-06,2026-07-08,,Nagpur,Referral,1115
+U1815,2026-01-11,,,Pune,Referral,
+U1816,2026-01-12,,,Pune,WhatsApp,
+U1817,2026-08-02,,,Pune,Instagram,
+U1818,2026-04-11,2026-04-02,,Mumbai,Google Ads,806
+U1819,2026-04-29,2026-05-04,2026-08-08,Delhi,Organic,1638
+U1820,2026-04-08,2026-04-08,,Bengaluru,Organic,711
+U1821,2026-08-12,2026-08-15,2026-08-22,Bengaluru,WhatsApp,500
+U1822,2026-02-08,2026-02-13,,Bengaluru,Referral,1720
+U1823,2026-09-27,2026-09-27,,Delhi,Referral,857
+U1824,2026-01-19,,,Kolkata,WhatsApp,
+U1825,2026-09-22,,,Bengaluru,Google Ads,
+U1826,2026-05-06,2026-05-13,,Chennai,Google Ads,930
+U1827,2026-04-23,2026-05-09,2026-07-28,Pune,Google Ads,1093
+U1828,2026-01-23,,,Bengaluru,Google Ads,
+U1829,2026-11-27,,,Bengaluru,Instagram,
+U1830,2026-04-21,,,Delhi,Google Ads,
+U1831,2026-08-04,,,Chennai,Instagram,
+U1832,2026-02-27,2026-03-03,,Hyderabad,Organic,898
+U1833,2026-06-04,,,Hyderabad,Instagram,
+U1834,2026-03-17,2026-03-30,,Nagpur,Organic,1010
+U1835,2026-05-05,,,Mumbai,Google Ads,
+U1836,2026-09-26,2026-10-08,,Pune,Referral,2811
+U1837,2026-07-01,2026-07-06,2026-07-29,Pune,Referral,1060
+U1838,2026-06-18,,,Delhi,Instagram,
+U1839,2026-11-26,2026-11-26,,Hyderabad,Referral,1662
+U1840,2026-08-10,2026-08-15,2026-08-27,Kolkata,Referral,946
+U1841,2026-02-07,,,Hyderabad,Instagram,
+U1842,2026-02-23,,,Hyderabad,Organic,
+U1843,2026-01-17,2026-01-17,2026-02-04,Mumbai,Referral,988
+U1844,2026-03-08,,,Bengaluru,Instagram,
+U1845,2026-11-22,,,Hyderabad,WhatsApp,
+U1846,2026-07-26,2026-07-28,,Bengaluru,Instagram,1326
+U1847,2026-06-02,2026-06-04,,Delhi,Google Ads,685
+U1848,2026-09-05,,2026-10-06,Kolkata,Referral,
+U1849,2026-08-08,2026-08-10,2026-09-28,Delhi,Organic,1369
+U1850,2026-09-29,2026-10-07,,Mumbai,Organic,475
+U1851,2026-11-13,,,Mumbai,WhatsApp,
+U1852,2026-08-03,2026-08-12,2026-09-30,Delhi,Google Ads,887
+U1853,2026-09-06,2026-09-14,2026-09-16,Bengaluru,Google Ads,1681
+U1854,2026-07-26,,,Kolkata,Organic,
+U1855,2026-04-06,2026-04-10,,Bengaluru,Organic,843
+U1856,2026-01-02,,,Mumbai,Organic,
+U1857,2026-05-06,2026-05-06,,Delhi,WhatsApp,680
+U1858,2026-07-28,2026-08-10,2026-08-12,Mumbai,Google Ads,1301
+U1859,2026-11-30,,,Nagpur,WhatsApp,
+U1860,2026-08-08,2026-08-09,2026-09-08,Bengaluru,Referral,2738
+U1861,2026-08-20,,,Mumbai,Instagram,
+U1862,2026-05-24,2026-05-26,2026-06-21,Delhi,Organic,1227
+U1863,2026-09-20,2026-09-21,,Jaipur,Google Ads,1847
+U1864,2026-01-30,,,Indore,Google Ads,
+U1865,2026-01-16,,,Pune,WhatsApp,
+U1866,2026-09-27,2026-10-02,,Indore,Instagram,2221
+U1867,2026-04-23,,,Bengaluru,Organic,
+U1868,2026-01-09,,,Pune,Google Ads,
+U1869,2026-09-23,2026-09-23,,Hyderabad,Organic,680
+U1870,2026-11-23,,,Chennai,Google Ads,
+U1871,2026-11-23,,,Mumbai,Referral,
+U1872,2026-10-19,2026-10-29,,Hyderabad,Instagram,836
+U1873,2026-03-01,2026-03-15,,Delhi,Referral,903
+U1874,2026-06-24,2026-06-25,,Pune,Instagram,730
+U1875,2026-01-07,2026-01-14,2026-03-09,Pune,Instagram,1991
+U1876,2026-10-25,,,Hyderabad,Google Ads,
+U1877,2026-01-23,,,Kolkata,Referral,
+U1878,2026-02-04,2026-02-05,2026-03-04,Pune,WhatsApp,4000
+U1879,2026-03-08,2026-03-09,2026-03-12,Hyderabad,Instagram,321
+U1880,2026-06-07,,,Mumbai,Instagram,
+U1881,2026-10-04,,,Bengaluru,Google Ads,
+U1882,2026-10-21,2026-11-03,,Delhi,Instagram,774
+U1883,2026-01-20,2026-01-20,2026-06-02,Pune,Organic,4000
+U1884,2026-04-12,,,Bengaluru,WhatsApp,
+U1885,2026-11-24,2026-11-24,,Jaipur,Instagram,878
+U1886,2026-08-04,2026-08-10,,Mumbai,WhatsApp,1367
+U1887,2026-08-14,2026-08-15,,Bengaluru,Instagram,2225
+U1888,2026-06-20,2026-06-25,,Bengaluru,Google Ads,842
+U1889,2026-10-08,2026-10-10,,Mumbai,Google Ads,1199
+U1890,2026-09-01,2026-09-03,,Hyderabad,WhatsApp,583
+U1891,2026-06-27,2026-07-01,,Indore,Organic,3299
+U1892,2026-05-10,,,Pune,WhatsApp,
+U1893,2026-04-02,2026-04-04,2026-04-14,Nagpur,Referral,2055
+U1894,2026-08-17,2026-08-20,,Mumbai,Instagram,1639
+U1895,2026-09-10,,,Bengaluru,,
+U1896,2026-03-27,,,Mumbai,Instagram,
+U1897,2026-02-25,,,Pune,WhatsApp,
+U1898,2026-08-22,2026-08-22,,Delhi,Referral,805
+U1899,2026-06-21,2026-06-27,2026-09-20,Pune,Google Ads,2393
+U1900,2026-09-27,,,Jaipur,Instagram,
+U1901,2026-07-29,2026-07-29,2026-07-30,Delhi,Referral,3594
+U1902,2026-05-27,2026-05-28,,Delhi,,859
+U1903,2026-11-16,,,Hyderabad,Google Ads,
+U1904,2026-02-09,2026-02-19,,Jaipur,Instagram,590
+U1905,2026-09-24,2026-09-25,2026-09-26,Hyderabad,Instagram,2302
+U1906,2026-06-15,,,Pune,WhatsApp,
+U1907,2026-10-30,,,Bengaluru,Instagram,
+U1908,2026-07-03,,,Bengaluru,,
+U1909,2026-07-17,2026-07-22,2026-09-26,Kolkata,Referral,822
+U1910,2026-04-08,2026-04-14,2026-04-29,Hyderabad,Google Ads,624
+U1911,2026-04-08,,,Chennai,Instagram,
+U1912,2026-02-07,2026-02-11,,Hyderabad,Referral,977
+U1913,2026-02-23,2026-02-23,,Bengaluru,Referral,2589
+U1914,2026-03-09,2026-03-10,2026-03-16,Delhi,Google Ads,703
+U1915,2026-05-03,2026-05-07,,Hyderabad,Referral,1161
+U1916,2026-06-06,2026-06-08,,Mumbai,Instagram,1635
+U1917,2026-03-22,2026-03-25,2026-05-02,Mumbai,Referral,2463
+U1918,2026-08-21,2026-08-29,2026-09-10,Delhi,Organic,2078
+U1919,2026-06-10,2026-06-14,,Delhi,Google Ads,1402
+U1920,2026-09-25,,,Mumbai,WhatsApp,
+U1921,2026-08-28,2026-09-04,,Indore,Instagram,1806
+U1922,2026-04-02,,,Delhi,Google Ads,
+U1923,2026-11-21,,,Bengaluru,Referral,
+U1924,2026-07-10,,,Mumbai,Organic,
+U1925,2026-02-28,2026-03-02,,Delhi,Instagram,778
+U1926,2026-11-08,,,Mumbai,Organic,
+U1927,2026-11-23,2026-11-27,,Mumbai,Organic,843
+U1928,2026-07-09,,,Bengaluru,Google Ads,
+U1929,2026-11-04,2026-11-04,2026-11-20,Mumbai,Organic,937
+U1930,2026-01-25,2026-01-28,,Delhi,Organic,1422
+U1931,2026-10-19,,,Bengaluru,Referral,
+U1932,2026-01-17,,,Kolkata,Google Ads,
+U1933,2026-09-02,2026-09-02,,Pune,,988
+U1934,2026-11-11,2026-11-11,,Chennai,Instagram,761
+U1935,2026-08-21,2026-08-29,2026-09-28,Indore,Referral,963
+U1936,2026-02-28,2026-03-21,,Pune,WhatsApp,962
+U1937,2026-01-09,,,Delhi,Instagram,
+U1938,2026-05-19,,,Jaipur,Google Ads,
+U1939,2026-03-03,,,Nagpur,Instagram,
+U1940,2026-07-05,2026-07-14,,Delhi,Organic,1066
+U1941,2026-01-28,2026-01-28,2026-01-31,Bengaluru,Referral,401
+U1942,2026-05-16,2026-05-28,2026-08-12,Delhi,Organic,4000
+U1943,2026-02-08,,,Pune,Instagram,
+U1944,2026-03-27,2026-03-31,,Mumbai,Organic,620
+U1945,2026-03-28,,,Chennai,Instagram,
+U1946,2026-11-03,2026-11-18,,Mumbai,Google Ads,2501
+U1947,2026-05-30,2026-07-03,,Delhi,Instagram,887
+U1948,2026-11-14,2026-11-21,,Delhi,Google Ads,3452
+U1949,2026-11-20,2026-11-21,,Delhi,Organic,1352
+U1950,2026-06-25,2026-06-25,,Pune,Instagram,1513
+U1951,2026-08-03,,,Mumbai,Instagram,
+U1952,2026-11-15,2026-11-16,,Delhi,Organic,272
+U1953,2026-10-03,,,Kolkata,Organic,
+U1954,2026-04-19,2026-04-21,,Hyderabad,Instagram,1113
+U1955,2026-11-12,,,Chennai,Organic,
+U1956,2026-03-22,2026-04-09,,Delhi,Referral,1555
+U1957,2026-04-23,,,Bengaluru,Organic,
+U1958,2026-06-30,2026-07-02,,Nagpur,Referral,3456
+U1959,2026-06-27,,,Bengaluru,Instagram,
+U1960,2026-11-30,,,Kolkata,Instagram,
+U1961,2026-02-13,2026-02-17,,Kolkata,Organic,1798
+U1962,2026-03-04,2026-03-06,,Bengaluru,Referral,2127
+U1963,2026-08-04,2026-08-05,2026-08-21,Delhi,Referral,1399
+U1964,2026-07-22,,,Nagpur,Instagram,
+U1965,2026-08-13,,,Hyderabad,Instagram,
+U1966,2026-07-19,2026-07-23,,Nagpur,Google Ads,1604
+U1967,2026-11-16,2026-11-19,,Kolkata,Referral,427
+U1968,2026-09-15,,,Mumbai,Google Ads,
+U1969,2026-10-02,2026-10-04,2026-10-14,Mumbai,Instagram,774
+U1970,2026-06-10,2026-06-29,2026-06-30,Mumbai,Organic,1226
+U1971,2026-09-30,2026-10-02,2026-10-31,Kolkata,Instagram,1481
+U1972,2026-08-28,2026-08-31,,Mumbai,Organic,1098
+U1973,2026-09-21,2026-09-22,,Delhi,Instagram,1119
+U1974,2026-10-05,,,Bengaluru,Google Ads,
+U1975,2026-02-13,,,Mumbai,Instagram,
+U1976,2026-05-05,2026-05-09,,Bengaluru,WhatsApp,1294
+U1977,2026-02-07,,,Mumbai,Organic,
+U1978,2026-11-20,2026-11-26,,Chennai,Organic,921
+U1979,2026-02-11,,,Hyderabad,Organic,
+U1980,2026-07-19,,,Nagpur,Instagram,
+U1981,2026-03-09,2026-03-16,2026-04-05,Mumbai,Referral,1341
+U1982,2026-06-13,2026-06-19,,Indore,Organic,1017
+U1983,2026-01-09,,,Pune,Instagram,
+U1984,2026-03-21,2026-03-27,2026-07-26,Delhi,Instagram,616
+U1985,2026-05-10,,,Bengaluru,Google Ads,
+U1986,2026-05-09,2026-05-10,,Bengaluru,Google Ads,606
+U1987,2026-09-04,2026-09-12,,Mumbai,Google Ads,842
+U1988,2026-08-04,2026-08-09,2026-08-23,Jaipur,Organic,2850
+U1989,2026-05-19,2026-05-21,2026-06-09,Mumbai,Google Ads,2956
+U1990,2026-06-18,,,Bengaluru,Google Ads,
+U1991,2026-10-04,,,Mumbai,WhatsApp,
+U1992,2026-03-22,2026-03-26,,Mumbai,Google Ads,1609
+U1993,2026-05-05,2026-05-10,2026-06-17,Chennai,Organic,1193
+U1994,2026-07-21,2026-07-25,2026-08-30,Chennai,Instagram,775
+U1995,2026-02-08,,,Delhi,Instagram,
+U1996,2026-08-16,,,Pune,Instagram,
+U1997,2026-04-02,2026-04-02,2026-05-28,Pune,Instagram,572
+U1998,2026-06-03,,,Bengaluru,Instagram,
+U1999,2026-09-20,2026-09-21,,Jaipur,Organic,750
+U2000,2026-04-06,2026-04-09,,Pune,Organic,714
+U2001,2026-06-19,2026-06-26,,Indore,Google Ads,1251
+U2002,2026-06-07,,,Delhi,Instagram,
+U2003,2026-10-27,2026-10-29,,Hyderabad,,1559
+U2004,2026-03-20,,,Indore,Google Ads,
+U2005,2026-05-16,2026-06-01,2026-07-20,Mumbai,Organic,1365
+U2006,2026-05-27,2026-06-01,,Kolkata,Referral,310
+U2007,2026-06-04,2026-06-18,,Pune,Organic,804
+U2008,2026-11-15,2026-11-19,,Hyderabad,,493
+U2009,2026-06-19,2026-06-20,,Delhi,Google Ads,1348
+U2010,2026-03-21,2026-03-26,,Bengaluru,Instagram,1149
+U2011,2026-08-10,,,Nagpur,Instagram,
+U2012,2026-08-20,2026-09-02,,Kolkata,Google Ads,1802
+U2013,2026-10-04,,,Hyderabad,Instagram,
+U2014,2026-03-05,,,Hyderabad,Google Ads,
+U2015,2026-03-07,2026-03-08,,Delhi,Organic,1071
+U2016,2026-11-08,,,Pune,Organic,
+U2017,2026-02-27,,,Hyderabad,Instagram,
+U2018,2026-03-16,2026-03-24,,Delhi,Referral,1739
+U2019,2026-07-05,2026-07-06,2026-07-30,Bengaluru,Instagram,1008
+U2020,2026-02-03,2026-02-20,,Bengaluru,Google Ads,2025
+U2021,2026-05-10,,,Kolkata,Organic,
+U2022,2026-10-15,2026-10-19,,Delhi,Instagram,1139
+U2023,2026-05-31,,,Bengaluru,WhatsApp,
+U2024,2026-10-28,,,Mumbai,Instagram,
+U2025,2026-06-27,,,Hyderabad,Instagram,
+U2026,2026-02-15,2026-02-17,,Bengaluru,WhatsApp,714
+U2027,2026-05-30,,,Delhi,Organic,
+U2028,2026-11-09,2026-11-14,,Kolkata,Referral,1054
+U2029,2026-08-16,2026-08-18,,Hyderabad,WhatsApp,2393
+U2030,2026-02-07,,,Mumbai,Instagram,
+U2031,2026-09-13,,,Bengaluru,Referral,
+U2032,2026-07-05,,,Bengaluru,Organic,
+U2033,2026-04-19,2026-04-21,,Pune,Referral,2210
+U2034,2026-10-21,2026-10-26,,Nagpur,WhatsApp,561
+U2035,2026-11-21,2026-11-22,,Chennai,Referral,2406
+U2036,2026-01-17,,,Kolkata,Google Ads,
+U2037,2026-05-18,2026-06-04,,Delhi,WhatsApp,542
+U2038,2026-10-03,2026-10-06,2026-10-28,Hyderabad,Organic,1291
+U2039,2026-07-31,,,Mumbai,Google Ads,
+U2040,2026-11-20,,,Bengaluru,Google Ads,
+U2041,2026-06-24,,,Pune,Instagram,
+U2042,2026-04-26,,,Delhi,Instagram,
+U2043,2026-06-04,,,Pune,Organic,
+U2044,2026-10-12,2026-10-17,,Kolkata,Referral,510
+U2045,2026-01-12,,,Nagpur,Instagram,
+U2046,2026-05-26,2026-05-27,2026-06-11,Bengaluru,Organic,4000
+U2047,2026-09-22,,,Delhi,Instagram,
+U2048,2026-10-02,,,Delhi,Google Ads,
+U2049,2026-10-20,,,Hyderabad,Referral,
+U2050,2026-07-25,2026-07-29,,Mumbai,Google Ads,1883
+U2051,2026-09-15,2026-09-15,,Bengaluru,Instagram,4000
+U2052,2026-03-30,2026-03-31,,Pune,Referral,250
+U2053,2026-04-09,2026-04-15,,Mumbai,Google Ads,3288
+U2054,2026-09-15,2026-09-18,,Bengaluru,Google Ads,2321
+U2055,2026-08-20,2026-08-29,,Mumbai,Referral,750
+U2056,2026-08-27,2026-09-13,2026-09-22,Mumbai,Google Ads,1150
+U2057,2026-10-26,2026-11-02,,Pune,Referral,1130
+U2058,2026-01-23,2026-01-25,2026-04-26,Kolkata,Referral,2551
+U2059,2026-03-06,2026-03-29,,Delhi,Instagram,1496
+U2060,2026-10-09,2026-10-09,2026-11-30,Nagpur,Google Ads,2011
+U2061,2026-06-13,,,Bengaluru,WhatsApp,
+U2062,2026-07-29,,,Delhi,WhatsApp,
+U2063,2026-04-17,,,Bengaluru,Google Ads,
+U2064,2026-02-21,,,Delhi,Instagram,
+U2065,2026-11-06,,,Jaipur,WhatsApp,
+U2066,2026-05-08,,,Delhi,WhatsApp,
+U2067,2026-08-25,,,Kolkata,Google Ads,
+U2068,2026-06-20,,,Bengaluru,Google Ads,
+U2069,2026-05-25,,,Nagpur,Organic,
+U2070,2026-11-03,,,Jaipur,Google Ads,
+U2071,2026-09-26,2026-09-28,,Pune,Instagram,740
+U2072,2026-05-20,2026-05-25,,Mumbai,WhatsApp,1938
+U2073,2026-04-17,2026-04-27,,Mumbai,Instagram,702
+U2074,2026-06-17,2026-06-28,2026-07-20,Mumbai,Instagram,443
+U2075,2026-04-29,2026-05-03,,Mumbai,Organic,984
+U2076,2026-07-16,2026-07-29,,Mumbai,Instagram,1724
+U2077,2026-02-03,,,Delhi,Organic,
+U2078,2026-03-29,2026-03-29,2026-04-12,Chennai,Organic,1965
+U2079,2026-01-11,,,Delhi,Organic,
+U2080,2026-11-28,,2026-12-22,Hyderabad,Google Ads,
+U2081,2026-07-25,2026-07-29,2026-08-02,Chennai,Organic,925
+U2082,2026-11-20,,,Indore,Instagram,
+U2083,2026-03-10,2026-03-17,2026-04-17,Delhi,Referral,401
+U2084,2026-09-15,,,Chennai,Instagram,
+U2085,2026-09-28,,,Hyderabad,Instagram,
+U2086,2026-08-17,2026-08-22,2026-08-29,Delhi,Referral,811
+U2087,2026-02-28,,,Hyderabad,Google Ads,
+U2088,2026-10-23,2026-10-28,,Bengaluru,Instagram,986
+U2089,2026-01-25,2026-01-29,2026-04-23,Pune,Instagram,1067
+U2090,2026-09-21,,,Delhi,WhatsApp,
+U2091,2026-10-20,2026-10-21,2026-10-27,Mumbai,Google Ads,250
+U2092,2026-04-12,,,Pune,Instagram,
+U2093,2026-08-31,2026-09-02,2026-10-27,Mumbai,Referral,1213
+U2094,2026-03-10,,,Kolkata,Organic,
+U2095,2026-05-21,2026-05-20,2026-08-26,Kolkata,Organic,990
+U2096,2026-07-02,,,Mumbai,Google Ads,
+U2097,2026-11-23,2026-11-23,,Chennai,Referral,1190
+U2098,2026-06-13,2026-06-16,2026-07-16,Hyderabad,Referral,458
+U2099,2026-09-22,2026-09-26,,Pune,Google Ads,1701
+U2100,2026-09-01,,,Mumbai,Instagram,
+U2101,2026-05-22,,,Chennai,Organic,
+U2102,2026-04-09,2026-04-09,2026-05-03,Chennai,Instagram,2018
+U2103,2026-06-15,,,Pune,Instagram,
+U2104,2026-03-12,,,Kolkata,Instagram,
+U2105,2026-08-02,2026-08-06,,Jaipur,Instagram,715
+U2106,2026-10-03,2026-10-16,,Mumbai,Google Ads,4000
+U2107,2026-02-03,2026-02-03,,Bengaluru,WhatsApp,2573
+U2108,2026-02-24,,,Mumbai,,
+U2109,2026-08-10,,,Hyderabad,Instagram,
+U2110,2026-10-10,,,Jaipur,Instagram,
+U2111,2026-06-10,,,Kolkata,Organic,
+U2112,2026-11-17,,,Mumbai,Google Ads,
+U2113,2026-03-21,,,Mumbai,Google Ads,
+U2114,2026-03-22,2026-03-26,,Hyderabad,Google Ads,2008
+U2115,2026-04-02,2026-04-04,2026-04-11,Chennai,Referral,3678
+U2116,2026-01-18,2026-01-20,2026-02-15,Bengaluru,Referral,1147
+U2117,2026-09-17,,,Pune,WhatsApp,
+U2118,2026-06-30,2026-07-02,2026-07-17,Hyderabad,Google Ads,308
+U2119,2026-02-21,2026-02-27,,Nagpur,Instagram,889
+U2120,2026-02-05,,,Indore,Organic,
+U2121,2026-10-16,2026-10-19,,Nagpur,Referral,571
+U2122,2026-02-12,2026-02-14,2026-03-11,Chennai,Google Ads,2100
+U2123,2026-07-19,,,Hyderabad,Instagram,
+U2124,2026-05-01,2026-05-05,2026-07-23,Mumbai,WhatsApp,1138
+U2125,2026-01-30,,,Delhi,Google Ads,
+U2126,2026-09-07,2026-09-12,2026-09-21,Chennai,Google Ads,1285
+U2127,2026-10-07,2026-10-08,,Delhi,Google Ads,1297
+U2128,2026-03-11,,,Delhi,Google Ads,
+U2129,2026-04-25,,,Delhi,Google Ads,
+U2130,2026-03-01,2026-03-02,,Jaipur,Organic,4000
+U2131,2026-10-16,,,Mumbai,Organic,
+U2132,2026-06-25,,,Mumbai,Referral,
+U2133,2026-03-22,2026-03-24,2026-04-22,Indore,Referral,252
+U2134,2026-07-06,2026-07-07,,Bengaluru,Referral,790
+U2135,2026-02-20,2026-03-07,2026-03-09,Mumbai,Referral,1163
+U2136,2026-06-11,2026-06-16,2026-07-29,Delhi,Google Ads,453
+U2137,2026-09-09,2026-09-15,,Pune,Instagram,962
+U2138,2026-11-25,,,Jaipur,Organic,
+U2139,2026-09-21,2026-09-21,2026-09-24,Delhi,Instagram,1138
+U2140,2026-05-04,2026-05-11,,Chennai,WhatsApp,2491
+U2141,2026-07-01,2026-07-07,,Kolkata,Organic,817
+U2142,2026-11-23,,,Delhi,Google Ads,
+U2143,2026-04-24,,,Indore,Organic,
+U2144,2026-10-11,2026-10-12,,Nagpur,Referral,502
+U2145,2026-06-14,,,Bengaluru,Instagram,
+U2146,2026-10-24,,,Kolkata,Google Ads,
+U2147,2026-07-02,,,Hyderabad,Google Ads,
+U2148,2026-11-12,2026-11-13,,Jaipur,Referral,930
+U2149,2026-05-10,,,Chennai,Instagram,
+U2150,2026-09-13,,,Delhi,Google Ads,
+U2151,2026-07-22,2026-07-24,2026-07-31,Mumbai,Google Ads,1407
+U2152,2026-08-06,2026-08-08,,Bengaluru,Organic,1076
+U2153,,2026-10-08,,Delhi,Instagram,1797
+U2154,2026-05-04,2026-05-13,2026-05-23,Delhi,Referral,1447
+U2155,2026-06-15,,,Hyderabad,Google Ads,
+U2156,2026-11-21,,,Bengaluru,Google Ads,
+U2157,2026-03-04,,,Bengaluru,Organic,
+U2158,2026-09-26,2026-10-02,,Bengaluru,WhatsApp,1189
+U2159,2026-09-21,2026-09-25,2026-10-06,Jaipur,Instagram,681
+U2160,2026-11-16,,,Chennai,Instagram,
+U2161,2026-06-22,2026-06-25,,Bengaluru,,867
+U2162,2026-09-03,,,Mumbai,WhatsApp,
+U2163,2026-09-19,2026-09-19,,Bengaluru,Google Ads,702
+U2164,2026-05-31,2026-05-25,,Mumbai,Google Ads,250
+U2165,2026-07-08,2026-07-30,,Jaipur,Google Ads,2530
+U2166,2026-07-19,2026-07-26,,Jaipur,Google Ads,1594
+U2167,2026-06-28,2026-07-04,2026-07-15,Jaipur,Referral,834
+U2168,2026-01-30,,,Bengaluru,Instagram,
+U2169,2026-05-25,,,Delhi,Google Ads,
+U2170,2026-08-22,,,Bengaluru,Instagram,
+U2171,2026-06-08,2026-06-10,2026-06-26,Hyderabad,Instagram,2042
+U2172,2026-04-10,,,Mumbai,Google Ads,
+U2173,2026-05-05,,,Hyderabad,WhatsApp,
+U2174,2026-08-19,2026-09-18,,Nagpur,Organic,810
+U2175,2026-03-09,2026-03-20,,Pune,Instagram,885
+U2176,2026-03-05,2026-03-05,,Jaipur,Google Ads,1298
+U2177,2026-05-30,2026-06-01,,Delhi,WhatsApp,1103
+U2178,2026-08-26,,,Jaipur,Instagram,
+U2179,2026-10-14,2026-10-22,2026-10-31,Bengaluru,WhatsApp,1134
+U2180,2026-09-23,2026-09-23,,Mumbai,Instagram,1529
+U2181,2026-11-15,,,Jaipur,Google Ads,
+U2182,2026-03-13,2026-03-16,,Kolkata,Organic,2242
+U2183,2026-02-21,,,Bengaluru,,
+U2184,2026-07-12,2026-07-13,,Kolkata,Referral,2785
+U2185,2026-06-15,2026-06-21,,Mumbai,Instagram,1332
+U2186,2026-09-30,2026-10-01,2026-10-02,Pune,Referral,1802
+U2187,2026-09-04,2026-09-07,,Bengaluru,Referral,1761
+U2188,2026-08-14,,,Mumbai,Organic,
+U2189,2026-04-15,2026-04-17,,Hyderabad,Google Ads,971
+U2190,2026-08-26,,,Delhi,Instagram,
+U2191,2026-05-19,,,Delhi,WhatsApp,
+U2192,2026-01-09,,,Indore,Referral,
+U2193,2026-03-06,2026-03-09,2026-03-17,Mumbai,Instagram,1629
+U2194,2026-03-21,2026-04-07,2026-06-20,Nagpur,Organic,874
+U2195,2026-10-09,2026-10-11,,Indore,Organic,734
+U2196,2026-06-23,2026-07-08,,Pune,Instagram,1439
+U2197,2026-11-11,2026-11-11,,Delhi,WhatsApp,1479
+U2198,2026-03-11,2026-03-28,2026-06-03,Mumbai,Google Ads,2324
+U2199,2026-09-06,2026-09-11,2026-10-18,Bengaluru,Organic,1127
+U2200,2026-08-14,,,Bengaluru,Organic,
+U2201,2026-02-26,,,Delhi,Referral,
+U2202,2026-01-19,,,Chennai,WhatsApp,
+U2203,2026-04-09,,,Pune,WhatsApp,
+U2204,2026-03-21,2026-03-25,2026-04-03,Bengaluru,WhatsApp,659
+U2205,2026-09-30,,,Jaipur,Google Ads,
+U2206,2026-05-13,2026-05-15,2026-05-26,Bengaluru,Organic,1198
+U2207,2026-02-22,,,Indore,Google Ads,
+U2208,2026-03-29,,,Mumbai,Organic,
+U2209,2026-04-18,,,Pune,Instagram,
+U2210,2026-09-01,2026-09-04,2026-10-03,Indore,WhatsApp,1207
+U2211,2026-08-14,,,Delhi,WhatsApp,
+U2212,2026-08-13,,,Mumbai,WhatsApp,
+U2213,2026-04-10,,,Mumbai,Instagram,
+U2214,2026-07-02,,,Chennai,Referral,
+U2215,2026-11-28,2026-11-28,,Chennai,Referral,758
+U2216,2026-04-07,2026-04-09,,Mumbai,Referral,580
+U2217,2026-07-23,2026-07-25,,Delhi,Google Ads,1878
+U2218,2026-10-15,,,Jaipur,Referral,
+U2219,2026-07-02,,,Chennai,Google Ads,
+U2220,2026-11-12,2026-11-13,,Nagpur,Referral,2183
+U2221,2026-03-31,2026-03-31,,Bengaluru,Organic,690
+U2222,2026-07-18,2026-07-22,2026-09-14,Delhi,Referral,2110
+U2223,2026-06-02,,,Jaipur,Instagram,
+U2224,2026-07-02,,,Hyderabad,Referral,
+U2225,2026-09-16,2026-09-16,2026-10-13,Pune,Referral,827
+U2226,2026-11-08,2026-11-09,,Mumbai,WhatsApp,1135
+U2227,2026-06-05,2026-06-06,,Kolkata,WhatsApp,1572
+U2228,2026-06-01,2026-06-03,2026-06-25,Pune,Google Ads,1659
+U2229,2026-09-11,2026-09-18,2026-10-02,Chennai,Google Ads,2661
+U2230,,,,Kolkata,Google Ads,
+U2231,2026-11-12,2026-11-18,,Delhi,Referral,280
+U2232,2026-05-24,2026-05-25,2026-05-26,Nagpur,Google Ads,3649
+U2233,,,,Mumbai,Organic,
+U2234,2026-02-04,2026-02-05,,Pune,,994
+U2235,2026-08-27,2026-08-29,2026-08-30,Pune,Organic,755
+U2236,2026-09-12,2026-09-19,,Indore,Google Ads,3792
+U2237,2026-07-24,2026-07-27,2026-10-30,Hyderabad,Instagram,1394
+U2238,2026-02-03,2026-02-09,,Chennai,Google Ads,1742
+U2239,2026-11-20,,,Jaipur,Instagram,
+U2240,2026-02-15,,,Pune,Google Ads,
+U2241,2026-08-06,2026-08-07,2026-09-06,Jaipur,Organic,3136
+U2242,2026-07-05,2026-07-13,,Bengaluru,Google Ads,876
+U2243,2026-03-17,2026-03-21,,Kolkata,Organic,386
+U2244,2026-11-25,2026-11-26,,Delhi,Google Ads,1602
+U2245,2026-07-01,,,Kolkata,Instagram,
+U2246,2026-03-03,,,Delhi,Instagram,
+U2247,2026-04-30,2026-05-17,,Delhi,Google Ads,1316
+U2248,2026-05-04,2026-05-04,,Mumbai,Organic,536
+U2249,2026-06-29,,,Kolkata,Organic,
+U2250,2026-04-04,2026-04-05,2026-04-11,Bengaluru,Referral,1556
+U2251,2026-05-23,2026-05-27,,Mumbai,Google Ads,3265
+U2252,2026-03-29,,,Bengaluru,Instagram,
+U2253,2026-08-12,,,Bengaluru,Instagram,
+U2254,2026-11-25,,,Chennai,Google Ads,
+U2255,2026-10-01,2026-10-03,,Pune,Instagram,524
+U2256,2026-06-06,,,Bengaluru,WhatsApp,
+U2257,2026-04-17,,,Kolkata,Referral,
+U2258,2026-02-06,,,Bengaluru,Instagram,
+U2259,2026-07-24,2026-07-25,2026-08-10,Bengaluru,Google Ads,1689
+U2260,2026-10-25,2026-11-20,,Kolkata,Organic,1307
+U2261,2026-06-04,,,Bengaluru,Google Ads,
+U2262,2026-04-08,2026-04-08,2026-05-06,Nagpur,Google Ads,757
+U2263,2026-07-23,2026-07-30,2026-09-11,Pune,,928
+U2264,2026-02-21,2026-02-27,2026-03-27,Hyderabad,WhatsApp,1510
+U2265,2026-03-17,2026-03-17,2026-04-21,Mumbai,Organic,3505
+U2266,2026-07-27,,,Pune,Instagram,
+U2267,2026-09-16,2026-10-01,,Mumbai,Referral,1701
+U2268,2026-08-28,,,Jaipur,Referral,
+U2269,2026-04-27,2026-05-01,,Chennai,Google Ads,1124
+U2270,2026-11-16,,,Delhi,Organic,
+U2271,2026-10-28,2026-11-01,2026-11-11,Hyderabad,WhatsApp,469
+U2272,2026-03-30,,,Bengaluru,Google Ads,
+U2273,2026-06-29,,,Indore,Organic,
+U2274,2026-10-30,,,Jaipur,,
+U2275,2026-05-06,,,Mumbai,Google Ads,
+U2276,2026-09-04,2026-09-08,2026-10-03,Nagpur,Instagram,1421
+U2277,2026-07-25,2026-07-25,,Delhi,Instagram,723
+U2278,2026-11-22,2026-11-18,,Kolkata,Organic,2124
+U2279,2026-06-04,,,Delhi,Instagram,
+U2280,2026-05-09,2026-05-14,2026-06-03,Delhi,Google Ads,553
+U2281,2026-09-30,,,Pune,Organic,
+U2282,2026-08-15,2026-08-15,2026-10-21,Indore,Referral,585
+U2283,2026-06-07,,,Mumbai,Instagram,
+U2284,2026-11-28,,,Nagpur,Organic,
+U2285,2026-05-08,2026-05-12,,Bengaluru,Organic,447
+U2286,2026-08-19,2026-09-02,2026-09-07,Bengaluru,,1044
+U2287,2026-07-31,2026-08-02,,Chennai,Google Ads,798
+U2288,2026-01-23,,,Bengaluru,Google Ads,
+U2289,2026-04-17,2026-05-02,2026-05-13,Nagpur,Instagram,1241
+U2290,2026-06-22,2026-06-22,,Chennai,Organic,967
+U2291,2026-07-30,,,Pune,Google Ads,
+U2292,2026-04-25,2026-05-27,,Bengaluru,Google Ads,1899
+U2293,2026-06-12,,,Hyderabad,Instagram,
+U2294,2026-08-02,,,Indore,WhatsApp,
+U2295,2026-03-29,,,Kolkata,,
+U2296,2026-03-03,2026-03-05,,Bengaluru,Google Ads,358
+U2297,2026-09-15,2026-09-16,,Pune,Organic,826
+U2298,2026-05-01,,,Delhi,Organic,
+U2299,2026-04-23,,,Chennai,Organic,
+U2300,2026-02-09,2026-02-16,,Kolkata,Referral,711
+U2301,2026-04-07,2026-04-09,,Jaipur,Organic,2324
+U2302,2026-10-08,2026-10-18,,Delhi,Referral,704
+U2303,2026-09-12,2026-09-30,,Pune,Google Ads,933
+U2304,2026-07-03,2026-07-08,,Chennai,Organic,2633
+U2305,2026-08-20,,,Mumbai,Organic,
+U2306,2026-10-13,2026-10-15,,Jaipur,Organic,722
+U2307,2026-05-31,,,Bengaluru,Google Ads,
+U2308,2026-02-26,2026-03-21,2026-03-25,Mumbai,Instagram,1530
+U2309,2026-07-16,,,Chennai,Instagram,
+U2310,2026-07-14,,,Hyderabad,Organic,
+U2311,2026-03-23,,,Kolkata,Google Ads,
+U2312,2026-06-24,,,Pune,Referral,
+U2313,2026-02-18,,,Jaipur,Instagram,
+U2314,2026-05-29,,,Chennai,Google Ads,
+U2315,2026-03-17,2026-03-20,,Chennai,Instagram,2684
+U2316,2026-11-11,2026-11-21,,Nagpur,Instagram,2668
+U2317,2026-09-27,2026-09-28,,Delhi,Organic,287
+U2318,2026-04-07,2026-04-11,,Pune,Referral,1528
+U2319,2026-03-11,,,Jaipur,Referral,
+U2320,2026-01-24,,,Pune,Google Ads,
+U2321,2026-02-09,,,Jaipur,Organic,
+U2322,2026-06-30,,,Delhi,WhatsApp,
+U2323,2026-01-29,2026-02-16,2026-04-10,Delhi,WhatsApp,490
+U2324,2026-01-14,2026-01-16,,Delhi,Referral,1375
+U2325,2026-11-08,2026-11-09,,Mumbai,Google Ads,1895
+U2326,2026-04-24,,,Pune,Referral,
+U2327,2026-10-10,2026-10-10,,Nagpur,Referral,2426
+U2328,2026-08-18,,,Kolkata,Instagram,
+U2329,2026-02-17,2026-02-19,,Mumbai,Referral,856
+U2330,2026-06-06,2026-06-14,,Kolkata,Organic,1164
+U2331,2026-09-01,,,Kolkata,WhatsApp,
+U2332,2026-06-23,,,Pune,WhatsApp,
+U2333,2026-07-28,2026-07-29,2026-08-13,Mumbai,Referral,1984
+U2334,2026-09-03,2026-09-21,2026-10-12,Nagpur,Referral,1198
+U2335,2026-09-01,,,Mumbai,Referral,
+U2336,2026-01-02,2026-01-02,,Pune,Organic,1731
+U2337,2026-07-10,,,Bengaluru,Google Ads,
+U2338,2026-06-08,,,Pune,Instagram,
+U2339,2026-08-11,2026-08-21,2026-09-16,Mumbai,Google Ads,827
+U2340,2026-03-03,2026-03-06,,Mumbai,Organic,1003
+U2341,2026-05-30,,,Hyderabad,Google Ads,
+U2342,2026-08-17,2026-08-18,,Delhi,Google Ads,1629
+U2343,2026-07-11,,,Chennai,Referral,
+U2344,2026-03-30,,,Hyderabad,Google Ads,
+U2345,2026-03-24,2026-03-25,2026-04-16,Nagpur,Organic,1319
+U2346,2026-07-14,2026-07-21,,Chennai,Instagram,3129
+U2347,2026-05-06,2026-05-30,,Hyderabad,WhatsApp,856
+U2348,2026-03-03,2026-03-04,,Mumbai,Referral,1299
+U2349,2026-02-09,,,Mumbai,Google Ads,
+U2350,2026-07-21,,,Bengaluru,Instagram,
+U2351,2026-01-19,2026-01-21,,Indore,Organic,4000
+U2352,2026-04-06,,,Nagpur,Instagram,
+U2353,2026-11-26,2026-11-26,,Mumbai,Instagram,927
+U2354,2026-06-15,,,Kolkata,Instagram,
+U2355,2026-02-21,2026-03-03,2026-04-07,Pune,Google Ads,1708
+U2356,2026-08-08,2026-08-14,,Mumbai,Referral,1651
+U2357,2026-08-06,2026-08-07,,Jaipur,,4000
+U2358,2026-08-24,2026-08-26,,Chennai,Organic,675
+U2359,2026-03-04,2026-03-21,,Mumbai,Google Ads,2719
+U2360,2026-11-28,,,Jaipur,Instagram,
+U2361,2026-11-19,,,Nagpur,Organic,
+U2362,2026-06-20,2026-06-20,2026-08-24,Pune,Organic,1282
+U2363,2026-05-17,,,Hyderabad,Organic,
+U2364,2026-01-18,,,Pune,WhatsApp,
+U2365,2026-06-25,,,Mumbai,Google Ads,
+U2366,2026-05-31,2026-06-01,,Delhi,Referral,992
+U2367,2026-01-29,,,Bengaluru,Organic,
+U2368,2026-11-24,2026-11-30,,Mumbai,Organic,1280
+U2369,2026-02-15,2026-02-16,2026-05-16,Delhi,WhatsApp,1423
+U2370,2026-11-27,,,Hyderabad,Referral,
+U2371,2026-10-31,2026-11-19,,Mumbai,Google Ads,621
+U2372,2026-10-01,2026-10-19,,Chennai,WhatsApp,954
+U2373,2026-03-17,,,Chennai,Instagram,
+U2374,2026-02-14,,,Indore,Google Ads,
+U2375,2026-04-09,,,Chennai,Organic,
+U2376,2026-03-21,,,Chennai,Organic,
+U2377,2026-05-17,2026-05-22,2026-06-11,Mumbai,Google Ads,3272
+U2378,2026-09-19,2026-09-26,2026-09-28,Pune,Referral,4000
+U2379,2026-07-29,2026-08-09,,Mumbai,Google Ads,1389
+U2380,2026-10-02,,,Mumbai,Google Ads,
+U2381,2026-10-09,2026-10-15,2026-10-26,Mumbai,Google Ads,648
+U2382,2026-01-23,2026-01-24,2026-03-30,Hyderabad,Instagram,3266
+U2383,2026-02-20,2026-02-20,,Hyderabad,Google Ads,1091
+U2384,2026-07-06,,,Kolkata,Google Ads,
+U2385,2026-01-14,,,Bengaluru,Google Ads,
+U2386,2026-05-31,2026-06-05,,Delhi,Instagram,1793
+U2387,2026-07-16,,,Bengaluru,Google Ads,
+U2388,2026-08-21,,,Nagpur,Instagram,
+U2389,2026-10-04,2026-10-06,2026-11-26,Chennai,Organic,967
+U2390,2026-04-14,,,Mumbai,Instagram,
+U2391,2026-11-15,,,Chennai,Organic,
+U2392,2026-05-10,2026-05-22,2026-06-01,Chennai,Referral,3166
+U2393,2026-09-06,2026-09-08,,Pune,Google Ads,495
+U2394,2026-02-08,2026-02-12,,Indore,WhatsApp,846
+U2395,2026-05-07,2026-05-14,2026-09-08,Delhi,Instagram,745
+U2396,2026-02-04,2026-02-09,2026-03-27,Pune,Google Ads,1038
+U2397,2026-01-30,2026-01-30,2026-02-03,Hyderabad,Google Ads,2083
+U2398,2026-04-07,,,Pune,Organic,
+U2399,2026-11-29,,,Jaipur,Referral,
+U2400,2026-10-21,,,Mumbai,Google Ads,
+U2401,2026-10-03,2026-10-03,,Mumbai,Organic,1023
+U2402,2026-04-23,2026-04-27,2026-06-02,Delhi,Google Ads,641
+U2403,2026-07-16,,,Delhi,WhatsApp,
+U2404,2026-07-09,,2026-07-18,Chennai,Google Ads,
+U2405,2026-07-14,2026-07-16,,Kolkata,Google Ads,2403
+U2406,2026-07-03,2026-07-08,,Mumbai,Google Ads,4000
+U2407,2026-02-14,,,Pune,Google Ads,
+U2408,2026-04-17,2026-04-28,2026-04-30,Nagpur,Instagram,1891
+U2409,2026-11-27,,,Pune,Google Ads,
+U2410,2026-02-19,2026-03-14,,Nagpur,Referral,492
+U2411,2026-02-17,2026-02-21,,Kolkata,Instagram,1948
+U2412,2026-08-17,2026-08-24,,Kolkata,Google Ads,1577
+U2413,2026-10-15,2026-10-10,,Indore,Instagram,1918
+U2414,2026-07-02,2026-07-02,2026-08-08,Hyderabad,Referral,1710
+U2415,2026-10-07,2026-10-13,2026-10-14,Hyderabad,WhatsApp,935
+U2416,2026-10-29,,,Hyderabad,Instagram,
+U2417,2026-11-16,2026-11-23,,Indore,,415
+U2418,2026-03-28,2026-03-29,2026-05-17,Hyderabad,Organic,656
+U2419,2026-01-23,2026-01-24,2026-01-30,Bengaluru,Referral,1071
+U2420,2026-02-06,2026-02-07,,Pune,WhatsApp,963
+U2421,2026-02-03,2026-02-22,2026-03-05,Bengaluru,Organic,2011
+U2422,2026-02-22,2026-03-04,2026-04-13,Indore,Referral,3205
+U2423,2026-09-19,2026-09-20,2026-10-11,Chennai,Referral,1426
+U2424,2026-02-09,,,Delhi,Organic,
+U2425,2026-08-18,,,Kolkata,Google Ads,
+U2426,2026-07-12,2026-07-14,,Jaipur,Google Ads,461
+U2427,2026-11-27,,,Hyderabad,Organic,
+U2428,2026-06-27,2026-06-27,,Delhi,Referral,927
+U2429,2026-09-20,2026-09-20,,Bengaluru,Organic,3650
+U2430,2026-08-04,,,Delhi,Organic,
+U2431,2026-06-23,2026-06-26,,Pune,Organic,975
+U2432,2026-11-21,2026-11-24,,Bengaluru,Google Ads,2206
+U2433,2026-04-10,2026-04-03,,Pune,Organic,1100
+U2434,2026-06-01,2026-05-23,2026-07-08,Delhi,Referral,2100
+U2435,2026-06-19,,,Mumbai,Organic,
+U2436,2026-03-15,2026-03-26,,Jaipur,Instagram,955
+U2437,2026-02-20,,,Bengaluru,Referral,
+U2438,2026-03-07,2026-03-25,2026-04-30,Hyderabad,Instagram,250
+U2439,2026-07-15,2026-07-25,,Chennai,Google Ads,1168
+U2440,2026-03-01,2026-03-07,2026-03-21,Pune,WhatsApp,411
+U2441,2026-07-22,2026-07-28,2026-10-08,Mumbai,WhatsApp,1599
+U2442,2026-05-30,,,Bengaluru,,
+U2443,2026-01-17,2026-01-30,,Bengaluru,Google Ads,1745
+U2444,2026-05-20,,,Bengaluru,Instagram,
+U2445,2026-03-01,,,Delhi,Google Ads,
+U2446,2026-06-25,,,Delhi,Organic,
+U2447,2026-08-14,2026-08-15,,Mumbai,Instagram,1274
+U2448,2026-03-07,,,Bengaluru,WhatsApp,
+U2449,2026-07-02,2026-07-07,,Delhi,Organic,1745
+U2450,2026-04-09,,,Mumbai,Instagram,
+U2451,2026-06-04,,,Bengaluru,Organic,
+U2452,2026-06-10,2026-06-11,,Mumbai,WhatsApp,1776
+U2453,2026-08-28,2026-08-28,,Nagpur,Organic,4000
+U2454,2026-07-22,,,Bengaluru,Instagram,
+U2455,2026-09-26,2026-10-10,2026-11-06,Bengaluru,Organic,473
+U2456,2026-01-12,,,Hyderabad,Organic,
+U2457,2026-07-20,2026-08-09,2026-08-19,Hyderabad,Referral,2668
+U2458,2026-03-05,2026-03-05,2026-05-04,Pune,Referral,1263
+U2459,2026-08-11,2026-08-16,,Delhi,Referral,1060
+U2460,2026-03-26,2026-04-05,2026-05-03,Chennai,WhatsApp,276
+U2461,2026-01-29,,,Chennai,Google Ads,
+U2462,2026-05-23,,,Delhi,Instagram,
+U2463,2026-09-26,,,Mumbai,Organic,
+U2464,2026-06-19,2026-06-21,,Bengaluru,Organic,1126
+U2465,2026-01-23,,,Delhi,WhatsApp,
+U2466,2026-03-05,2026-03-10,2026-03-11,Mumbai,WhatsApp,1122
+U2467,2026-09-05,2026-09-05,2026-11-18,Pune,Instagram,747
+U2468,2026-03-21,,,Hyderabad,Instagram,
+U2469,2026-10-09,,,Hyderabad,WhatsApp,
+U2470,2026-03-16,2026-03-18,,Delhi,Organic,1719
+U2471,2026-08-04,2026-08-08,,Pune,Instagram,1039
+U2472,2026-09-20,,,Kolkata,WhatsApp,
+U2473,2026-08-08,2026-08-08,2026-09-02,Mumbai,Referral,1751
+U2474,2026-10-10,,,Indore,Instagram,
+U2475,2026-07-07,,,Nagpur,Google Ads,
+U2476,2026-09-09,2026-09-09,,Mumbai,WhatsApp,906
+U2477,2026-07-18,,,Delhi,Google Ads,
+U2478,2026-11-11,2026-11-19,,Mumbai,Organic,2160
+U2479,2026-08-01,2026-08-01,,Jaipur,Organic,636
+U2480,2026-05-30,,,Pune,WhatsApp,
+U2481,2026-06-17,,,Chennai,Instagram,
+U2482,2026-01-03,2026-01-05,,Delhi,Google Ads,740
+U2483,2026-03-13,,,Delhi,Instagram,
+U2484,2026-08-20,,,Mumbai,Organic,
+U2485,2026-02-09,2026-02-10,2026-02-18,Indore,Instagram,1029
+U2486,2026-01-07,2026-01-14,2026-02-23,Delhi,Instagram,930
+U2487,2026-04-06,,,Chennai,Instagram,
+U2488,2026-08-14,,,Bengaluru,Instagram,
+U2489,2026-06-10,,,Bengaluru,Referral,
+U2490,2026-11-27,,,Delhi,Instagram,
+U2491,2026-10-21,2026-10-25,2026-10-26,Jaipur,Organic,976
+U2492,2026-01-05,2026-01-07,,Mumbai,Organic,3106
+U2493,2026-03-21,,,Delhi,WhatsApp,
+U2494,2026-08-18,,,Mumbai,Google Ads,
+U2495,2026-02-09,2026-02-11,,Jaipur,Google Ads,872
+U2496,2026-05-27,2026-06-20,2026-07-25,Chennai,Instagram,618
+U2497,2026-08-22,2026-08-23,2026-09-09,Bengaluru,Instagram,943
+U2498,2026-03-26,,,Delhi,Instagram,
+U2499,2026-01-26,,,Nagpur,Instagram,
+U2500,2026-07-08,,,Bengaluru,Instagram,
+U2501,2026-05-01,,,Delhi,Organic,
+U2502,2026-05-09,2026-05-25,2026-06-16,Nagpur,Organic,514
+U2503,2026-06-23,,,Pune,Instagram,
+U2504,2026-08-14,2026-08-15,,Delhi,Google Ads,1770
+U2505,2026-04-09,,,Pune,Google Ads,
+U2506,2026-03-21,,,Jaipur,Referral,
+U2507,2026-11-02,2026-11-04,,Hyderabad,WhatsApp,394
+U2508,2026-09-15,2026-10-08,,Hyderabad,Organic,1169
+U2509,2026-09-12,,2026-09-30,Hyderabad,Referral,
+U2510,2026-04-18,,,Jaipur,Instagram,
+U2511,2026-02-04,,,Kolkata,Referral,
+U2512,2026-11-30,,,Jaipur,Organic,
+U2513,2026-03-21,2026-03-22,,Delhi,Referral,986
+U2514,2026-07-14,2026-07-20,2026-09-11,Pune,WhatsApp,286
+U2515,2026-07-11,2026-07-12,,Delhi,Instagram,1527
+U2516,2026-11-22,,,Chennai,Google Ads,
+U2517,2026-05-07,2026-05-07,,Kolkata,Google Ads,830
+U2518,2026-11-03,2026-11-04,,Mumbai,Organic,469
+U2519,2026-03-22,2026-03-25,,Pune,Organic,1122
+U2520,2026-10-07,,,Delhi,Instagram,
+U2521,2026-09-11,,,Mumbai,Referral,
+U2522,2026-06-25,,,Pune,Referral,
+U2523,2026-02-02,,,Pune,Referral,
+U2524,2026-07-14,,,Bengaluru,Google Ads,
+U2525,2026-09-21,2026-09-24,,Bengaluru,,992
+U2526,2026-08-24,,,Delhi,Organic,
+U2527,2026-01-12,2026-02-08,,Hyderabad,Google Ads,1811
+U2528,2026-07-20,,,Mumbai,Referral,
+U2529,2026-04-28,2026-04-28,2026-05-18,Jaipur,Referral,295
+U2530,2026-02-09,,,Delhi,Google Ads,
+U2531,2026-10-04,2026-10-04,2026-10-10,Hyderabad,Organic,996
+U2532,2026-03-21,,,Pune,Instagram,
+U2533,2026-06-09,,,Mumbai,Instagram,
+U2534,2026-01-17,2026-01-19,2026-02-16,Hyderabad,Instagram,1312
+U2535,2026-04-02,2026-04-03,2026-06-05,Delhi,Instagram,1329
+U2536,2026-04-21,,,Bengaluru,WhatsApp,
+U2537,2026-03-22,,,Bengaluru,Instagram,
+U2538,2026-11-15,2026-11-26,,Delhi,WhatsApp,864
+U2539,2026-11-29,,,Pune,Instagram,
+U2540,2026-05-04,2026-05-07,,Nagpur,WhatsApp,1569
+U2541,2026-10-01,,,Chennai,Instagram,
+U2542,2026-07-30,,,Chennai,WhatsApp,
+U2543,2026-09-11,,,Nagpur,Organic,
+U2544,2026-07-17,2026-07-27,2026-07-30,Pune,WhatsApp,812
+U2545,2026-08-14,2026-08-17,,Nagpur,Referral,1822
+U2546,2026-06-04,2026-06-15,2026-06-17,Delhi,WhatsApp,556
+U2547,2026-05-13,2026-05-14,2026-05-21,Hyderabad,Instagram,677
+U2548,2026-06-17,,,Mumbai,Google Ads,
+U2549,2026-06-25,2026-07-02,,Indore,Google Ads,944
+U2550,2026-11-21,2026-11-22,,Mumbai,Organic,1256
+U2551,2026-10-25,,,Pune,Google Ads,
+U2552,2026-03-22,,,Pune,Google Ads,
+U2553,2026-10-21,,,Mumbai,Google Ads,
+U2554,2026-06-17,2026-06-27,2026-08-14,Chennai,Referral,1462
+U2555,2026-03-24,,,Chennai,Google Ads,
+U2556,2026-11-24,,,Delhi,WhatsApp,
+U2557,2026-01-23,2026-01-25,,Delhi,Google Ads,721
+U2558,2026-06-03,,,Hyderabad,Instagram,
+U2559,2026-06-10,2026-06-26,,Mumbai,Google Ads,608
+U2560,2026-10-06,,,Delhi,Instagram,
+U2561,2026-02-02,,,Kolkata,Google Ads,
+U2562,2026-05-31,,,Pune,WhatsApp,
+U2563,2026-11-03,2026-11-10,2026-11-11,Pune,WhatsApp,1131
+U2564,2026-03-03,2026-03-04,2026-07-01,Pune,Instagram,1315
+U2565,2026-05-18,,,Jaipur,Instagram,
+U2566,2026-11-02,2026-11-05,2026-11-07,Pune,Google Ads,476
+U2567,2026-10-24,,,Bengaluru,Instagram,
+U2568,2026-02-08,,,Delhi,Google Ads,
+U2569,2026-09-11,2026-09-12,,Pune,Referral,1472
+U2570,2026-08-01,2026-08-12,,Bengaluru,Instagram,1009
+U2571,2026-08-12,2026-08-13,,Chennai,Organic,1000
+U2572,2026-02-09,,,Kolkata,Organic,
+U2573,2026-01-08,2026-01-23,2026-02-14,Pune,Instagram,1344
+U2574,2026-04-30,,,Bengaluru,WhatsApp,
+U2575,2026-03-29,2026-03-29,,Pune,Google Ads,1669
+U2576,2026-11-08,2026-11-26,,Hyderabad,Google Ads,1063
+U2577,2026-07-29,,,Mumbai,Organic,
+U2578,2026-01-07,,2026-01-30,Delhi,Instagram,
+U2579,2026-03-08,2026-03-16,2026-04-13,Hyderabad,Instagram,357
+U2580,2026-05-16,,,Jaipur,WhatsApp,
+U2581,2026-05-20,,,Bengaluru,Referral,
+U2582,2026-09-22,2026-09-23,,Mumbai,Referral,841
+U2583,2026-07-13,2026-07-13,2026-09-01,Delhi,Instagram,751
+U2584,2026-11-01,2026-11-04,,Mumbai,Google Ads,656
+U2585,2026-06-13,2026-06-22,,Delhi,Referral,1923
+U2586,2026-01-31,,,Delhi,Instagram,
+U2587,2026-10-24,,,Mumbai,WhatsApp,
+U2588,2026-04-17,2026-04-22,2026-05-03,Bengaluru,Organic,731
+U2589,2026-07-11,2026-07-17,2026-08-09,Delhi,Referral,1217
+U2590,2026-02-15,2026-02-26,,Kolkata,Organic,548
+U2591,2026-09-09,2026-09-19,2026-10-26,Chennai,Google Ads,1553
+U2592,2026-06-29,2026-07-02,2026-11-04,Indore,Instagram,1014
+U2593,2026-09-24,,,Mumbai,Organic,
+U2594,2026-03-11,,,Pune,Instagram,
+U2595,2026-10-02,2026-10-15,,Pune,Referral,593
+U2596,2026-06-07,,,Delhi,Instagram,
+U2597,2026-10-14,2026-10-20,,Pune,Organic,1527
+U2598,2026-02-07,,,Nagpur,Organic,
+U2599,2026-08-10,2026-08-10,2026-10-11,Hyderabad,Google Ads,2258
+U2600,2026-06-17,,,Chennai,Instagram,
+U2601,2026-03-23,2026-03-28,2026-03-31,Pune,Google Ads,889
+U2602,2026-04-04,2026-04-04,,Kolkata,Organic,1337
+U2603,2026-04-04,,,Bengaluru,Instagram,
+U2604,2026-02-25,2026-02-28,,Chennai,Organic,701
+U2605,2026-10-10,2026-10-10,,Jaipur,WhatsApp,1213
+U2606,2026-01-04,,,Mumbai,Organic,
+U2607,2026-07-24,2026-07-24,2026-08-30,Bengaluru,WhatsApp,963
+U2608,2026-05-06,,,Hyderabad,Instagram,
+U2609,2026-01-16,2026-01-18,2026-03-07,Chennai,Referral,1974
+U2610,2026-06-02,2026-06-07,2026-08-10,Hyderabad,Organic,1079
+U2611,2026-06-10,2026-06-11,2026-06-14,Mumbai,Google Ads,2352
+U2612,2026-07-06,2026-07-15,,Delhi,Organic,792
+U2613,2026-07-13,,,Delhi,Instagram,
+U2614,2026-02-04,2026-02-07,,Mumbai,Google Ads,1281
+U2615,2026-09-06,2026-09-14,2026-10-01,Pune,Referral,513
+U2616,2026-05-15,,,Delhi,Instagram,
+U2617,2026-04-08,,2026-04-29,Delhi,Organic,
+U2618,2026-04-11,2026-04-13,2026-05-02,Delhi,Organic,786
+U2619,2026-08-08,,,Nagpur,Instagram,
+U2620,2026-11-24,2026-11-29,,Mumbai,Google Ads,1871
+U2621,2026-07-07,,,Delhi,Instagram,
+U2622,2026-03-28,2026-03-30,,Jaipur,Organic,949
+U2623,2026-10-05,,,Chennai,Google Ads,
+U2624,2026-05-12,2026-05-15,2026-07-05,Bengaluru,Instagram,2125
+U2625,2026-03-08,2026-03-12,,Pune,Organic,826
+U2626,2026-03-04,,,Bengaluru,Google Ads,
+U2627,2026-06-21,,,Mumbai,Instagram,
+U2628,2026-02-20,2026-02-27,,Hyderabad,Referral,682
+U2629,2026-10-29,,,Pune,Google Ads,
+U2630,2026-05-08,,,Mumbai,Instagram,
+U2631,2026-03-05,2026-03-07,2026-03-18,Delhi,WhatsApp,1064
+U2632,2026-10-04,,,Delhi,Organic,
+U2633,2026-09-28,2026-10-02,,Chennai,Organic,1680
+U2634,2026-08-16,,,Kolkata,Referral,
+U2635,2026-07-07,2026-07-13,,Kolkata,WhatsApp,610
+U2636,2026-10-02,2026-10-03,,Jaipur,,702
+U2637,2026-03-05,,,Pune,Organic,
+U2638,2026-08-14,,,Delhi,Google Ads,
+U2639,2026-09-15,2026-09-19,,Jaipur,Referral,660
+U2640,2026-04-29,,,Hyderabad,,
+U2641,2026-01-15,2026-01-15,2026-01-22,Indore,Referral,1056
+U2642,2026-05-09,,,Mumbai,Google Ads,
+U2643,2026-02-28,2026-02-28,,Pune,WhatsApp,1741
+U2644,2026-01-28,,,Chennai,Referral,
+U2645,2026-08-10,,,Nagpur,Instagram,
+U2646,2026-03-10,2026-03-14,2026-03-17,Bengaluru,Organic,1617
+U2647,2026-06-20,2026-06-22,2026-07-17,Jaipur,Organic,1270
+U2648,2026-01-13,,2026-01-31,Nagpur,Instagram,
+U2649,2026-01-22,2026-01-29,2026-03-09,Jaipur,Google Ads,1453
+U2650,2026-04-12,2026-04-15,2026-05-21,Delhi,Referral,1371
+U2651,2026-10-10,,,Hyderabad,Google Ads,
+U2652,2026-03-23,2026-04-02,2026-04-27,Mumbai,Instagram,2078
+U2653,2026-04-14,2026-04-15,,Delhi,Google Ads,788
+U2654,2026-08-22,2026-08-27,,Kolkata,Organic,1881
+U2655,2026-06-16,,,Delhi,Instagram,
+U2656,2026-05-16,,,Chennai,Google Ads,
+U2657,2026-06-03,2026-06-07,2026-06-30,Mumbai,Google Ads,476
+U2658,2026-01-21,2026-01-22,2026-03-30,Mumbai,WhatsApp,552
+U2659,2026-01-08,,,Mumbai,Google Ads,
+U2660,2026-05-01,,,Hyderabad,WhatsApp,
+U2661,2026-08-10,2026-08-14,2026-08-26,Mumbai,Organic,1125
+U2662,2026-04-22,2026-04-22,,Hyderabad,Organic,294
+U2663,2026-07-19,2026-07-20,,Mumbai,Referral,711
+U2664,2026-04-12,2026-04-14,,Mumbai,Organic,411
+U2665,2026-05-21,,,Delhi,Instagram,
+U2666,2026-06-16,,,Bengaluru,Google Ads,
+U2667,2026-10-21,2026-10-23,,Delhi,Organic,965
+U2668,2026-08-23,,,Mumbai,Instagram,
+U2669,2026-10-28,2026-11-27,,Hyderabad,Google Ads,833
+U2670,2026-02-03,,,Pune,Google Ads,
+U2671,2026-04-08,,,Hyderabad,Instagram,
+U2672,2026-11-25,,,Mumbai,Google Ads,
+U2673,2026-08-06,2026-08-06,2026-09-22,Hyderabad,Google Ads,576
+U2674,2026-03-28,2026-03-31,2026-05-23,Mumbai,Google Ads,957
+U2675,2026-09-05,,,Bengaluru,Instagram,
+U2676,2026-06-03,2026-06-07,,Mumbai,Instagram,1372
+U2677,2026-06-04,,,Delhi,Google Ads,
+U2678,2026-07-11,2026-07-11,2026-08-08,Pune,Organic,805
+U2679,2026-06-21,,,Delhi,Referral,
+U2680,2026-11-02,2026-11-06,,Delhi,Referral,1963
+U2681,2026-07-28,,,Kolkata,Google Ads,
+U2682,2026-02-08,2026-02-13,,Delhi,Google Ads,968
+U2683,2026-09-02,2026-09-07,2026-10-06,Bengaluru,WhatsApp,634
+U2684,2026-07-01,,,Mumbai,Organic,
+U2685,2026-11-22,2026-11-24,,Bengaluru,Instagram,740
+U2686,2026-09-02,2026-09-13,2026-10-08,Jaipur,WhatsApp,874
+U2687,2026-01-14,,,Pune,Organic,
+U2688,2026-03-29,2026-03-29,,Delhi,Organic,652
+U2689,2026-04-14,,,Nagpur,Organic,
+U2690,2026-04-07,,,Bengaluru,Instagram,
+U2691,2026-04-01,2026-04-09,,Jaipur,Instagram,1408
+U2692,2026-06-07,,,Chennai,Google Ads,
+U2693,2026-11-22,,,Indore,Instagram,
+U2694,2026-10-25,,,Nagpur,Google Ads,
+U2695,2026-01-02,2026-01-04,2026-01-14,Mumbai,Referral,2590
+U2696,2026-09-16,,,Hyderabad,Instagram,
+U2697,2026-06-05,2026-06-06,2026-07-02,Bengaluru,Organic,1676
+U2698,2026-11-19,,,Kolkata,Google Ads,
+U2699,2026-02-05,,,Mumbai,Referral,
+U2700,2026-08-06,2026-08-08,2026-09-01,Indore,Referral,1119
+U2701,2026-01-18,2026-01-24,,Pune,WhatsApp,2238
+U2702,2026-04-25,2026-05-04,,Bengaluru,Instagram,982
+U2703,2026-04-08,,,Chennai,Google Ads,
+U2704,2026-11-30,,,Indore,Instagram,
+U2705,2026-08-15,2026-08-16,2026-08-31,Hyderabad,Google Ads,3330
+U2706,2026-05-31,,,Nagpur,Referral,
+U2707,2026-06-30,,,Mumbai,Instagram,
+U2708,2026-05-04,,,Mumbai,Google Ads,
+U2709,2026-01-24,2026-01-24,2026-02-18,Bengaluru,Organic,1853
+U2710,2026-04-13,,,Chennai,WhatsApp,
+U2711,2026-10-10,,,Delhi,Instagram,
+U2712,2026-01-24,2026-01-26,,Mumbai,Google Ads,1145
+U2713,2026-11-07,2026-11-15,,Mumbai,Google Ads,683
+U2714,2026-05-19,2026-05-20,,Kolkata,Instagram,963
+U2715,2026-07-17,2026-07-20,,Nagpur,Google Ads,526
+U2716,2026-11-28,,,Chennai,Google Ads,
+U2717,2026-10-03,2026-10-17,,Mumbai,WhatsApp,1221
+U2718,2026-07-30,,,Pune,WhatsApp,
+U2719,2026-07-15,2026-07-20,,Kolkata,Google Ads,1005
+U2720,2026-05-18,,,Delhi,Instagram,
+U2721,2026-11-05,,,Delhi,Instagram,
+U2722,2026-03-07,2026-03-07,,Bengaluru,Organic,1531
+U2723,2026-05-26,,,Pune,Instagram,
+U2724,2026-05-08,,,Mumbai,Google Ads,
+U2725,2026-06-30,2026-07-08,,Kolkata,Google Ads,633
+U2726,2026-09-03,2026-09-05,2026-09-27,Mumbai,Organic,1350
+U2727,2026-07-02,,,Kolkata,Google Ads,
+U2728,2026-01-14,,,Delhi,Google Ads,
+U2729,2026-05-06,,2026-06-13,Delhi,Google Ads,
+U2730,2026-04-14,2026-04-17,,Pune,WhatsApp,685
+U2731,2026-11-16,,,Mumbai,Referral,
+U2732,2026-01-16,,,Hyderabad,Organic,
+U2733,2026-04-19,,,Delhi,Organic,
+U2734,2026-10-10,2026-10-19,,Jaipur,Instagram,3308
+U2735,2026-07-31,,,Bengaluru,Google Ads,
+U2736,2026-06-12,2026-06-19,,Mumbai,Instagram,1136
+U2737,2026-03-07,2026-03-13,,Pune,Referral,1061
+U2738,2026-10-16,,,Mumbai,Instagram,
+U2739,2026-04-29,,,Chennai,Google Ads,
+U2740,2026-11-24,,,Delhi,WhatsApp,
+U2741,2026-01-26,,,Chennai,Referral,
+U2742,2026-10-22,2026-10-22,,Indore,Google Ads,1434
+U2743,2026-09-28,,,Pune,Referral,
+U2744,2026-04-09,2026-04-13,2026-05-10,Chennai,Referral,1630
+U2745,2026-06-28,2026-06-28,2026-07-15,Bengaluru,Google Ads,1181
+U2746,2026-06-30,2026-07-01,2026-07-04,Mumbai,Referral,831
+U2747,2026-05-13,,,Mumbai,Google Ads,
+U2748,2026-04-05,,,Kolkata,Google Ads,
+U2749,2026-02-08,2026-02-12,2026-04-26,Kolkata,Organic,542
+U2750,2026-01-25,2026-01-28,2026-03-14,Mumbai,Google Ads,688
+U2751,2026-03-12,2026-03-22,,Pune,Google Ads,705
+U2752,2026-10-04,2026-11-02,,Pune,WhatsApp,545
+U2753,2026-05-31,,,Mumbai,Instagram,
+U2754,2026-06-22,,,Pune,WhatsApp,
+U2755,2026-03-31,,,Hyderabad,Instagram,
+U2756,2026-04-26,2026-04-27,,Hyderabad,Organic,777
+U2757,2026-07-29,2026-07-29,,Indore,WhatsApp,2796
+U2758,2026-11-22,,,Hyderabad,Instagram,
+U2759,2026-01-16,2026-01-26,,Pune,Organic,1070
+U2760,2026-03-19,,,Mumbai,Organic,
+U2761,2026-02-09,,,Mumbai,Google Ads,
+U2762,2026-04-30,,,Mumbai,WhatsApp,
+U2763,2026-11-30,2026-11-30,,Mumbai,Referral,1517
+U2764,2026-02-22,,,Pune,Referral,
+U2765,2026-10-14,2026-10-28,,Chennai,Referral,1227
+U2766,2026-09-10,2026-09-11,,Mumbai,Organic,864
+U2767,2026-09-25,2026-09-25,,Mumbai,Organic,1415
+U2768,2026-03-20,,,Chennai,Instagram,
+U2769,2026-07-28,,,Bengaluru,Instagram,
+U2770,2026-08-05,2026-08-09,2026-08-15,Jaipur,WhatsApp,3822
+U2771,2026-11-20,2026-11-21,,Mumbai,Organic,1173
+U2772,2026-11-01,2026-11-08,,Hyderabad,Google Ads,496
+U2773,2026-07-30,2026-08-03,2026-09-08,Mumbai,Referral,658
+U2774,2026-04-27,,,Mumbai,Google Ads,
+U2775,2026-09-13,2026-09-14,,Mumbai,Referral,2462
+U2776,2026-08-20,,,Bengaluru,Google Ads,
+U2777,2026-02-27,,,Hyderabad,Google Ads,
+U2778,2026-10-15,2026-10-18,2026-11-16,Delhi,Instagram,965
+U2779,2026-01-22,,,Mumbai,Google Ads,
+U2780,2026-05-10,,,Mumbai,Instagram,
+U2781,2026-06-01,,2026-06-13,Jaipur,Organic,
+U2782,2026-05-18,2026-05-24,,Kolkata,Organic,612
+U2783,2026-09-02,2026-09-07,2026-09-29,Bengaluru,Referral,664
+U2784,2026-05-03,,,Pune,Google Ads,
+U2785,2026-04-25,2026-05-11,2026-05-25,Mumbai,Instagram,732
+U2786,2026-01-10,2026-01-17,,Delhi,Referral,2181
+U2787,2026-03-30,,,Hyderabad,Referral,
+U2788,2026-03-13,,,Mumbai,Organic,
+U2789,2026-03-12,,,Bengaluru,Google Ads,
+U2790,2026-02-18,2026-02-19,2026-02-28,Chennai,Referral,2310
+U2791,2026-07-05,,,Nagpur,Google Ads,
+U2792,2026-07-01,,,Hyderabad,Google Ads,
+U2793,2026-10-04,2026-10-15,2026-10-27,Nagpur,Google Ads,2078
+U2794,2026-05-13,,,Pune,Organic,
+U2795,2026-03-23,,,Chennai,Instagram,
+U2796,2026-11-04,2026-11-09,,Chennai,WhatsApp,687
+U2797,2026-07-10,2026-07-11,,Delhi,Referral,1144
+U2798,2026-02-08,,,Delhi,Organic,
+U2799,2026-05-17,2026-05-17,,Chennai,Instagram,1190
+U2800,2026-03-28,,,Mumbai,WhatsApp,
+U2801,2026-11-30,,,Chennai,,
+U2802,2026-05-06,2026-05-09,,Pune,Instagram,2068
+U2803,2026-05-12,,,Bengaluru,Organic,
+U2804,2026-11-02,2026-11-02,2026-11-04,Chennai,Google Ads,1119
+U2805,2026-07-08,2026-07-08,2026-10-15,Bengaluru,Referral,355
+U2806,2026-01-01,,,Indore,WhatsApp,
+U2807,2026-05-11,2026-05-11,,Chennai,Google Ads,422
+U2808,2026-01-27,,,Nagpur,Google Ads,
+U2809,2026-03-05,2026-03-30,,Mumbai,Google Ads,307
+U2810,2026-05-16,,,Delhi,Instagram,
+U2811,2026-05-17,2026-05-22,,Chennai,Organic,808
+U2812,2026-11-06,2026-11-11,,Nagpur,Google Ads,1241
+U2813,2026-06-18,,,Mumbai,Organic,
+U2814,2026-01-06,2026-01-06,,Delhi,Organic,2688
+U2815,2026-09-06,,,Mumbai,Organic,
+U2816,2026-11-21,2026-11-21,,Bengaluru,Organic,1183
+U2817,2026-09-21,2026-09-21,2026-11-05,Mumbai,Instagram,401
+U2818,2026-05-01,2026-05-05,2026-05-06,Pune,Referral,677
+U2819,2026-08-05,2026-08-19,2026-08-22,Pune,,1327
+U2820,2026-06-19,,,Delhi,Google Ads,
+U2821,2026-10-19,,,Delhi,Instagram,
+U2822,2026-07-26,,,Mumbai,Google Ads,
+U2823,2026-08-12,,,Mumbai,Google Ads,
+U2824,2026-08-12,,,Mumbai,WhatsApp,
+U2825,2026-07-02,2026-07-02,2026-07-07,Indore,Instagram,383
+U2826,2026-08-18,2026-08-20,,Mumbai,Google Ads,1085
+U2827,2026-09-27,2026-10-13,,Pune,Referral,1315
+U2828,2026-06-25,,,Chennai,WhatsApp,
+U2829,2026-08-18,2026-08-23,,Bengaluru,Instagram,1482
+U2830,2026-08-30,2026-09-09,,Pune,Referral,2777
+U2831,2026-08-30,2026-09-03,,Indore,Instagram,743
+U2832,2026-05-17,2026-05-20,2026-05-30,Mumbai,WhatsApp,655
+U2833,2026-08-03,2026-08-03,2026-08-14,Mumbai,Google Ads,2561
+U2834,2026-06-10,,,Pune,Instagram,
+U2835,2026-10-14,2026-10-26,,Pune,Instagram,1696
+U2836,2026-06-14,,,Jaipur,Referral,
+U2837,2026-11-02,,,Chennai,Google Ads,
+U2838,2026-06-09,2026-06-13,,Mumbai,Referral,1859
+U2839,2026-10-10,2026-10-11,2026-11-01,Bengaluru,Referral,2096
+U2840,2026-09-06,,,Delhi,Instagram,
+U2841,2026-05-12,,,Bengaluru,Organic,
+U2842,2026-03-23,,,Mumbai,Referral,
+U2843,2026-08-06,,,Bengaluru,Referral,
+U2844,2026-08-17,,,Delhi,Google Ads,
+U2845,2026-06-19,,,Hyderabad,Google Ads,
+U2846,2026-03-15,2026-03-21,,Indore,Instagram,836
+U2847,2026-03-30,2026-04-04,,Mumbai,Instagram,903
+U2848,2026-09-18,2026-09-22,2026-11-09,Mumbai,Instagram,1002
+U2849,2026-07-19,2026-07-19,2026-08-02,Bengaluru,Google Ads,4000
+U2850,2026-09-25,,,Delhi,Google Ads,
+U2851,2026-09-04,2026-09-04,2026-10-22,Nagpur,WhatsApp,444
+U2852,2026-02-15,2026-02-17,,Pune,WhatsApp,1254
+U2853,2026-10-21,,,Delhi,Google Ads,
+U2854,2026-01-14,,,Jaipur,Organic,
+U2855,2026-05-14,,,Mumbai,Google Ads,
+U2856,2026-03-09,2026-03-10,2026-04-21,Chennai,Organic,1121
+U2857,2026-06-15,2026-06-17,,Pune,Referral,884
+U2858,2026-02-03,,,Pune,Referral,
+U2859,2026-08-16,2026-08-23,,Delhi,Google Ads,1135
+U2860,2026-10-30,,,Kolkata,Google Ads,
+U2861,2026-01-15,2026-01-20,2026-02-03,Bengaluru,WhatsApp,916
+U2862,2026-09-11,2026-09-14,2026-09-19,Chennai,Organic,1588
+U2863,2026-02-06,,,Delhi,Organic,
+U2864,2026-04-25,2026-04-29,,Pune,Instagram,4000
+U2865,2026-10-18,2026-11-08,,Mumbai,Organic,2899
+U2866,2026-11-10,,,Delhi,Instagram,
+U2867,2026-05-08,2026-05-10,2026-08-17,Hyderabad,Referral,1389
+U2868,2026-04-07,2026-04-11,2026-04-16,Delhi,Google Ads,1784
+U2869,2026-06-11,2026-06-13,2026-07-19,Hyderabad,WhatsApp,1774
+U2870,2026-09-18,2026-09-21,,Mumbai,Referral,765
+U2871,2026-11-21,2026-11-30,,Chennai,Organic,665
+U2872,2026-01-07,,,Mumbai,Organic,
+U2873,2026-03-24,,,Kolkata,Instagram,
+U2874,2026-07-27,2026-08-25,,Mumbai,Referral,1085
+U2875,2026-01-28,,,Delhi,Google Ads,
+U2876,2026-02-11,,,Nagpur,Instagram,
+U2877,2026-09-06,,,Indore,Instagram,
+U2878,2026-08-22,,,Kolkata,Referral,
+U2879,2026-05-21,,,Kolkata,Instagram,
+U2880,2026-04-03,2026-04-05,,Mumbai,Organic,1063
+U2881,2026-11-09,,,Indore,Organic,
+U2882,2026-07-17,2026-07-19,,Bengaluru,Referral,761
+U2883,2026-10-29,,,Mumbai,Instagram,
+U2884,2026-06-12,2026-06-14,2026-07-08,Hyderabad,Google Ads,1008
+U2885,2026-05-24,,,Jaipur,Google Ads,
+U2886,2026-11-23,,,Indore,Google Ads,
+U2887,2026-04-27,,,Bengaluru,Instagram,
+U2888,2026-03-12,,,Hyderabad,Organic,
+U2889,2026-01-14,,,Mumbai,WhatsApp,
+U2890,2026-05-18,2026-05-11,2026-08-24,Kolkata,WhatsApp,642
+U2891,2026-10-16,,,Hyderabad,Google Ads,
+U2892,2026-11-11,,,Nagpur,Google Ads,
+U2893,2026-06-24,,,Chennai,Google Ads,
+U2894,2026-09-24,2026-09-30,,Hyderabad,Google Ads,1008
+U2895,2026-10-12,2026-10-12,,Kolkata,Organic,372
+U2896,2026-06-07,2026-06-07,,Delhi,Organic,1777
+U2897,2026-05-31,2026-05-31,,Bengaluru,Organic,1226
+U2898,2026-06-07,2026-06-07,,Delhi,Instagram,1123
+U2899,2026-10-27,2026-10-28,,Delhi,Instagram,1453
+U2900,2026-03-17,2026-03-26,2026-06-14,Mumbai,Organic,2720
+U2901,2026-09-28,2026-10-05,2026-11-08,Mumbai,Organic,1396
+U2902,2026-11-21,,,Mumbai,Instagram,
+U2903,2026-03-05,,,Bengaluru,Google Ads,
+U2904,2026-02-28,2026-03-07,,Mumbai,Referral,1063
+U2905,2026-08-23,,,Hyderabad,Organic,
+U2906,2026-05-29,,,Bengaluru,Google Ads,
+U2907,,2026-03-17,2026-03-30,Mumbai,Referral,769
+U2908,2026-08-27,,,Chennai,Instagram,
+U2909,2026-07-05,2026-07-08,,Hyderabad,Organic,470
+U2910,2026-03-27,2026-03-29,2026-04-26,Kolkata,WhatsApp,439
+U2911,2026-04-05,2026-04-21,2026-06-09,Kolkata,Instagram,1266
+U2912,2026-02-04,,,Bengaluru,Instagram,
+U2913,2026-10-22,2026-10-22,,Pune,,2419
+U2914,2026-10-12,,,Bengaluru,Organic,
+U2915,2026-07-10,2026-07-12,,Hyderabad,Instagram,2035
+U2916,2026-11-22,,,Hyderabad,Organic,
+U2917,2026-06-16,2026-06-24,,Hyderabad,Referral,1351
+U2918,2026-08-07,,,Bengaluru,Google Ads,
+U2919,2026-07-13,2026-07-13,2026-07-22,Chennai,Organic,633
+U2920,2026-10-11,2026-10-11,2026-10-14,Pune,Organic,1318
+U2921,2026-02-01,2026-02-02,,Mumbai,Organic,378
+U2922,2026-04-17,,,Hyderabad,WhatsApp,
+U2923,2026-01-19,2026-01-29,,Mumbai,Google Ads,418
+U2924,2026-01-12,2026-01-12,,Chennai,Organic,1105
+U2925,2026-02-13,,,Bengaluru,Google Ads,
+U2926,2026-02-17,2026-03-02,2026-03-17,Delhi,WhatsApp,987
+U2927,2026-10-19,2026-10-23,,Delhi,Instagram,1051
+U2928,2026-03-12,2026-03-26,,Indore,Google Ads,1421
+U2929,2026-04-04,,,Pune,WhatsApp,
+U2930,2026-01-29,,,Hyderabad,WhatsApp,
+U2931,2026-08-26,,,Hyderabad,Instagram,
+U2932,2026-05-19,,,Indore,Instagram,
+U2933,2026-10-02,2026-10-05,,Bengaluru,Instagram,1018
+U2934,2026-05-02,,,Pune,Instagram,
+U2935,2026-10-08,2026-10-15,,Bengaluru,WhatsApp,857
+U2936,2026-08-09,,,Hyderabad,Google Ads,
+U2937,2026-05-09,2026-05-10,2026-06-11,Delhi,Instagram,328
+U2938,2026-02-13,,,Hyderabad,Google Ads,
+U2939,2026-08-17,2026-09-02,,Jaipur,WhatsApp,1221
+U2940,2026-04-29,,,Delhi,Referral,
+U2941,2026-09-11,,,Mumbai,Instagram,
+U2942,2026-09-12,2026-09-23,2026-09-29,Nagpur,Referral,1168
+U2943,2026-01-30,2026-01-31,2026-02-03,Chennai,Google Ads,1619
+U2944,2026-07-30,,,Bengaluru,Instagram,
+U2945,2026-11-15,2026-11-17,2026-11-21,Mumbai,Instagram,770
+U2946,2026-08-19,2026-08-26,,Mumbai,Instagram,1085
+U2947,2026-08-29,2026-08-30,,Mumbai,WhatsApp,347
+U2948,2026-02-20,2026-02-20,,Delhi,Google Ads,526
+U2949,2026-08-10,2026-08-12,,Chennai,Instagram,878
+U2950,2026-07-05,,,Delhi,Google Ads,
+U2951,2026-09-06,,,Mumbai,Instagram,
+U2952,2026-01-17,2026-01-12,2026-03-28,Delhi,Referral,970
+U2953,2026-06-01,2026-06-05,2026-07-28,Pune,WhatsApp,277
+U2954,2026-02-25,,,Mumbai,Organic,
+U2955,2026-11-07,2026-11-15,2026-11-30,Pune,Google Ads,376
+U2956,2026-06-01,2026-06-06,,Bengaluru,Google Ads,1766
+U2957,2026-10-21,,,Jaipur,Referral,
+U2958,2026-08-11,,,Delhi,Organic,
+U2959,2026-08-23,,,Delhi,Organic,
+U2960,2026-06-17,,,Hyderabad,Google Ads,
+U2961,2026-09-14,,,Hyderabad,WhatsApp,
+U2962,2026-07-23,2026-08-01,2026-08-19,Pune,Referral,785
+U2963,2026-01-21,2026-01-22,,Mumbai,Google Ads,2797
+U2964,2026-01-08,2026-01-11,2026-01-30,Pune,Instagram,2905
+U2965,2026-10-10,,,Nagpur,Referral,
+U2966,2026-10-19,2026-10-24,,Delhi,Referral,356
+U2967,2026-07-11,,,Bengaluru,Organic,
+U2968,2026-02-16,2026-03-01,2026-04-15,Chennai,Instagram,371
+U2969,2026-04-01,2026-04-18,2026-04-27,Delhi,Organic,615
+U2970,2026-11-14,,,Hyderabad,Instagram,
+U2971,2026-07-23,2026-07-23,2026-08-06,Mumbai,Organic,3321
+U2972,2026-06-30,,,Indore,Instagram,
+U2973,2026-05-08,2026-05-09,2026-05-12,Pune,Instagram,1678
+U2974,2026-04-27,,,Hyderabad,Google Ads,
+U2975,2026-02-01,,,Indore,,
+U2976,2026-02-21,2026-02-26,2026-09-23,Delhi,Organic,929
+U2977,2026-02-28,2026-03-01,,Nagpur,Instagram,536
+U2978,2026-09-09,,,Hyderabad,Organic,
+U2979,2026-11-11,2026-11-12,2026-11-30,Delhi,Instagram,749
+U2980,2026-04-18,2026-04-21,,Delhi,Instagram,361
+U2981,2026-07-01,2026-07-02,,Chennai,Instagram,1028
+U2982,2026-01-19,2026-01-29,2026-02-22,Nagpur,Referral,589
+U2983,2026-08-15,,,Pune,Google Ads,
+U2984,2026-05-14,,,Chennai,Referral,
+U2985,2026-08-27,,,Pune,Google Ads,
+U2986,2026-11-12,2026-11-14,2026-11-25,Jaipur,Organic,2566
+U2987,2026-01-03,,,Hyderabad,Instagram,
+U2988,2026-02-20,2026-02-21,,Pune,Referral,1743
+U2989,2026-03-25,2026-03-29,,Mumbai,Google Ads,1082
+U2990,2026-05-13,,2026-06-21,Hyderabad,Instagram,
+U2991,2026-04-23,2026-04-23,,Hyderabad,Google Ads,939
+U2992,2026-09-27,,2026-11-04,Indore,Instagram,
+U2993,2026-06-30,2026-07-04,,Delhi,Google Ads,816
+U2994,2026-02-16,2026-02-19,2026-02-27,Pune,Organic,2505
+U2995,2026-04-15,2026-04-17,2026-08-02,Delhi,Organic,438
+U2996,2026-10-29,2026-11-10,,Bengaluru,Organic,1014
+U2997,2026-11-03,2026-11-05,2026-11-11,Indore,WhatsApp,1206
+U2998,2026-04-29,2026-05-01,2026-05-18,Mumbai,WhatsApp,995
+U2999,2026-07-14,2026-07-15,2026-08-21,Pune,Organic,717
+U3000,2026-06-10,2026-06-15,,Pune,Instagram,882
+U1292,2026-11-07,2026-11-08,,Nagpur,Organic,1268
+U1957,2026-04-23,,,Bengaluru,Organic,
+U1551,2026-04-07,,,Mumbai,Organic,
+U2198,2026-03-11,2026-03-28,2026-06-03,Mumbai,Google Ads,2324
+U0747,2026-04-24,,,Mumbai,Organic,
+U2840,2026-09-06,,,Delhi,Instagram,
+U2812,2026-11-06,2026-11-11,,Nagpur,Google Ads,1241
+U1265,2026-01-13,,,Mumbai,WhatsApp,
+U2794,2026-05-13,,,Pune,Organic,
+U0601,2026-04-14,2026-04-17,2026-05-22,Delhi,WhatsApp,939
+U1904,2026-02-09,2026-02-19,,Jaipur,Instagram,590
+U1954,2026-04-19,2026-04-21,,Hyderabad,Instagram,1113
+U1405,2026-04-12,2026-04-12,,Pune,Google Ads,4000
+U1832,2026-02-27,2026-03-03,,Hyderabad,Organic,898
+U2390,2026-04-14,,,Mumbai,Instagram,
+U1990,2026-06-18,,,Bengaluru,Google Ads,
+U2216,2026-04-07,2026-04-09,,Mumbai,Referral,580
+U1684,2026-04-21,,,Delhi,Organic,
+U1284,2026-04-30,,,Indore,WhatsApp,
+U2335,2026-09-01,,,Mumbai,Referral,
+U1156,2026-04-17,,,Mumbai,WhatsApp,
+U2056,2026-08-27,2026-09-13,2026-09-22,Mumbai,Google Ads,1150
+U1800,2026-08-23,2026-08-27,,Kolkata,Google Ads,2686
+U2805,2026-07-08,2026-07-08,2026-10-15,Bengaluru,Referral,355
+U2437,2026-02-20,,,Bengaluru,Referral,
+U0966,2026-01-08,2026-01-08,2026-01-16,Indore,Referral,250
+U1226,2026-09-27,2026-09-29,,Kolkata,Google Ads,950
+U0018,2026-09-03,,,Mumbai,Google Ads,
+U2471,2026-08-04,2026-08-08,,Pune,Instagram,1039
+U0585,2026-06-24,2026-06-24,2026-08-04,Jaipur,WhatsApp,1259
+U2859,2026-08-16,2026-08-23,,Delhi,Google Ads,1135
+U2454,2026-07-22,,,Bengaluru,Instagram,
+U2762,2026-04-30,,,Mumbai,WhatsApp,
+U0655,2026-11-13,,,Pune,WhatsApp,
+U1899,2026-06-21,2026-06-27,2026-09-20,Pune,Google Ads,2393
+U2978,2026-09-09,,,Hyderabad,Organic,
+U0331,2026-11-09,,,Chennai,WhatsApp,
+U1145,2026-10-07,2026-10-07,2026-10-13,Pune,Organic,4000
+U1521,2026-08-17,2026-08-18,2026-08-22,Chennai,Organic,732
+U2258,2026-02-06,,,Bengaluru,Instagram,
