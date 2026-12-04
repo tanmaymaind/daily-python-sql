@@ -41,3 +41,4 @@ grow together instead of one racing ahead of the other.
 | 13 | [EDA: Exploring 5,000 Sales Orders](day-13-eda-sales-exploration/) ✅ | describe / missing values / outliers (mean + 3σ), correlation, SQLite median & std tricks |
 | 14 | [Data Visualisation: One Bar, One Line, One Scatter, One Histogram](day-14-data-visualisation/) ✅ | bar / line / scatter / histogram, when to use which chart, matplotlib SVG, paise-exact median |
 | 15 | [Pivot Tables: Region × Category](day-15-pivot-tables/) ✅ | pandas pivot_table, SQL conditional aggregation, margins / UNION ALL totals, half-up rounding from exact integers |
+| 16 | [Cohort Thinking: Do Customers Come Back?](day-16-cohort-thinking/) ✅ | first-order cohorts, ROW_NUMBER per customer, SQLite median trick, repeat rate by cohort & first category |
