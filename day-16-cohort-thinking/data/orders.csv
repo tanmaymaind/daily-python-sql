@@ -1,0 +1,1556 @@
+order_id,customer_id,order_date,city,category,amount
+O10353,C0229,2026-08-15,Indore,Groceries,584
+O10033,C0024,2026-06-10,,Groceries,2433
+O10659,C0430,2026-02-08,Kolhapur,Home Essentials,1811
+O10099,C0069,2026-05-12,Bengaluru,Snacks & Beverages,323
+O10390,C0252,2026-09-12,Mumbai,Fruits & Vegetables,171
+O11465,C0956,2026-06-12,Kolhapur,Snacks & Beverages,1061
+O10682,C0446,2026-03-17,Delhi,Fruits & Vegetables,172
+O11423,C0931,2026-01-11,Mumbai,Groceries,1894
+O10169,C0120,2026-08-21,Indore,Personal Care,828
+O11511,C0985,2026-07-21,Indore,Snacks & Beverages,1130
+O10438,C0282,2026-11-20,Pune,Snacks & Beverages,424
+O10189,C0131,2026-05-07,Jaipur,Home Essentials,1356
+O10607,C0394,2026-04-09,Jaipur,Groceries,1161
+O10875,C0573,2026-03-19,Nashik,Snacks & Beverages,259
+O11286,C0834,2026-04-16,Nagpur,Personal Care,358
+O10073,C0053,2026-09-26,Mumbai,Groceries,1540
+O11257,C0818,2026-03-11,Bengaluru,Fruits & Vegetables,495
+O10900,C0593,2026-01-09,Pune,Personal Care,298
+O10077,C0055,2026-04-30,Jaipur,Groceries,1744
+O10895,C0589,2026-06-10,Delhi,Fruits & Vegetables,571
+O10302,C0203,2026-05-30,Nagpur,Home Essentials,1620
+O10654,C0427,2026-07-14,Delhi,Snacks & Beverages,794
+O10163,C0118,2026-03-28,Nashik,Groceries,1617
+O10573,C0371,2026-01-24,Jaipur,Fruits & Vegetables,592
+O10195,C0135,2026-03-05,Nagpur,Personal Care,1712
+O10899,C0592,2026-01-04,Jaipur,Home Essentials,1230
+O11239,C0806,2026-06-24,Mumbai,Home Essentials,772
+O10414,C0267,2026-07-12,Pune,Home Essentials,334
+O11019,C0673,2026-07-22,Jaipur,Snacks & Beverages,558
+O10892,C0586,2026-10-24,Delhi,Snacks & Beverages,854
+O11431,C0936,2026-08-24,Mumbai,Fruits & Vegetables,667
+O10996,C0655,2026-05-31,Thane,Groceries,2188
+O10552,C0358,2026-08-11,Mumbai,Groceries,916
+O10689,C0449,2026-03-21,Nagpur,Fruits & Vegetables,272
+O10591,C0387,2026-02-27,Bengaluru,Personal Care,1458
+O11386,C0905,2026-11-24,Mumbai,Personal Care,695
+O10371,C0238,2026-09-14,Kolhapur,Home Essentials,2166
+O11025,C0678,2026-05-14,Kolhapur,Groceries,2475
+O10803,C0524,2026-08-21,Nashik,Fruits & Vegetables,428
+O11434,C0937,2026-08-11,Nagpur,Snacks & Beverages,585
+O10451,C0291,2026-10-13,Pune,Groceries,1918
+O10102,C0071,2026-05-15,Nagpur,Groceries,1295
+O10680,C0444,2026-03-08,Nagpur,Snacks & Beverages,984
+O10180,C0125,2026-07-25,Bengaluru,Snacks & Beverages,1113
+O10519,C0337,2026-01-19,Pune,Home Essentials,1615
+O10192,C0133,2026-08-13,Indore,Home Essentials,808
+O11227,C0797,2026-04-04,Pune,Fruits & Vegetables,632
+O11120,C0734,2026-05-04,Kolhapur,Fruits & Vegetables,387
+O10992,C0651,2026-04-01,Indore,Personal Care,1531
+O10583,C0380,2026-11-06,Nagpur,Home Essentials,1614
+O10775,C0506,2026-10-04,Indore,Fruits & Vegetables,270
+O11402,C0917,2026-01-25,Indore,Home Essentials,2200
+O11099,C0724,2026-07-31,Nashik,Fruits & Vegetables,234
+O11165,C0761,2026-03-19,Pune,Home Essentials,2086
+O10435,C0280,2026-10-18,Pune,Personal Care,730
+O10376,C0241,2026-10-24,Mumbai,Groceries,1130
+O10082,C0058,2026-11-21,Nashik,Snacks & Beverages,1160
+O10007,C0005,2026-08-03,Pune,Snacks & Beverages,630
+O10674,C0438,2026-02-01,Thane,Home Essentials,613
+O10640,C0415,2026-11-15,Jaipur,Personal Care,697
+O10385,C0247,2026-10-12,Thane,Groceries,1444
+O10979,C0640,2026-05-18,Kolhapur,Personal Care,1746
+O10337,C0222,2026-06-05,Jaipur,Fruits & Vegetables,159
+O10030,C0021,2026-09-20,Nashik,Groceries,712
+O10609,C0395,2026-08-23,Bengaluru,Fruits & Vegetables,832
+O10880,C0576,2026-09-12,Indore,Home Essentials,769
+O11230,C0800,2026-01-06,Thane,Snacks & Beverages,1115
+O10034,C0025,2026-06-21,Jaipur,Groceries,1892
+O11285,C0834,2026-03-16,Thane,Groceries,511
+O10225,C0154,2026-03-18,Kolhapur,Groceries,535
+O10027,C0020,2026-05-05,Indore,Fruits & Vegetables,521
+O11336,C0868,2026-06-01,Indore,Home Essentials,770
+O10410,C0265,2026-04-05,Mumbai,Fruits & Vegetables,260
+O10394,C0253,2026-06-13,Delhi,Snacks & Beverages,549
+O11101,C0724,2026-10-19,Kolhapur,Groceries,1287
+O10869,C0568,2026-10-15,Kolhapur,Home Essentials,1942
+O11502,C0979,2026-10-19,Nashik,Personal Care,478
+O10125,C0089,2026-10-05,Bengaluru,Personal Care,1183
+O11143,C0748,2026-05-07,Kolhapur,Home Essentials,1490
+O10274,C0189,2026-10-29,Delhi,Home Essentials,797
+O10687,C0448,2026-07-07,Kolhapur,Home Essentials,1927
+O10076,C0055,2026-01-02,Jaipur,Snacks & Beverages,903
+O10228,C0157,2026-07-27,Indore,Personal Care,1689
+O10779,C0508,2026-10-02,Bengaluru,Snacks & Beverages,529
+O11011,C0667,2026-09-03,Thane,Home Essentials,739
+O10850,C0554,2026-01-20,Jaipur,Personal Care,1532
+O10175,C0122,2026-10-04,Pune,Personal Care,587
+O10797,C0519,2026-02-23,Delhi,Home Essentials,402
+O10559,C0362,2026-04-28,Pune,Groceries,765
+O10095,C0068,2026-05-01,Mumbai,Personal Care,810
+O11158,C0757,2026-04-11,Nashik,Fruits & Vegetables,196
+O10618,C0402,2026-07-09,Mumbai,Personal Care,1292
+O10958,C0629,2026-03-25,Bengaluru,Fruits & Vegetables,170
+O11309,C0850,2026-07-06,Nashik,Groceries,
+O11443,C0942,2026-06-03,Nashik,Groceries,921
+O11399,C0914,2026-06-02,Bengaluru,Personal Care,877
+O11164,C0760,2026-07-12,Indore,Snacks & Beverages,790
+O10764,C0499,2026-10-23,Delhi,Snacks & Beverages,925
+O11358,C0881,2026-02-02,Bengaluru,Fruits & Vegetables,357
+O11079,C0711,2026-07-12,Pune,Fruits & Vegetables,465
+O10420,C0271,2026-08-04,Mumbai,Snacks & Beverages,857
+O10777,C0508,2026-06-11,Mumbai,Home Essentials,1099
+O11166,C0762,2026-11-04,Kolhapur,Snacks & Beverages,1146
+O11447,C0945,2026-07-23,Kolhapur,Home Essentials,1499
+O10233,C0160,2026-01-14,Thane,Personal Care,1135
+O10246,C0169,2026-06-14,Bengaluru,Groceries,1821
+O11177,C0769,2026-06-23,Kolhapur,Home Essentials,1713
+O10585,C0381,2026-11-05,Pune,Groceries,819
+O11280,C0832,2026-03-16,Pune,Groceries,1078
+O11382,C0902,2026-10-16,Bengaluru,Snacks & Beverages,664
+O11493,C0972,2026-01-29,Nashik,Home Essentials,1692
+O10197,C0136,2026-07-11,Delhi,Snacks & Beverages,836
+O11021,C0675,2026-06-23,Kolhapur,Home Essentials,904
+O11063,C0698,2026-07-20,Mumbai,Groceries,683
+O11254,C0816,2026-10-25,Pune,Fruits & Vegetables,557
+O10532,C0344,2026-03-12,Thane,Fruits & Vegetables,237
+O11040,C0685,2026-08-25,Bengaluru,Personal Care,1062
+O10022,C0018,2026-04-12,Thane,Snacks & Beverages,1147
+O10277,C0191,2026-02-10,Pune,Groceries,593
+O10433,C0279,2026-09-15,Pune,Groceries,1011
+O10234,C0160,2026-02-12,Pune,Home Essentials,596
+O10100,C0070,2026-09-12,Jaipur,Fruits & Vegetables,425
+O10738,C0479,2026-08-11,Kolhapur,Snacks & Beverages,576
+O10277,C0191,2026-02-10,Pune,Groceries,593
+O11043,C0687,2026-07-31,Thane,Personal Care,794
+O11432,C0936,2026-09-10,Pune,Personal Care,1223
+O10255,C0175,2026-03-23,Nashik,Fruits & Vegetables,
+O11467,C0957,2026-01-31,Delhi,Groceries,953
+O11445,C0944,2026-06-26,Nagpur,Fruits & Vegetables,774
+O10250,C0172,2026-11-23,Indore,Snacks & Beverages,635
+O10542,C0352,2026-09-05,Pune,Snacks & Beverages,677
+O10464,C0301,2026-10-09,Pune,Personal Care,843
+O10786,C0512,2026-09-19,Nashik,Fruits & Vegetables,831
+O11091,C0718,2026-08-20,Kolhapur,Home Essentials,837
+O11184,C0772,2026-05-23,Pune,Snacks & Beverages,936
+O10856,C0558,2026-11-21,Mumbai,Home Essentials,1781
+O10945,C0621,2026-08-03,Nashik,Home Essentials,1483
+O10017,C0014,2026-07-21,Jaipur,Groceries,597
+O10980,C0640,2026-09-07,Nashik,Fruits & Vegetables,632
+O10170,C0120,2026-10-06,Mumbai,Home Essentials,1742
+O10896,C0589,2026-09-01,Delhi,Home Essentials,1606
+O10774,C0505,2026-07-06,Nashik,Snacks & Beverages,429
+O10575,C0373,2026-11-16,Jaipur,Fruits & Vegetables,617
+O11039,C0685,2026-06-29,Jaipur,Snacks & Beverages,562
+O10939,C0619,2026-02-12,Indore,Groceries,1150
+O10538,C0349,2026-10-06,Thane,Home Essentials,941
+O10812,C0532,2026-03-30,Mumbai,Snacks & Beverages,523
+O10480,C0310,2026-03-22,Nashik,Groceries,2136
+O11054,C0694,2026-09-15,Jaipur,Snacks & Beverages,828
+O11085,C0713,2026-09-22,Kolhapur,Snacks & Beverages,958
+O10150,C0108,2026-10-15,Thane,Groceries,880
+O10906,C0597,2026-01-22,Indore,Fruits & Vegetables,574
+O11287,C0835,2026-04-18,Indore,Home Essentials,393
+O11162,C0759,2026-04-01,Delhi,Groceries,2386
+O11328,C0862,2026-04-10,Indore,Personal Care,983
+O10702,C0458,2026-07-14,Indore,Fruits & Vegetables,181
+O10207,C0141,2026-06-15,Jaipur,Home Essentials,1919
+O10625,C0406,2026-07-11,Pune,Snacks & Beverages,215
+O10135,C0096,2026-06-08,Jaipur,Fruits & Vegetables,589
+O10648,C0422,2026-01-29,Bengaluru,Snacks & Beverages,1152
+O11427,C0933,2026-08-24,Thane,Personal Care,378
+O10684,C0447,2026-05-14,Nagpur,Home Essentials,2142
+O10635,C0411,2026-08-15,Indore,Personal Care,1677
+O10289,C0196,2026-10-07,Thane,Groceries,401
+O10158,C0116,2026-02-06,Mumbai,Home Essentials,1664
+O10550,C0356,2026-05-13,Thane,Groceries,1967
+O11297,C0843,2026-07-29,Thane,Personal Care,956
+O10978,C0639,2026-08-04,Pune,Home Essentials,2088
+O10876,C0573,2026-05-25,Thane,Home Essentials,808
+O10341,C0224,2026-03-26,Delhi,Home Essentials,1029
+O10940,C0620,2026-03-04,Bengaluru,Fruits & Vegetables,-120
+O10694,C0452,2026-10-05,Indore,Groceries,1477
+O10398,C0255,2026-01-30,Jaipur,Home Essentials,1054
+O11487,C0969,2026-11-29,Mumbai,Snacks & Beverages,483
+O11476,C0962,2026-11-16,Delhi,Home Essentials,1015
+O10328,C0218,2026-11-25,Bengaluru,Snacks & Beverages,1088
+O10727,C0474,2026-08-25,Bengaluru,Groceries,929
+O10037,C0027,2026-07-22,Nashik,Fruits & Vegetables,206
+O11271,C0827,2026-11-16,Nagpur,Fruits & Vegetables,601
+O11340,C0870,2026-10-08,Delhi,Home Essentials,1118
+O10781,C0509,2026-09-23,Bengaluru,Fruits & Vegetables,288
+O11496,C0974,2026-11-21,Delhi,Personal Care,453
+O11076,C0708,2026-07-02,Delhi,Home Essentials,1532
+O10894,C0588,2026-01-29,Jaipur,Groceries,1038
+O11248,C0813,2026-08-21,Delhi,Home Essentials,907
+O10997,C0655,2026-07-01,Jaipur,Fruits & Vegetables,874
+O10816,C0534,2026-07-28,Jaipur,Home Essentials,470
+O11368,C0890,2026-08-17,Mumbai,Personal Care,1482
+O10981,C0641,2026-05-11,Jaipur,Home Essentials,1651
+O10247,C0170,2026-01-30,Bengaluru,Fruits & Vegetables,745
+O10363,C0234,2026-10-21,Thane,Groceries,1756
+O10582,C0379,2026-01-03,Mumbai,Home Essentials,671
+O10548,C0355,2026-05-05,Delhi,Snacks & Beverages,231
+O10707,C0461,2026-04-24,Jaipur,Fruits & Vegetables,373
+O10023,C0019,2026-02-22,Pune,Groceries,2103
+O10905,C0596,2026-09-18,Mumbai,Personal Care,1083
+O10540,C0350,2026-11-20,Thane,Groceries,1980
+O11404,C0917,2026-05-24,Indore,Personal Care,1561
+O10096,C0068,2026-07-05,Nashik,Groceries,1715
+O11515,C0989,2026-09-26,Nagpur,Groceries,1558
+O10177,C0124,2026-06-07,Indore,Home Essentials,682
+O11243,C0809,2026-10-29,Bengaluru,Snacks & Beverages,568
+O11050,C0693,2026-01-07,Pune,Personal Care,548
+O10787,C0513,2026-05-22,Nashik,Personal Care,1375
+O10381,C0246,2026-10-10,Pune,Home Essentials,718
+O10362,C0234,2026-08-28,Nagpur,Personal Care,1442
+O11219,C0791,2026-08-14,Nashik,Fruits & Vegetables,209
+O10435,C0280,2026-10-18,Pune,Personal Care,730
+O10705,C0459,2026-03-03,Mumbai,Snacks & Beverages,356
+O11169,C0764,2026-08-30,Delhi,Fruits & Vegetables,207
+O10470,C0303,2026-07-02,Thane,Home Essentials,1546
+O10749,C0488,2026-08-13,Delhi,Fruits & Vegetables,335
+O10392,C0253,2026-04-17,Bengaluru,Personal Care,896
+O10379,C0244,2026-08-29,Indore,Groceries,917
+O10541,C0351,2026-01-02,Jaipur,Groceries,1269
+O10335,C0221,2026-04-02,Thane,Groceries,1985
+O10356,C0231,2026-05-11,Bengaluru,Personal Care,835
+O11282,C0832,2026-07-10,Bengaluru,Groceries,1040
+O10935,C0616,2026-08-08,Nashik,Home Essentials,2079
+O10567,C0367,2026-04-18,Pune,Groceries,
+O10794,C0518,2026-10-03,Bengaluru,Personal Care,1521
+O10178,C0124,2026-09-26,Indore,Snacks & Beverages,651
+O11355,C0879,2026-06-11,Indore,Fruits & Vegetables,293
+O10750,C0489,2026-06-13,Thane,Snacks & Beverages,885
+O10025,C0019,2026-05-01,Delhi,Personal Care,736
+O10821,C0537,2026-04-09,Bengaluru,Groceries,1537
+O10484,C0312,2026-06-07,Bengaluru,Personal Care,1601
+O11237,C0805,2026-11-27,Kolhapur,Snacks & Beverages,1067
+O10019,C0015,2026-01-06,Pune,Fruits & Vegetables,268
+O10393,C0253,2026-05-28,Bengaluru,Snacks & Beverages,662
+O11289,C0837,2026-09-23,Thane,Fruits & Vegetables,0
+O10836,C0546,2026-11-13,Thane,Snacks & Beverages,577
+O10641,C0416,2026-08-06,Mumbai,Personal Care,1491
+O10028,C0020,2026-08-25,Bengaluru,Fruits & Vegetables,567
+O10515,C0334,2026-06-19,Nagpur,Fruits & Vegetables,332
+O11401,C0916,2026-03-15,Nashik,Fruits & Vegetables,498
+O10505,C0327,2026-10-11,Thane,Home Essentials,979
+O10830,C0542,2026-06-04,Pune,Fruits & Vegetables,880
+O11174,C0767,2026-10-21,Jaipur,Snacks & Beverages,707
+O10847,C0552,2026-05-20,Bengaluru,Personal Care,1438
+O11500,C0978,2026-08-25,Delhi,Snacks & Beverages,1087
+O10808,C0529,2026-02-27,Delhi,Snacks & Beverages,1053
+O10015,C0013,2026-09-02,Nagpur,Groceries,1333
+O11350,C0876,2026-03-13,Jaipur,Snacks & Beverages,906
+O10336,C0222,2026-03-06,Nagpur,Snacks & Beverages,
+O11113,C0730,2026-05-15,Jaipur,Fruits & Vegetables,575
+O11229,C0799,2026-07-02,Jaipur,Fruits & Vegetables,184
+O10574,C0372,2026-08-09,Bengaluru,Personal Care,1432
+O10297,C0201,2026-11-14,Bengaluru,Personal Care,887
+O10792,C0516,2026-01-17,Nagpur,Snacks & Beverages,1028
+O11314,C0852,2026-09-21,Pune,Snacks & Beverages,200
+O11170,C0765,2026-04-11,Bengaluru,Fruits & Vegetables,517
+O11490,C0970,2026-07-23,Thane,Groceries,556
+O10714,C0466,2026-11-12,Indore,Fruits & Vegetables,768
+O10307,C0205,2026-06-10,Indore,Snacks & Beverages,739
+O10865,C0565,2026-07-21,Nashik,Snacks & Beverages,1132
+O10475,C0307,2026-09-07,Nagpur,Groceries,2251
+O10489,C0317,2026-11-10,Delhi,Personal Care,1343
+O10715,C0467,2026-11-05,Delhi,Home Essentials,1374
+O10728,C0475,2026-05-27,Bengaluru,Snacks & Beverages,376
+O11454,C0949,2026-01-12,Indore,Home Essentials,987
+O10645,C0419,2026-10-12,Indore,Home Essentials,999
+O10488,C0316,2026-08-28,,Snacks & Beverages,743
+O10231,C0159,2026-07-16,Pune,Groceries,1360
+O10270,C0185,2026-04-28,Thane,Groceries,908
+O11381,C0901,2026-11-08,Delhi,Fruits & Vegetables,495
+O11024,C0677,2026-08-29,Jaipur,Personal Care,-50
+O11207,C0785,2026-08-30,Nagpur,Personal Care,1725
+O11118,C0732,2026-11-22,Delhi,Home Essentials,397
+O10882,C0578,2026-07-28,Mumbai,Fruits & Vegetables,530
+O11196,C0778,2026-09-25,Thane,Groceries,693
+O10375,C0240,2026-01-18,Nashik,Fruits & Vegetables,795
+O11513,C0987,2026-02-08,Delhi,Fruits & Vegetables,619
+O10922,C0607,2026-11-25,Nagpur,Groceries,
+O10845,C0551,2026-10-01,Nashik,Personal Care,582
+O11279,C0831,2026-07-14,Indore,Home Essentials,1176
+O10943,C0621,2026-04-04,Kolhapur,Home Essentials,1145
+O11245,C0811,2026-10-02,Jaipur,Fruits & Vegetables,214
+O10374,C0239,2026-10-22,Nagpur,Home Essentials,724
+O10866,C0566,2026-06-30,Bengaluru,Home Essentials,1188
+O11482,C0966,2026-06-01,Nashik,Fruits & Vegetables,555
+O10052,C0039,2026-07-30,Jaipur,Groceries,1267
+O11528,C0999,2026-01-21,Kolhapur,Groceries,794
+O11420,C0928,2026-11-29,Pune,Fruits & Vegetables,516
+O11073,C0705,2026-02-10,Indore,Fruits & Vegetables,784
+O10110,C0078,2026-05-31,Mumbai,Groceries,828
+O10472,C0305,2026-04-19,Nashik,Snacks & Beverages,868
+O10525,C0339,2026-09-22,Jaipur,Groceries,2220
+O10165,C0119,2026-01-02,Kolhapur,Home Essentials,409
+O11308,C0850,2026-03-24,Pune,Groceries,590
+O11258,C0818,2026-03-31,Pune,Personal Care,930
+O10818,C0535,2026-02-15,Nagpur,Personal Care,1063
+O10571,C0370,2026-07-08,Pune,Fruits & Vegetables,816
+O10047,C0035,2026-08-25,Delhi,Groceries,1016
+O10857,C0559,2026-07-13,Pune,Snacks & Beverages,857
+O10509,C0330,2026-10-25,Pune,Snacks & Beverages,722
+O10317,C0210,2026-01-31,Bengaluru,Home Essentials,515
+O10446,C0287,2026-11-21,Delhi,Personal Care,861
+O11501,C0978,2026-11-28,Pune,Fruits & Vegetables,308
+O10058,C0043,2026-11-11,Mumbai,Home Essentials,1143
+O11082,C0712,2026-07-08,Mumbai,Groceries,865
+O10511,C0332,2026-08-07,Kolhapur,Groceries,1132
+O11010,C0667,2026-07-16,Mumbai,Personal Care,1755
+O10951,C0624,2026-04-25,,Snacks & Beverages,483
+O11295,C0842,2026-10-02,Nashik,Snacks & Beverages,942
+O11234,C0803,2026-05-04,Kolhapur,Personal Care,514
+O10387,C0249,2026-04-13,Mumbai,Home Essentials,1523
+O10357,C0232,2026-10-09,Delhi,Personal Care,1105
+O11240,C0807,2026-11-26,Bengaluru,Home Essentials,2138
+O10841,C0550,2026-01-04,Indore,Fruits & Vegetables,552
+O10589,C0385,2026-02-20,Pune,Snacks & Beverages,408
+O10395,C0254,2026-04-20,Indore,Fruits & Vegetables,897
+O10673,C0437,2026-09-22,Delhi,Fruits & Vegetables,793
+O11459,C0952,2026-06-29,Indore,Snacks & Beverages,1171
+O10209,C0143,2026-06-16,Jaipur,Personal Care,1540
+O10608,C0394,2026-08-02,Pune,Fruits & Vegetables,689
+O10303,C0203,2026-07-19,Bengaluru,Personal Care,1236
+O10391,C0252,2026-11-16,Mumbai,Groceries,1103
+O10776,C0507,2026-05-19,Pune,Snacks & Beverages,268
+O10447,C0288,2026-10-17,Nagpur,Fruits & Vegetables,391
+O10651,C0425,2026-02-12,Jaipur,Home Essentials,447
+O10334,C0220,2026-08-06,Pune,Snacks & Beverages,972
+O11296,C0842,2026-10-20,Thane,Snacks & Beverages,1070
+O10312,C0207,2026-11-14,Thane,Groceries,1605
+O10693,C0452,2026-07-27,Indore,Groceries,2119
+O10560,C0362,2026-05-24,Pune,Personal Care,1342
+O10471,C0304,2026-04-08,Thane,Snacks & Beverages,916
+O11100,C0724,2026-09-26,Indore,Groceries,1850
+O11264,C0823,2026-01-15,Pune,Snacks & Beverages,825
+O10661,C0431,2026-04-30,Delhi,Groceries,665
+O10746,C0486,2026-07-19,Bengaluru,Fruits & Vegetables,774
+O10339,C0223,2026-02-01,Delhi,Groceries,454
+O10211,C0144,2026-08-06,Kolhapur,Snacks & Beverages,984
+O10778,C0508,2026-09-02,Kolhapur,Groceries,1872
+O10861,C0563,2026-03-30,Bengaluru,Home Essentials,1481
+O10043,C0032,2026-04-08,Nashik,Snacks & Beverages,947
+O11507,C0982,2026-11-02,Delhi,Fruits & Vegetables,355
+O11007,C0664,2026-01-26,Bengaluru,Personal Care,1721
+O11516,C0990,2026-06-10,Kolhapur,Snacks & Beverages,419
+O11466,C0956,2026-09-11,Thane,Groceries,1075
+O10773,C0504,2026-11-18,Thane,Home Essentials,744
+O10514,C0333,2026-06-24,Delhi,Home Essentials,783
+O11463,C0954,2026-08-04,Thane,Personal Care,923
+O10708,C0461,2026-08-01,Bengaluru,Fruits & Vegetables,266
+O10001,C0001,2026-07-05,Bengaluru,Snacks & Beverages,626
+O10370,C0238,2026-06-18,Kolhapur,Home Essentials,2058
+O11246,C0812,2026-02-10,Thane,Personal Care,1679
+O10216,C0148,2026-02-27,Indore,Home Essentials,891
+O11151,C0752,2026-06-04,Delhi,Home Essentials,1038
+O10999,C0657,2026-11-16,Pune,Fruits & Vegetables,208
+O11363,C0886,2026-09-25,Mumbai,Groceries,2141
+O10397,C0254,2026-07-28,Pune,Fruits & Vegetables,550
+O10745,C0485,2026-10-14,Indore,Fruits & Vegetables,704
+O10732,C0476,2026-07-18,Nagpur,Personal Care,672
+O10218,C0148,2026-07-23,Thane,Home Essentials,675
+O10977,C0639,2026-07-16,Delhi,Snacks & Beverages,1124
+O10203,C0138,2026-11-02,Kolhapur,Groceries,2391
+O11450,C0946,2026-11-11,Nashik,Personal Care,1379
+O11188,C0775,2026-04-01,Kolhapur,Groceries,743
+O10004,C0004,2026-11-05,Nashik,Fruits & Vegetables,767
+O11128,C0739,2026-08-25,Delhi,Groceries,2119
+O10144,C0103,2026-06-20,Nagpur,Groceries,1224
+O10287,C0195,2026-08-06,Indore,Personal Care,1584
+O11338,C0870,2026-04-19,Jaipur,Snacks & Beverages,286
+O10834,C0544,2026-04-23,Nagpur,Fruits & Vegetables,
+O10767,C0501,2026-06-22,Nashik,Fruits & Vegetables,271
+O11484,C0968,2026-07-15,Bengaluru,Groceries,1532
+O10201,C0138,2026-08-24,Mumbai,Groceries,1391
+O10617,C0401,2026-10-07,Mumbai,Personal Care,1386
+O11078,C0710,2026-08-31,Jaipur,Groceries,2284
+O10021,C0017,2026-08-27,Mumbai,Groceries,642
+O11092,C0718,2026-10-15,Pune,Fruits & Vegetables,643
+O10941,C0620,2026-05-28,Delhi,Personal Care,253
+O10038,C0027,2026-10-18,Mumbai,Groceries,1982
+O10151,C0109,2026-02-06,Indore,Personal Care,1490
+O11077,C0709,2026-11-21,Thane,Personal Care,605
+O10620,C0403,2026-06-13,Mumbai,Personal Care,1551
+O10897,C0590,2026-06-16,Pune,Personal Care,779
+O11346,C0873,2026-07-14,Pune,Personal Care,579
+O11214,C0788,2026-06-01,Bengaluru,Fruits & Vegetables,477
+O11332,C0865,2026-02-21,Nashik,Fruits & Vegetables,338
+O10849,C0553,2026-11-08,Thane,Fruits & Vegetables,451
+O10041,C0030,2026-11-10,Indore,Home Essentials,747
+O11391,C0909,2026-01-18,Nagpur,Snacks & Beverages,1090
+O10950,C0623,2026-10-03,Kolhapur,Snacks & Beverages,353
+O11440,C0940,2026-10-15,Mumbai,Snacks & Beverages,653
+O10012,C0010,2026-09-09,Pune,Personal Care,1681
+O11462,C0954,2026-05-22,Mumbai,Home Essentials,1315
+O10709,C0462,2026-01-01,Jaipur,Snacks & Beverages,978
+O10456,C0296,2026-02-26,Pune,Home Essentials,473
+O10592,C0387,2026-06-21,Delhi,Personal Care,994
+O10824,C0538,2026-09-01,Pune,Personal Care,599
+O11422,C0930,2026-05-16,Nashik,Personal Care,1683
+O10711,C0463,2026-05-18,Kolhapur,Snacks & Beverages,1159
+O11051,C0693,2026-03-23,Indore,Home Essentials,1880
+O10989,C0648,2026-11-12,Delhi,Home Essentials,1196
+O10359,C0233,2026-09-14,Nagpur,Groceries,936
+O11157,C0756,2026-03-10,Pune,Groceries,1745
+O10127,C0090,2026-09-10,Bengaluru,Home Essentials,481
+O10955,C0626,2026-05-23,Nagpur,Home Essentials,1638
+O10115,C0082,2026-06-04,Pune,Fruits & Vegetables,505
+O10093,C0066,2026-07-28,Kolhapur,Home Essentials,2171
+O10128,C0091,2026-06-23,Kolhapur,Fruits & Vegetables,239
+O10140,C0099,2026-07-01,Nagpur,Groceries,666
+O10347,C0227,2026-04-04,Delhi,Groceries,1837
+O10070,C0051,2026-02-25,Mumbai,Snacks & Beverages,1192
+O10886,C0582,2026-05-20,Nashik,Fruits & Vegetables,378
+O10428,C0274,2026-10-25,Pune,Personal Care,777
+O11365,C0887,2026-03-23,Delhi,Fruits & Vegetables,820
+O11176,C0769,2026-04-02,Kolhapur,Groceries,897
+O11464,C0955,2026-03-20,Jaipur,Groceries,2243
+O10134,C0095,2026-06-20,Nagpur,Snacks & Beverages,362
+O11104,C0725,2026-11-27,Kolhapur,Personal Care,
+O10677,C0441,2026-03-14,Jaipur,Personal Care,1165
+O10044,C0033,2026-11-26,Delhi,Fruits & Vegetables,188
+O11392,C0910,2026-02-15,Indore,Groceries,2167
+O10546,C0354,2026-05-13,Kolhapur,Fruits & Vegetables,426
+O10284,C0194,2026-05-06,Indore,Snacks & Beverages,946
+O10660,C0430,2026-03-03,Thane,Fruits & Vegetables,467
+O11337,C0869,2026-10-22,Pune,Personal Care,518
+O11209,C0786,2026-09-11,Kolhapur,Home Essentials,1250
+O10783,C0510,2026-07-16,Delhi,Snacks & Beverages,1086
+O10418,C0271,2026-04-10,Mumbai,Fruits & Vegetables,333
+O11505,C0981,2026-06-28,Nashik,Home Essentials,1887
+O10631,C0409,2026-05-27,Pune,Groceries,536
+O10239,C0163,2026-08-10,Nagpur,Fruits & Vegetables,513
+O10563,C0365,2026-07-19,Nagpur,Groceries,2125
+O10785,C0511,2026-06-09,Delhi,Personal Care,484
+O10328,C0218,2026-11-25,Bengaluru,Snacks & Beverages,1088
+O10924,C0609,2026-06-28,Nagpur,Personal Care,1394
+O11211,C0787,2026-04-11,Thane,Groceries,2079
+O11060,C0697,2026-10-03,Kolhapur,Fruits & Vegetables,472
+O11430,C0936,2026-05-02,Bengaluru,Home Essentials,1883
+O11368,C0890,2026-08-17,Mumbai,Personal Care,1482
+O10695,C0453,2026-04-17,Kolhapur,Groceries,2325
+O11451,C0947,2026-06-06,Kolhapur,Snacks & Beverages,283
+O11520,C0993,2026-03-25,Jaipur,Groceries,2143
+O10229,C0158,2026-07-19,Pune,Personal Care,1280
+O11013,C0669,2026-11-17,Jaipur,Groceries,1185
+O10672,C0436,2026-09-17,Nagpur,Personal Care,1614
+O11093,C0719,2026-08-09,Nagpur,Home Essentials,617
+O10813,C0533,2026-02-18,Mumbai,Home Essentials,689
+O11439,C0939,2026-11-03,Nashik,Fruits & Vegetables,672
+O11212,C0787,2026-08-06,Mumbai,Home Essentials,2085
+O10590,C0386,2026-09-30,Pune,Personal Care,1015
+O11445,C0944,2026-06-26,Nagpur,Fruits & Vegetables,774
+O10143,C0102,2026-11-18,Nashik,Snacks & Beverages,589
+O10432,C0278,2026-07-07,Pune,Snacks & Beverages,578
+O10442,C0285,2026-11-24,Mumbai,Fruits & Vegetables,430
+O11117,C0732,2026-09-24,Pune,Fruits & Vegetables,747
+O11135,C0743,2026-04-23,Thane,Home Essentials,1433
+O11163,C0760,2026-03-14,Jaipur,Fruits & Vegetables,741
+O11259,C0819,2026-08-17,Mumbai,Snacks & Beverages,754
+O11089,C0716,2026-10-12,Thane,Home Essentials,910
+O10403,C0259,2026-09-09,Delhi,Snacks & Beverages,1074
+O10098,C0068,2026-09-27,Delhi,Groceries,1552
+O11134,C0742,2026-05-11,Nagpur,Home Essentials,1686
+O10494,C0320,2026-05-08,Bengaluru,Snacks & Beverages,623
+O11267,C0824,2026-10-27,Kolhapur,Fruits & Vegetables,246
+O10669,C0435,2026-04-17,Pune,Groceries,573
+O10626,C0407,2026-09-12,Jaipur,Personal Care,729
+O11133,C0742,2026-04-24,Bengaluru,Groceries,983
+O11017,C0671,2026-07-25,Kolhapur,Snacks & Beverages,1108
+O10105,C0074,2026-02-17,Delhi,Personal Care,1381
+O10688,C0448,2026-08-26,Thane,Personal Care,1458
+O11310,C0850,2026-09-21,Delhi,Groceries,1738
+O11014,C0669,2026-11-28,Nashik,Home Essentials,2167
+O10681,C0445,2026-05-03,Bengaluru,Home Essentials,-50
+O10629,C0408,2026-04-10,Nagpur,Personal Care,1792
+O10904,C0595,2026-08-28,Nagpur,Fruits & Vegetables,395
+O11468,C0957,2026-05-26,Nagpur,Groceries,1865
+O11123,C0735,2026-10-25,Nashik,Home Essentials,614
+O10175,C0122,2026-10-04,Pune,Personal Care,587
+O10482,C0311,2026-10-03,Mumbai,Personal Care,1416
+O11067,C0701,2026-05-17,Indore,Groceries,444
+O10245,C0168,2026-10-18,Bengaluru,Groceries,2065
+O10417,C0270,2026-09-09,Pune,Fruits & Vegetables,446
+O10974,C0637,2026-10-11,Nagpur,Snacks & Beverages,392
+O10275,C0190,2026-11-18,Kolhapur,Personal Care,1469
+O10063,C0046,2026-03-17,Nashik,Snacks & Beverages,468
+O10914,C0601,2026-05-26,Nashik,Groceries,2288
+O10380,C0245,2026-01-19,Bengaluru,Snacks & Beverages,281
+O11161,C0758,2026-08-30,Bengaluru,Groceries,1399
+O11421,C0929,2026-03-22,Mumbai,Personal Care,
+O10444,C0287,2026-08-16,Nagpur,Home Essentials,1945
+O10286,C0195,2026-05-29,Mumbai,Home Essentials,1657
+O10871,C0570,2026-02-27,Mumbai,Groceries,1855
+O11510,C0984,2026-07-06,Kolhapur,Personal Care,
+O10087,C0062,2026-05-06,Nashik,Groceries,1096
+O10388,C0250,2026-03-28,Thane,Groceries,702
+O10249,C0172,2026-09-08,Indore,Groceries,1426
+O11250,C0814,2026-11-30,Nashik,Fruits & Vegetables,692
+O10506,C0328,2026-09-02,Delhi,Snacks & Beverages,238
+O10145,C0104,2026-03-31,Jaipur,Home Essentials,326
+O11323,C0858,2026-02-12,Mumbai,Snacks & Beverages,1157
+O10820,C0536,2026-08-21,Jaipur,Personal Care,1652
+O11375,C0896,2026-11-24,Nagpur,Snacks & Beverages,902
+O10360,C0233,2026-11-18,Jaipur,Snacks & Beverages,750
+O10324,C0214,2026-10-13,Indore,Home Essentials,943
+O11142,C0748,2026-03-30,Bengaluru,Groceries,1426
+O10200,C0137,2026-06-06,Bengaluru,Groceries,1512
+O10159,C0117,2026-08-26,Nagpur,Groceries,2211
+O10094,C0067,2026-03-11,Bengaluru,Groceries,2481
+O10697,C0454,2026-03-24,Mumbai,Fruits & Vegetables,805
+O10210,C0143,2026-08-16,Nagpur,Snacks & Beverages,1002
+O11030,C0680,2026-07-10,Thane,Personal Care,1127
+O10913,C0600,2026-10-27,Bengaluru,Snacks & Beverages,806
+O11200,C0779,2026-11-25,Thane,Personal Care,481
+O10069,C0050,2026-03-26,Jaipur,Fruits & Vegetables,494
+O10474,C0306,2026-02-08,Nashik,Snacks & Beverages,425
+O10936,C0617,2026-10-10,Mumbai,Fruits & Vegetables,556
+O10429,C0275,2026-07-29,Nashik,Snacks & Beverages,995
+O10416,C0269,2026-03-25,Delhi,Fruits & Vegetables,858
+O11492,C0971,2026-07-13,Nagpur,Home Essentials,2040
+O10227,C0156,2026-09-26,Mumbai,Groceries,1653
+O11059,C0696,2026-10-08,Jaipur,Groceries,733
+O11029,C0679,2026-11-15,Delhi,Fruits & Vegetables,150
+O10724,C0473,2026-07-29,Nagpur,Snacks & Beverages,644
+O11372,C0894,2026-07-06,Nashik,Groceries,1954
+O10310,C0206,2026-04-21,Thane,Home Essentials,1578
+O10941,C0620,2026-05-28,Delhi,Personal Care,253
+O10426,C0274,2026-04-21,Indore,Home Essentials,1417
+O10984,C0643,2026-01-13,Pune,Personal Care,274
+O11331,C0865,2026-02-09,Pune,Home Essentials,394
+O10365,C0236,2026-06-12,Nagpur,Fruits & Vegetables,490
+O10586,C0382,2026-11-21,Indore,Personal Care,1605
+O10421,C0272,2026-02-24,Bengaluru,Home Essentials,718
+O10605,C0393,2026-01-26,Thane,Snacks & Beverages,817
+O11004,C0661,2026-08-05,Jaipur,Snacks & Beverages,1087
+O11419,C0927,2026-10-22,Nagpur,Personal Care,1368
+O11521,C0994,2026-03-06,Nashik,Groceries,1285
+O11444,C0943,2026-11-05,Jaipur,Snacks & Beverages,455
+O11128,C0739,2026-08-25,Delhi,Groceries,2119
+O11155,C0755,2026-07-24,Nagpur,Fruits & Vegetables,186
+O11167,C0763,2026-07-01,Delhi,Personal Care,376
+O11436,C0938,2026-07-31,Pune,Snacks & Beverages,999
+O11130,C0740,2026-10-31,Mumbai,Groceries,1161
+O10874,C0572,2026-04-25,Kolhapur,Home Essentials,1972
+O10733,C0477,2026-05-19,Delhi,Fruits & Vegetables,368
+O10014,C0012,2026-07-09,Kolhapur,Groceries,2038
+O10929,C0613,2026-10-22,Bengaluru,Personal Care,1150
+O10970,C0635,2026-05-30,Mumbai,Home Essentials,
+O11519,C0993,2026-02-02,Nagpur,Groceries,1750
+O11127,C0739,2026-08-18,Indore,Snacks & Beverages,208
+O10119,C0085,2026-11-06,Mumbai,Personal Care,460
+O11522,C0994,2026-07-01,Nagpur,Home Essentials,1701
+O11231,C0801,2026-04-09,Pune,Personal Care,1614
+O10953,C0625,2026-03-31,Indore,Groceries,535
+O10802,C0523,2026-06-13,Indore,Personal Care,1440
+O11276,C0831,2026-01-28,Kolhapur,Fruits & Vegetables,387
+O10331,C0220,2026-01-29,Nagpur,Groceries,577
+O10254,C0175,2026-03-02,Indore,Fruits & Vegetables,309
+O11477,C0963,2026-06-07,Mumbai,Snacks & Beverages,1079
+O10298,C0202,2026-05-18,Pune,Snacks & Beverages,871
+O10183,C0126,2026-07-28,Bengaluru,Snacks & Beverages,1075
+O10454,C0294,2026-01-03,Pune,Personal Care,1221
+O11183,C0772,2026-03-23,Bengaluru,Fruits & Vegetables,689
+O10657,C0428,2026-11-23,Jaipur,Home Essentials,1046
+O11097,C0723,2026-02-21,Jaipur,Personal Care,941
+O11410,C0921,2026-09-15,Thane,Personal Care,1058
+O11524,C0995,2026-02-17,Kolhapur,Snacks & Beverages,602
+O11433,C0937,2026-06-22,Nagpur,Home Essentials,996
+O10384,C0247,2026-06-19,Nashik,Fruits & Vegetables,324
+O10717,C0468,2026-05-13,,Personal Care,644
+O11148,C0751,2026-02-22,Nashik,Fruits & Vegetables,443
+O10338,C0222,2026-07-31,Nagpur,Home Essentials,1139
+O10555,C0359,2026-04-16,Jaipur,Groceries,1645
+O10748,C0488,2026-08-01,Pune,Groceries,2393
+O11326,C0860,2026-09-18,Nagpur,Home Essentials,588
+O10053,C0039,2026-11-12,Mumbai,Home Essentials,999
+O10843,C0550,2026-06-13,Nagpur,Groceries,1618
+O11278,C0831,2026-05-21,Nashik,Groceries,522
+O10909,C0599,2026-03-22,Bengaluru,Home Essentials,339
+O11385,C0904,2026-08-20,Pune,Personal Care,1051
+O10934,C0616,2026-08-01,Indore,Snacks & Beverages,1195
+O11300,C0845,2026-09-27,Pune,Fruits & Vegetables,488
+O10600,C0390,2026-02-25,Delhi,Fruits & Vegetables,839
+O11405,C0917,2026-08-25,,Personal Care,542
+O10425,C0274,2026-01-05,Jaipur,Personal Care,533
+O10902,C0594,2026-08-30,Indore,Groceries,1563
+O10361,C0233,2026-11-30,Thane,Home Essentials,1410
+O10966,C0633,2026-03-11,Pune,Personal Care,431
+O10800,C0522,2026-03-28,Jaipur,Home Essentials,2123
+O10954,C0625,2026-04-21,Bengaluru,Fruits & Vegetables,889
+O10531,C0343,2026-02-14,Delhi,Personal Care,738
+O10258,C0176,2026-05-12,Nagpur,Groceries,1556
+O11191,C0775,2026-10-04,Thane,Home Essentials,1140
+O10476,C0308,2026-06-05,Delhi,Groceries,1302
+O10349,C0228,2026-04-24,Jaipur,Groceries,486
+O11357,C0880,2026-10-18,Nagpur,Home Essentials,2079
+O11194,C0777,2026-03-18,Bengaluru,Personal Care,1054
+O10103,C0072,2026-06-14,Nashik,Personal Care,1298
+O10565,C0366,2026-10-06,Bengaluru,Home Essentials,1446
+O11053,C0694,2026-07-19,Nashik,Groceries,1507
+O10386,C0248,2026-07-04,Bengaluru,Groceries,1901
+O10949,C0623,2026-09-02,Bengaluru,Fruits & Vegetables,833
+O10080,C0057,2026-07-18,Pune,Snacks & Beverages,1191
+O11446,C0944,2026-09-07,Nashik,Home Essentials,1325
+O10123,C0088,2026-09-18,Bengaluru,Home Essentials,424
+O11140,C0747,2026-05-01,Thane,Fruits & Vegetables,194
+O11199,C0779,2026-10-31,Nagpur,Groceries,826
+O10235,C0160,2026-04-05,Jaipur,Personal Care,1378
+O10264,C0180,2026-04-29,Thane,Personal Care,628
+O10612,C0398,2026-05-05,Nagpur,Fruits & Vegetables,860
+O10598,C0390,2026-01-04,Bengaluru,Fruits & Vegetables,586
+O10449,C0290,2026-11-04,Kolhapur,Personal Care,310
+O11006,C0663,2026-03-04,Pune,Home Essentials,2056
+O11005,C0662,2026-06-09,Bengaluru,Personal Care,1545
+O10721,C0471,2026-01-06,Kolhapur,Snacks & Beverages,910
+O11415,C0925,2026-05-20,Mumbai,Snacks & Beverages,761
+O10266,C0181,2026-01-22,Indore,Fruits & Vegetables,792
+O10782,C0510,2026-06-29,Pune,Groceries,1591
+O10543,C0353,2026-07-05,Nagpur,Snacks & Beverages,719
+O11437,C0938,2026-11-01,Jaipur,Fruits & Vegetables,475
+O11045,C0689,2026-04-19,Kolhapur,Snacks & Beverages,445
+O10455,C0295,2026-03-25,Bengaluru,Snacks & Beverages,931
+O11260,C0820,2026-09-08,Nashik,Snacks & Beverages,450
+O10279,C0192,2026-10-14,Bengaluru,Home Essentials,2190
+O10205,C0140,2026-01-13,Bengaluru,Fruits & Vegetables,517
+O10074,C0054,2026-01-11,Pune,Snacks & Beverages,399
+O11281,C0832,2026-05-20,Nashik,Fruits & Vegetables,839
+O10405,C0261,2026-04-09,Nashik,Personal Care,897
+O11263,C0822,2026-11-03,Mumbai,Groceries,1019
+O10751,C0490,2026-06-03,Jaipur,Personal Care,1501
+O11107,C0727,2026-05-12,Nagpur,Fruits & Vegetables,408
+O10318,C0210,2026-05-27,Thane,Personal Care,1617
+O11417,C0926,2026-11-29,Mumbai,Groceries,1504
+O10166,C0119,2026-02-03,Kolhapur,Fruits & Vegetables,286
+O10614,C0398,2026-09-19,Nashik,Home Essentials,1256
+O10512,C0333,2026-04-07,Mumbai,Personal Care,1331
+O11302,C0847,2026-11-02,Pune,Groceries,2020
+O10529,C0342,2026-03-26,Nagpur,Fruits & Vegetables,762
+O11370,C0892,2026-02-08,Jaipur,Groceries,863
+O10327,C0217,2026-02-06,Thane,Home Essentials,1339
+O10632,C0409,2026-06-10,Nagpur,Personal Care,1228
+O11429,C0935,2026-09-19,Bengaluru,Groceries,844
+O10956,C0627,2026-11-23,Pune,Home Essentials,882
+O10598,C0390,2026-01-04,Bengaluru,Fruits & Vegetables,586
+O10577,C0375,2026-11-03,Thane,Personal Care,1491
+O10408,C0264,2026-09-21,Nagpur,Snacks & Beverages,725
+O10185,C0127,2026-04-15,Mumbai,Fruits & Vegetables,497
+O10288,C0196,2026-09-24,Nagpur,Personal Care,1728
+O10537,C0348,2026-05-30,Kolhapur,Personal Care,1530
+O10920,C0605,2026-07-13,Indore,Snacks & Beverages,711
+O11108,C0727,2026-08-16,Mumbai,Home Essentials,1560
+O10994,C0653,2026-06-10,Nagpur,Home Essentials,634
+O10602,C0391,2026-09-15,Pune,Personal Care,1582
+O10048,C0036,2026-03-22,Nagpur,Personal Care,337
+O11115,C0731,2026-08-27,Nashik,Groceries,886
+O10758,C0495,2026-07-21,Bengaluru,Snacks & Beverages,444
+O10325,C0215,2026-08-25,Kolhapur,Fruits & Vegetables,702
+O10835,C0545,2026-02-07,Bengaluru,Personal Care,1093
+O10864,C0565,2026-07-03,Nashik,Fruits & Vegetables,287
+O11204,C0783,2026-01-13,Bengaluru,Snacks & Beverages,218
+O10719,C0470,2026-05-13,Kolhapur,Snacks & Beverages,479
+O10194,C0134,2026-05-02,Kolhapur,Home Essentials,694
+O10002,C0002,2026-01-03,Bengaluru,Snacks & Beverages,443
+O10528,C0341,2026-08-14,Indore,Groceries,2397
+O10419,C0271,2026-07-10,Kolhapur,Home Essentials,2111
+O11449,C0945,2026-08-22,Jaipur,Personal Care,1696
+O11256,C0817,2026-09-22,Jaipur,Groceries,1190
+O10526,C0340,2026-09-28,Bengaluru,Groceries,1336
+O10280,C0193,2026-07-01,Mumbai,Fruits & Vegetables,169
+O10040,C0029,2026-11-18,Mumbai,Snacks & Beverages,726
+O11149,C0751,2026-03-12,Nashik,Snacks & Beverages,844
+O10473,C0305,2026-05-29,Mumbai,Personal Care,681
+O10923,C0608,2026-09-02,Kolhapur,Groceries,581
+O10241,C0165,2026-07-30,Thane,Home Essentials,1257
+O10666,C0434,2026-03-04,Bengaluru,Snacks & Beverages,714
+O10832,C0542,2026-11-05,Mumbai,Snacks & Beverages,1153
+O10817,C0535,2026-01-07,Pune,Home Essentials,1710
+O10251,C0173,2026-10-21,Nagpur,Fruits & Vegetables,667
+O10833,C0543,2026-05-29,Indore,Home Essentials,1954
+O11061,C0698,2026-04-25,Mumbai,Snacks & Beverages,687
+O10054,C0040,2026-07-27,Bengaluru,Fruits & Vegetables,576
+O10149,C0107,2026-07-05,Indore,Home Essentials,797
+O10747,C0487,2026-10-09,Kolhapur,Home Essentials,1223
+O10276,C0191,2026-01-20,Delhi,Groceries,1887
+O10795,C0519,2026-01-20,Mumbai,Groceries,826
+O10968,C0635,2026-03-22,Delhi,Snacks & Beverages,1006
+O11288,C0836,2026-07-15,Pune,Groceries,2378
+O10319,C0211,2026-02-03,Mumbai,Personal Care,1286
+O10971,C0636,2026-06-19,Nagpur,Personal Care,1632
+O10965,C0632,2026-10-09,Pune,Groceries,2185
+O10081,C0057,2026-08-12,,Groceries,1235
+O11220,C0791,2026-11-01,Nashik,Personal Care,1541
+O11159,C0758,2026-03-09,Jaipur,Fruits & Vegetables,243
+O10117,C0084,2026-10-23,Delhi,Personal Care,1418
+O10691,C0450,2026-10-03,Nashik,Snacks & Beverages,677
+O10572,C0370,2026-08-01,Indore,Fruits & Vegetables,440
+O10268,C0183,2026-03-07,Kolhapur,Home Essentials,-50
+O10154,C0112,2026-05-15,Bengaluru,Fruits & Vegetables,595
+O10885,C0581,2026-06-15,Pune,Personal Care,566
+O10193,C0134,2026-04-02,Nagpur,Snacks & Beverages,1118
+O10006,C0005,2026-06-11,Nashik,Snacks & Beverages,
+O11027,C0678,2026-08-14,Bengaluru,Groceries,1032
+O11491,C0971,2026-03-21,Nashik,Personal Care,743
+O10907,C0597,2026-02-24,Indore,Home Essentials,1548
+O10198,C0137,2026-02-07,Pune,Personal Care,1235
+O10594,C0387,2026-10-05,Pune,Home Essentials,1108
+O11119,C0733,2026-09-02,Bengaluru,Snacks & Beverages,201
+O10855,C0558,2026-10-19,Kolhapur,Fruits & Vegetables,673
+O11023,C0677,2026-06-02,Nagpur,Groceries,1511
+O10919,C0604,2026-07-31,Indore,Home Essentials,1870
+O10453,C0293,2026-10-14,Bengaluru,Groceries,1780
+O10026,C0020,2026-03-09,Bengaluru,Personal Care,1276
+O11301,C0846,2026-11-21,Kolhapur,Home Essentials,374
+O10613,C0398,2026-06-29,Pune,Fruits & Vegetables,450
+O10326,C0216,2026-11-15,Pune,Groceries,2270
+O10652,C0425,2026-03-30,Thane,Fruits & Vegetables,800
+O10378,C0243,2026-05-08,Delhi,Home Essentials,1023
+O10493,C0319,2026-03-25,Kolhapur,Personal Care,513
+O10086,C0061,2026-11-03,Bengaluru,Groceries,979
+O10867,C0566,2026-10-20,Delhi,Groceries,578
+O10113,C0081,2026-06-28,Kolhapur,Personal Care,1774
+O11178,C0769,2026-08-22,Kolhapur,Fruits & Vegetables,331
+O10131,C0092,2026-06-21,Nagpur,Groceries,1979
+O10539,C0349,2026-10-26,Mumbai,Groceries,606
+O10236,C0161,2026-06-30,Jaipur,Groceries,738
+O11018,C0672,2026-09-10,Mumbai,Groceries,1496
+O10468,C0303,2026-04-16,Mumbai,Home Essentials,1206
+O10699,C0455,2026-04-01,Delhi,Snacks & Beverages,408
+O10161,C0117,2026-09-23,Bengaluru,Home Essentials,2026
+O10500,C0325,2026-04-17,Nagpur,Home Essentials,2068
+O11084,C0713,2026-08-11,Mumbai,Groceries,610
+O11205,C0784,2026-10-31,Jaipur,Home Essentials,2048
+O10819,C0535,2026-04-14,Thane,Groceries,1001
+O11090,C0717,2026-02-21,Jaipur,Groceries,1071
+O10576,C0374,2026-09-23,Indore,Home Essentials,1375
+O10101,C0071,2026-03-21,Nagpur,Home Essentials,422
+O10761,C0498,2026-01-31,Kolhapur,Groceries,935
+O11009,C0666,2026-05-18,Pune,Home Essentials,374
+O11442,C0941,2026-11-11,Delhi,Personal Care,843
+O10823,C0537,2026-08-03,Delhi,Fruits & Vegetables,360
+O10624,C0406,2026-05-08,Delhi,Groceries,525
+O10065,C0047,2026-11-18,Kolhapur,Snacks & Beverages,1088
+O11223,C0794,2026-04-20,Nagpur,Snacks & Beverages,705
+O10557,C0360,2026-04-15,Thane,Groceries,1424
+O11106,C0726,2026-03-06,Delhi,Personal Care,613
+O11102,C0725,2026-07-01,Nagpur,Personal Care,1764
+O10554,C0359,2026-03-26,Thane,Home Essentials,763
+O10478,C0309,2026-06-18,Nagpur,Snacks & Beverages,545
+O10685,C0448,2026-04-07,,Home Essentials,1403
+O10972,C0636,2026-07-20,Thane,Snacks & Beverages,422
+O10029,C0021,2026-08-07,Kolhapur,Personal Care,873
+O10424,C0273,2026-04-29,Kolhapur,Fruits & Vegetables,368
+O10300,C0202,2026-10-26,Delhi,Snacks & Beverages,778
+O10112,C0080,2026-07-05,Delhi,Home Essentials,629
+O11154,C0754,2026-09-22,Nagpur,Home Essentials,1801
+O10908,C0598,2026-01-08,Jaipur,Personal Care,1233
+O10881,C0577,2026-09-22,Delhi,Personal Care,1779
+O10330,C0219,2026-09-17,Indore,Groceries,610
+O10483,C0312,2026-03-08,Indore,Home Essentials,542
+O10160,C0117,2026-09-02,Pune,Personal Care,694
+O10986,C0645,2026-02-28,Delhi,Groceries,2031
+O10078,C0055,2026-07-22,Bengaluru,Personal Care,1018
+O10523,C0338,2026-10-15,Nashik,Personal Care,1142
+O10304,C0204,2026-07-22,Kolhapur,Fruits & Vegetables,166
+O10494,C0320,2026-05-08,Bengaluru,Snacks & Beverages,623
+O10547,C0355,2026-04-20,Jaipur,Home Essentials,1592
+O10399,C0256,2026-05-20,Thane,Snacks & Beverages,919
+O10011,C0009,2026-08-21,Mumbai,Personal Care,1740
+O10459,C0297,2026-05-11,Indore,Home Essentials,873
+O10463,C0300,2026-07-18,Thane,Snacks & Beverages,1101
+O10389,C0251,2026-06-19,Indore,Snacks & Beverages,395
+O10139,C0098,2026-10-29,Indore,Personal Care,-50
+O11262,C0821,2026-11-22,Mumbai,Personal Care,387
+O11182,C0772,2026-02-11,Kolhapur,Snacks & Beverages,415
+O11037,C0684,2026-05-19,Jaipur,Home Essentials,610
+O11426,C0933,2026-06-05,Indore,Fruits & Vegetables,589
+O10789,C0515,2026-11-21,Delhi,Snacks & Beverages,236
+O11069,C0703,2026-11-15,Pune,Fruits & Vegetables,499
+O11228,C0798,2026-02-01,Delhi,Personal Care,861
+O11147,C0751,2026-01-24,Pune,Groceries,2434
+O11036,C0684,2026-04-08,Thane,Groceries,1714
+O10164,C0118,2026-04-14,,Home Essentials,1037
+O11485,C0968,2026-10-10,Nagpur,Groceries,930
+O11056,C0695,2026-06-03,Mumbai,Fruits & Vegetables,653
+O10730,C0476,2026-04-20,Mumbai,Snacks & Beverages,506
+O10901,C0593,2026-03-09,Nashik,Snacks & Beverages,439
+O10961,C0630,2026-05-23,Jaipur,Home Essentials,973
+O11110,C0728,2026-06-17,Thane,Fruits & Vegetables,876
+O10569,C0369,2026-07-14,Pune,Groceries,759
+O10545,C0354,2026-04-03,Nashik,Snacks & Beverages,1016
+O11244,C0810,2026-11-05,Bengaluru,Groceries,1652
+O10911,C0599,2026-07-01,Delhi,Groceries,1190
+O10829,C0541,2026-07-19,Thane,Personal Care,645
+O10878,C0574,2026-04-15,Thane,Home Essentials,
+O10859,C0561,2026-11-14,Mumbai,Fruits & Vegetables,653
+O11066,C0700,2026-03-06,Nagpur,Fruits & Vegetables,806
+O10647,C0421,2026-11-08,Delhi,Groceries,2191
+O10450,C0290,2026-11-20,Delhi,Home Essentials,1393
+O11071,C0704,2026-09-19,Nashik,Personal Care,1097
+O11353,C0877,2026-05-07,Bengaluru,Personal Care,1500
+O10187,C0129,2026-06-16,Bengaluru,Snacks & Beverages,413
+O10814,C0533,2026-03-26,Kolhapur,Personal Care,1114
+O11221,C0792,2026-11-23,Pune,Groceries,717
+O10120,C0086,2026-11-10,Indore,Snacks & Beverages,567
+O10172,C0121,2026-05-12,Delhi,Home Essentials,1653
+O10242,C0165,2026-11-22,Jaipur,Groceries,708
+O11175,C0768,2026-07-19,Thane,Fruits & Vegetables,199
+O10282,C0194,2026-02-11,Nashik,Snacks & Beverages,-120
+O10670,C0436,2026-06-14,Bengaluru,Snacks & Beverages,559
+O10013,C0011,2026-11-10,Bengaluru,Groceries,989
+O10191,C0132,2026-06-22,Nagpur,Snacks & Beverages,776
+O10704,C0459,2026-01-29,Nagpur,Groceries,673
+O10257,C0176,2026-03-10,Kolhapur,Personal Care,447
+O10788,C0514,2026-02-02,Pune,Snacks & Beverages,201
+O10223,C0152,2026-02-13,Delhi,Snacks & Beverages,847
+O10766,C0501,2026-06-04,Pune,Snacks & Beverages,408
+O11523,C0994,2026-10-29,Mumbai,Personal Care,403
+O10650,C0424,2026-11-29,Nagpur,Personal Care,575
+O10382,C0247,2026-03-17,Nashik,Home Essentials,1739
+O10499,C0325,2026-01-02,Delhi,Personal Care,1350
+O10791,C0516,2026-01-02,Pune,Personal Care,1305
+O11275,C0830,2026-06-12,Thane,Home Essentials,2096
+O10932,C0615,2026-08-06,Mumbai,Groceries,1989
+O10031,C0022,2026-09-13,Kolhapur,Personal Care,678
+O10976,C0639,2026-06-11,Delhi,Groceries,1935
+O10610,C0396,2026-02-06,Thane,Snacks & Beverages,287
+O11047,C0691,2026-02-01,Nagpur,Home Essentials,1703
+O10883,C0579,2026-07-09,Mumbai,Personal Care,1363
+O11208,C0785,2026-09-21,Thane,Fruits & Vegetables,493
+O11294,C0841,2026-05-10,Thane,Groceries,981
+O10049,C0036,2026-04-12,Nashik,Personal Care,1089
+O10089,C0064,2026-05-06,Nagpur,Personal Care,1545
+O10213,C0146,2026-07-06,Pune,Personal Care,1701
+O10108,C0076,2026-09-29,Kolhapur,Fruits & Vegetables,584
+O10439,C0283,2026-07-28,Kolhapur,Home Essentials,1672
+O10662,C0432,2026-09-08,Bengaluru,Home Essentials,609
+O10588,C0384,2026-09-13,Nagpur,Groceries,859
+O10404,C0260,2026-02-10,Nagpur,Personal Care,506
+O10623,C0405,2026-11-29,Nagpur,Groceries,2293
+O11016,C0670,2026-11-21,Mumbai,Personal Care,944
+O11201,C0780,2026-04-07,Pune,Fruits & Vegetables,379
+O10171,C0120,2026-11-04,Nagpur,Fruits & Vegetables,693
+O10622,C0404,2026-09-28,Bengaluru,Fruits & Vegetables,463
+O11020,C0674,2026-04-24,Nagpur,Snacks & Beverages,656
+O11452,C0948,2026-06-02,Jaipur,Groceries,2044
+O10664,C0432,2026-11-30,Nashik,Home Essentials,1056
+O10983,C0642,2026-05-22,Pune,Snacks & Beverages,626
+O10667,C0434,2026-06-25,Kolhapur,Snacks & Beverages,227
+O10793,C0517,2026-04-13,Nashik,Fruits & Vegetables,
+O11026,C0678,2026-06-01,Nashik,Home Essentials,567
+O10868,C0567,2026-08-31,Bengaluru,Fruits & Vegetables,768
+O11530,C1000,2026-06-25,Mumbai,Fruits & Vegetables,748
+O10763,C0498,2026-06-10,Mumbai,Fruits & Vegetables,
+O11075,C0707,2026-01-25,Delhi,Snacks & Beverages,1139
+O11371,C0893,2026-10-09,Kolhapur,Snacks & Beverages,391
+O10466,C0302,2026-02-28,Mumbai,Personal Care,311
+O10314,C0208,2026-07-26,Nagpur,Groceries,2130
+O11525,C0996,2026-10-25,Nagpur,Home Essentials,450
+O10944,C0621,2026-07-22,Jaipur,Snacks & Beverages,856
+O10162,C0117,2026-10-04,Nashik,Home Essentials,1101
+O10335,C0221,2026-04-02,Thane,Groceries,1985
+O10345,C0226,2026-07-19,Nashik,Fruits & Vegetables,
+O10024,C0019,2026-04-06,Jaipur,Groceries,2266
+O11388,C0907,2026-01-30,Nagpur,Snacks & Beverages,1176
+O11182,C0772,2026-02-11,Kolhapur,Snacks & Beverages,415
+O11478,C0964,2026-07-02,Delhi,Snacks & Beverages,920
+O10615,C0399,2026-02-03,Indore,Home Essentials,1897
+O11435,C0937,2026-09-12,Bengaluru,Snacks & Beverages,408
+O10346,C0226,2026-08-08,Indore,Fruits & Vegetables,617
+O10256,C0175,2026-05-29,Mumbai,Fruits & Vegetables,594
+O11387,C0906,2026-04-22,Nagpur,Personal Care,300
+O11347,C0874,2026-03-09,Nagpur,Fruits & Vegetables,188
+O10186,C0128,2026-02-04,Nashik,Personal Care,1608
+O10655,C0427,2026-08-01,Thane,Snacks & Beverages,966
+O10921,C0606,2026-02-21,Jaipur,Personal Care,1231
+O10064,C0046,2026-06-15,Nagpur,Personal Care,1734
+O10003,C0003,2026-06-01,Delhi,Snacks & Beverages,882
+O11327,C0861,2026-08-28,Mumbai,Groceries,0
+O10671,C0436,2026-07-13,Indore,Groceries,1529
+O11384,C0903,2026-05-21,Indore,Personal Care,891
+O11417,C0926,2026-11-29,Mumbai,Groceries,1504
+O11186,C0773,2026-06-25,Nashik,Groceries,1508
+O11074,C0706,2026-02-09,Indore,Groceries,2409
+O10306,C0204,2026-08-14,Thane,Groceries,1948
+O10520,C0337,2026-04-14,Bengaluru,Personal Care,475
+O10831,C0542,2026-07-20,Mumbai,Snacks & Beverages,247
+O11129,C0740,2026-07-06,Nashik,Personal Care,1271
+O11458,C0952,2026-06-22,Kolhapur,Personal Care,1012
+O10214,C0147,2026-05-04,Thane,Home Essentials,1251
+O11498,C0976,2026-11-10,Jaipur,Personal Care,979
+O10804,C0525,2026-05-11,,Home Essentials,539
+O10796,C0519,2026-02-06,Delhi,Home Essentials,1533
+O10315,C0208,2026-08-14,Pune,Groceries,1218
+O11146,C0750,2026-09-13,Jaipur,Fruits & Vegetables,-50
+O11441,C0940,2026-10-23,Mumbai,Fruits & Vegetables,900
+O10407,C0263,2026-11-15,Indore,Groceries,1620
+O11141,C0747,2026-05-11,Mumbai,Snacks & Beverages,1160
+O10220,C0150,2026-05-08,Delhi,Groceries,522
+O10718,C0469,2026-08-09,Kolhapur,Home Essentials,2136
+O10877,C0573,2026-06-08,Nagpur,Snacks & Beverages,788
+O11413,C0923,2026-11-21,Pune,Snacks & Beverages,410
+O10262,C0178,2026-01-09,Nagpur,Home Essentials,1217
+O10601,C0390,2026-03-14,Nashik,Personal Care,1295
+O10467,C0303,2026-02-06,Thane,Personal Care,1215
+O10350,C0228,2026-07-26,Pune,Home Essentials,844
+O10133,C0094,2026-09-28,Bengaluru,Snacks & Beverages,833
+O10132,C0093,2026-11-09,Pune,Fruits & Vegetables,850
+O10619,C0402,2026-11-03,Nashik,Home Essentials,1655
+O10535,C0346,2026-01-17,Kolhapur,Home Essentials,1877
+O10320,C0212,2026-02-07,Mumbai,Home Essentials,862
+O11298,C0844,2026-06-22,Pune,Home Essentials,1229
+O10644,C0418,2026-11-07,Mumbai,Home Essentials,330
+O10104,C0073,2026-11-05,Kolhapur,Fruits & Vegetables,778
+O11333,C0866,2026-03-24,Pune,Home Essentials,1350
+O10486,C0314,2026-09-26,Kolhapur,Fruits & Vegetables,461
+O11374,C0895,2026-07-10,Mumbai,Fruits & Vegetables,778
+O10477,C0309,2026-05-26,Indore,Personal Care,1515
+O11488,C0970,2026-02-20,Nashik,Snacks & Beverages,429
+O10554,C0359,2026-03-26,Thane,Home Essentials,763
+O10498,C0324,2026-06-24,Nashik,Fruits & Vegetables,193
+O10448,C0289,2026-03-20,Pune,Groceries,1043
+O11015,C0670,2026-09-25,Thane,Fruits & Vegetables,402
+O10068,C0050,2026-01-03,Delhi,Groceries,2115
+O11232,C0802,2026-08-22,,Home Essentials,2059
+O10733,C0477,2026-05-19,Delhi,Fruits & Vegetables,368
+O11408,C0920,2026-07-05,Pune,Fruits & Vegetables,
+O10181,C0126,2026-02-21,Mumbai,Snacks & Beverages,855
+O11321,C0857,2026-03-27,Pune,Groceries,685
+O10527,C0340,2026-11-14,Thane,Home Essentials,586
+O10452,C0292,2026-06-19,Pune,Groceries,1016
+O10226,C0155,2026-05-21,Jaipur,Snacks & Beverages,1134
+O10729,C0475,2026-09-24,Pune,Fruits & Vegetables,184
+O10129,C0091,2026-09-24,Thane,Personal Care,862
+O11122,C0735,2026-07-30,Kolhapur,Personal Care,1590
+O11236,C0805,2026-11-10,Jaipur,Snacks & Beverages,1068
+O10354,C0230,2026-02-15,Delhi,Fruits & Vegetables,389
+O10333,C0220,2026-06-05,Jaipur,Home Essentials,1951
+O10016,C0013,2026-09-21,Bengaluru,Groceries,897
+O10811,C0531,2026-04-08,Nashik,Snacks & Beverages,964
+O10042,C0031,2026-09-04,Delhi,Personal Care,1782
+O11125,C0737,2026-04-26,Pune,Home Essentials,382
+O10931,C0614,2026-08-13,Bengaluru,Fruits & Vegetables,752
+O10638,C0413,2026-01-16,Kolhapur,Fruits & Vegetables,185
+O10502,C0326,2026-07-28,Mumbai,Personal Care,638
+O10858,C0560,2026-11-03,Pune,Snacks & Beverages,402
+O10893,C0587,2026-02-12,Thane,Groceries,2087
+O10344,C0226,2026-06-25,Jaipur,Snacks & Beverages,776
+O10762,C0498,2026-05-01,Nashik,Personal Care,
+O10998,C0656,2026-10-18,Nashik,Groceries,1348
+O11341,C0871,2026-11-03,Nagpur,Groceries,2353
+O10716,C0468,2026-04-12,Mumbai,Groceries,
+O10260,C0177,2026-09-08,Bengaluru,Home Essentials,1375
+O10696,C0454,2026-03-04,Thane,Home Essentials,768
+O10739,C0480,2026-08-24,Thane,Snacks & Beverages,571
+O10443,C0286,2026-07-11,Nashik,Snacks & Beverages,848
+O10759,C0496,2026-03-12,Thane,Fruits & Vegetables,850
+O10544,C0353,2026-07-16,Nagpur,Personal Care,1415
+O10224,C0153,2026-10-17,Indore,Personal Care,508
+O11320,C0856,2026-02-21,Jaipur,Home Essentials,2159
+O10508,C0330,2026-07-15,,Snacks & Beverages,380
+O11527,C0998,2026-06-08,Indore,Personal Care,1207
+O11269,C0825,2026-06-10,Pune,Snacks & Beverages,800
+O11497,C0975,2026-09-18,Indore,Fruits & Vegetables,258
+O11293,C0840,2026-10-23,Nagpur,Snacks & Beverages,382
+O10963,C0631,2026-06-14,Nagpur,Snacks & Beverages,1019
+O11095,C0721,2026-04-25,Delhi,Groceries,1844
+O10990,C0649,2026-09-18,Jaipur,Groceries,2492
+O10092,C0066,2026-03-31,Bengaluru,Fruits & Vegetables,157
+O11453,C0948,2026-07-18,Pune,Snacks & Beverages,491
+O10271,C0186,2026-05-19,Bengaluru,Snacks & Beverages,915
+O10148,C0107,2026-04-09,Nashik,Home Essentials,426
+O11131,C0741,2026-08-14,Nagpur,Groceries,1553
+O10630,C0409,2026-01-28,Thane,Home Essentials,944
+O10072,C0052,2026-05-29,Bengaluru,Fruits & Vegetables,311
+O10196,C0135,2026-05-11,Kolhapur,Snacks & Beverages,774
+O11448,C0945,2026-08-08,Bengaluru,Personal Care,1177
+O10676,C0440,2026-10-01,Thane,Fruits & Vegetables,528
+O11362,C0885,2026-05-19,Mumbai,Fruits & Vegetables,503
+O11272,C0828,2026-03-15,Delhi,Snacks & Beverages,772
+O10156,C0114,2026-03-29,Delhi,Home Essentials,507
+O11348,C0875,2026-05-11,Mumbai,Snacks & Beverages,949
+O10879,C0575,2026-11-19,Indore,Personal Care,574
+O11277,C0831,2026-03-02,Kolhapur,Fruits & Vegetables,664
+O10155,C0113,2026-09-13,Kolhapur,Snacks & Beverages,967
+O11509,C0984,2026-04-05,Jaipur,Home Essentials,381
+O11499,C0977,2026-10-11,Indore,Groceries,885
+O10046,C0034,2026-05-20,Delhi,Personal Care,435
+O10690,C0449,2026-06-14,Nashik,Groceries,1819
+O10873,C0571,2026-04-29,Indore,Fruits & Vegetables,613
+O10281,C0193,2026-10-11,Nagpur,Home Essentials,751
+O11022,C0676,2026-04-05,Nashik,Home Essentials,446
+O10533,C0345,2026-02-02,Thane,Fruits & Vegetables,494
+O10409,C0265,2026-03-24,Mumbai,Groceries,661
+O10401,C0257,2026-08-31,Bengaluru,Snacks & Beverages,301
+O10383,C0247,2026-05-18,Thane,Snacks & Beverages,813
+O11068,C0702,2026-11-14,Nagpur,Home Essentials,1877
+O11397,C0913,2026-04-26,Nagpur,Fruits & Vegetables,200
+O10212,C0145,2026-11-24,Nashik,Fruits & Vegetables,342
+O10400,C0256,2026-09-09,Thane,Home Essentials,1767
+O11041,C0686,2026-05-24,Kolhapur,Groceries,2163
+O10343,C0226,2026-02-28,Nashik,Fruits & Vegetables,418
+O10283,C0194,2026-03-04,Mumbai,Groceries,
+O11325,C0859,2026-09-21,Indore,Snacks & Beverages,1019
+O10230,C0158,2026-07-27,Mumbai,Groceries,1068
+O11284,C0833,2026-01-07,Jaipur,Snacks & Beverages,891
+O11070,C0704,2026-06-08,Delhi,Groceries,2221
+O11274,C0829,2026-09-01,Delhi,Personal Care,408
+O10173,C0121,2026-07-06,Pune,Home Essentials,509
+O11031,C0681,2026-02-04,Indore,Fruits & Vegetables,747
+O10599,C0390,2026-01-18,Delhi,Fruits & Vegetables,212
+O10755,C0492,2026-09-16,Delhi,Groceries,2224
+O11111,C0729,2026-05-01,Jaipur,Personal Care,901
+O10890,C0585,2026-09-26,Delhi,Groceries,1664
+O10036,C0026,2026-08-21,Bengaluru,Groceries,400
+O10141,C0100,2026-01-12,Indore,Personal Care,1724
+O11526,C0997,2026-10-27,Jaipur,Snacks & Beverages,978
+O10646,C0420,2026-02-17,Nagpur,Home Essentials,1178
+O10536,C0347,2026-10-21,Jaipur,Groceries,2203
+O11103,C0725,2026-10-09,Pune,Snacks & Beverages,338
+O10294,C0200,2026-05-11,Nagpur,Personal Care,1662
+O10825,C0539,2026-06-09,Pune,Groceries,1738
+O10668,C0435,2026-03-16,Kolhapur,Groceries,1290
+O10698,C0455,2026-03-18,Thane,Groceries,2474
+O10744,C0484,2026-10-22,Nashik,Groceries,534
+O10167,C0119,2026-05-01,Jaipur,Home Essentials,793
+O10373,C0239,2026-09-17,Delhi,Home Essentials,836
+O10679,C0443,2026-08-30,Mumbai,Fruits & Vegetables,741
+O10396,C0254,2026-05-24,Pune,Personal Care,1745
+O11028,C0678,2026-08-25,Pune,Fruits & Vegetables,867
+O10084,C0060,2026-06-21,Nagpur,Groceries,478
+O10351,C0228,2026-10-18,Nashik,Fruits & Vegetables,151
+O11225,C0796,2026-02-22,Indore,Snacks & Beverages,398
+O10469,C0303,2026-05-17,Kolhapur,Personal Care,896
+O10741,C0481,2026-03-29,Nagpur,Fruits & Vegetables,481
+O11112,C0729,2026-06-15,Thane,Snacks & Beverages,562
+O10872,C0570,2026-04-16,Indore,Snacks & Beverages,
+O10884,C0580,2026-05-29,Mumbai,Fruits & Vegetables,722
+O10507,C0329,2026-07-26,Indore,Groceries,1979
+O11216,C0790,2026-03-31,Bengaluru,Home Essentials,
+O10050,C0037,2026-11-09,Indore,Fruits & Vegetables,512
+O10948,C0623,2026-05-21,Delhi,Personal Care,1251
+O10259,C0176,2026-06-10,Indore,Home Essentials,682
+O10703,C0458,2026-08-30,Nashik,Groceries,1027
+O11416,C0925,2026-06-25,Thane,Snacks & Beverages,366
+O10853,C0556,2026-07-02,Bengaluru,Snacks & Beverages,1107
+O10415,C0268,2026-02-22,Jaipur,Home Essentials,2078
+O11222,C0793,2026-02-01,Nagpur,Groceries,1533
+O10848,C0553,2026-07-15,Kolhapur,Snacks & Beverages,536
+O11342,C0871,2026-11-17,Mumbai,Home Essentials,878
+O10368,C0236,2026-10-07,Mumbai,Groceries,1466
+O10039,C0028,2026-10-02,Thane,Fruits & Vegetables,361
+O11425,C0932,2026-02-25,Delhi,Home Essentials,913
+O11367,C0889,2026-07-12,Nashik,Personal Care,1215
+O11072,C0704,2026-10-14,Mumbai,Snacks & Beverages,1152
+O10222,C0151,2026-08-06,Pune,Groceries,871
+O10835,C0545,2026-02-07,Bengaluru,Personal Care,1093
+O10839,C0548,2026-11-14,Thane,Home Essentials,1772
+O10291,C0197,2026-02-24,Indore,Snacks & Beverages,589
+O11255,C0817,2026-06-29,Pune,Groceries,2249
+O10431,C0277,2026-03-05,Kolhapur,Home Essentials,1337
+O10634,C0410,2026-09-29,Pune,Home Essentials,1013
+O10930,C0614,2026-06-04,Jaipur,Personal Care,992
+O11472,C0960,2026-05-02,Pune,Groceries,1585
+O10445,C0287,2026-10-05,Nashik,Personal Care,947
+O11215,C0789,2026-06-20,Kolhapur,Groceries,1667
+O10292,C0198,2026-11-02,Delhi,Groceries,2418
+O10321,C0212,2026-04-07,Kolhapur,Groceries,1822
+O11319,C0855,2026-03-03,Kolhapur,Snacks & Beverages,267
+O11377,C0898,2026-02-10,Thane,Fruits & Vegetables,650
+O11414,C0924,2026-11-11,Jaipur,Snacks & Beverages,581
+O10549,C0356,2026-03-15,Thane,Fruits & Vegetables,530
+O10479,C0310,2026-02-27,Jaipur,Personal Care,1519
+O10060,C0044,2026-11-07,Nashik,Home Essentials,1394
+O11049,C0692,2026-05-07,Delhi,Home Essentials,1059
+O11400,C0915,2026-10-25,Pune,Snacks & Beverages,997
+O10790,C0515,2026-11-28,Mumbai,Personal Care,656
+O11508,C0983,2026-10-22,Bengaluru,Personal Care,1578
+O10942,C0620,2026-08-28,Nagpur,Home Essentials,1022
+O10616,C0400,2026-06-26,Pune,Snacks & Beverages,
+O10827,C0541,2026-02-03,Kolhapur,Personal Care,841
+O11364,C0887,2026-01-07,Kolhapur,Home Essentials,2162
+O10530,C0343,2026-01-10,Bengaluru,Snacks & Beverages,884
+O10889,C0584,2026-09-01,Thane,Personal Care,496
+O10219,C0149,2026-03-03,Kolhapur,Snacks & Beverages,415
+O11116,C0732,2026-06-30,Nagpur,Home Essentials,1077
+O11316,C0853,2026-02-03,Bengaluru,Snacks & Beverages,787
+O10522,C0338,2026-09-19,Thane,Home Essentials,457
+O10760,C0497,2026-06-24,Delhi,Personal Care,343
+O10639,C0414,2026-11-11,Kolhapur,Snacks & Beverages,548
+O10603,C0391,2026-10-31,Pune,Home Essentials,795
+O11409,C0920,2026-09-21,Kolhapur,Personal Care,476
+O10032,C0023,2026-09-15,Pune,Home Essentials,462
+O10735,C0477,2026-10-23,Thane,Fruits & Vegetables,345
+O10938,C0619,2026-01-06,Thane,Snacks & Beverages,667
+O10457,C0297,2026-01-27,Mumbai,Home Essentials,1722
+O11455,C0949,2026-04-07,Mumbai,Personal Care,710
+O10496,C0322,2026-04-19,Bengaluru,Groceries,758
+O10263,C0179,2026-08-19,Pune,Groceries,1747
+O10057,C0042,2026-09-15,Kolhapur,Fruits & Vegetables,831
+O10570,C0370,2026-05-07,Mumbai,Fruits & Vegetables,501
+O10765,C0500,2026-11-02,Bengaluru,Home Essentials,1643
+O10842,C0550,2026-03-08,Kolhapur,Snacks & Beverages,413
+O10860,C0562,2026-09-13,Kolhapur,Personal Care,339
+O10826,C0540,2026-07-17,Nagpur,Fruits & Vegetables,153
+O10066,C0048,2026-09-02,Jaipur,Groceries,1770
+O11001,C0659,2026-08-12,Nagpur,Personal Care,593
+O10269,C0184,2026-11-08,Jaipur,Personal Care,1369
+O10960,C0629,2026-07-14,Nashik,Home Essentials,1701
+O11032,C0682,2026-07-12,Mumbai,Groceries,2063
+O11000,C0658,2026-05-27,Pune,Personal Care,1153
+O10770,C0503,2026-04-26,Nashik,Personal Care,1482
+O10887,C0583,2026-07-09,Bengaluru,Home Essentials,1678
+O10700,C0456,2026-09-24,Indore,Home Essentials,1039
+O10513,C0333,2026-04-15,Nagpur,Groceries,1348
+O10731,C0476,2026-05-18,Bengaluru,Personal Care,1775
+O10352,C0229,2026-05-06,Jaipur,Personal Care,715
+O10516,C0335,2026-06-24,,Home Essentials,1179
+O10926,C0611,2026-04-19,Nagpur,Personal Care,1539
+O10593,C0387,2026-09-16,Jaipur,Personal Care,1595
+O10427,C0274,2026-07-29,Bengaluru,Groceries,504
+O11366,C0888,2026-11-15,Nagpur,Fruits & Vegetables,302
+O11081,C0711,2026-10-05,Nashik,Groceries,2150
+O11307,C0850,2026-01-28,Indore,Personal Care,344
+O10485,C0313,2026-07-22,Kolhapur,Personal Care,811
+O10772,C0503,2026-08-28,Nagpur,Snacks & Beverages,940
+O10683,C0446,2026-03-29,Kolhapur,Home Essentials,2084
+O10355,C0231,2026-05-03,,Home Essentials,1127
+O11469,C0958,2026-09-05,Pune,Home Essentials,1037
+O11210,C0787,2026-02-27,Nagpur,Snacks & Beverages,789
+O10504,C0327,2026-07-01,Pune,Groceries,2438
+O11080,C0711,2026-09-12,Nashik,Groceries,2377
+O10020,C0016,2026-03-17,Jaipur,Personal Care,329
+O10769,C0502,2026-06-02,Nashik,Fruits & Vegetables,856
+O10653,C0426,2026-11-30,Pune,Fruits & Vegetables,845
+O10116,C0083,2026-07-15,Bengaluru,Fruits & Vegetables,536
+O10844,C0551,2026-07-13,Delhi,Groceries,2162
+O11315,C0853,2026-01-14,Mumbai,Fruits & Vegetables,883
+O10946,C0622,2026-09-29,Jaipur,Fruits & Vegetables,682
+O10597,C0389,2026-05-17,Bengaluru,Fruits & Vegetables,623
+O10107,C0075,2026-11-07,Kolhapur,Fruits & Vegetables,867
+O10402,C0258,2026-10-10,Bengaluru,Personal Care,1644
+O11198,C0779,2026-09-07,Bengaluru,Fruits & Vegetables,794
+O11407,C0919,2026-10-30,Mumbai,Home Essentials,1988
+O10578,C0376,2026-05-08,Pune,Snacks & Beverages,1045
+O11253,C0816,2026-07-08,Thane,Fruits & Vegetables,591
+O11136,C0743,2026-06-27,Jaipur,Groceries,2413
+O11418,C0927,2026-07-30,Nashik,Home Essentials,1727
+O10810,C0530,2026-11-05,Indore,Groceries,639
+O11273,C0829,2026-06-28,Mumbai,Home Essentials,305
+O11424,C0931,2026-03-03,Nagpur,Groceries,2205
+O10611,C0397,2026-08-22,Pune,Groceries,775
+O11202,C0781,2026-11-21,Jaipur,Fruits & Vegetables,811
+O10768,C0502,2026-03-05,Pune,Personal Care,1731
+O10055,C0041,2026-03-27,Jaipur,Personal Care,337
+O10293,C0199,2026-09-06,,Fruits & Vegetables,803
+O11412,C0922,2026-06-19,Kolhapur,Groceries,908
+O10991,C0650,2026-06-20,Bengaluru,Fruits & Vegetables,432
+O10686,C0448,2026-06-02,Thane,Snacks & Beverages,727
+O10566,C0367,2026-03-04,Nashik,Groceries,1320
+O11213,C0788,2026-04-18,Pune,Personal Care,673
+O10124,C0088,2026-11-19,Jaipur,Groceries,1518
+O10740,C0480,2026-10-30,Nashik,Home Essentials,0
+O11311,C0851,2026-04-01,Thane,Fruits & Vegetables,756
+O10840,C0549,2026-11-15,Nashik,Fruits & Vegetables,691
+O10090,C0065,2026-06-21,Mumbai,Personal Care,1566
+O10152,C0110,2026-08-17,Mumbai,Personal Care,505
+O10915,C0602,2026-07-04,Mumbai,Fruits & Vegetables,340
+O10743,C0483,2026-06-11,Kolhapur,Personal Care,594
+O10342,C0225,2026-09-19,Bengaluru,Home Essentials,2110
+O10658,C0429,2026-11-19,Thane,Groceries,1756
+O11354,C0878,2026-09-08,Pune,Home Essentials,1783
+O11351,C0877,2026-02-01,Kolhapur,Groceries,1912
+O11124,C0736,2026-08-16,Pune,Snacks & Beverages,523
+O10556,C0359,2026-07-27,Mumbai,Snacks & Beverages,507
+O10358,C0233,2026-09-03,Indore,Fruits & Vegetables,482
+O11048,C0691,2026-02-12,Indore,Groceries,1635
+O10316,C0209,2026-10-19,Pune,Home Essentials,819
+O11352,C0877,2026-04-21,Pune,Fruits & Vegetables,593
+O10088,C0063,2026-07-04,Delhi,Groceries,2436
+O11203,C0782,2026-11-18,Jaipur,Fruits & Vegetables,454
+O10492,C0319,2026-03-12,Pune,Groceries,2496
+O11292,C0839,2026-08-14,Pune,Personal Care,1411
+O10308,C0205,2026-09-02,Nashik,Home Essentials,625
+O10805,C0526,2026-04-30,Thane,Groceries,1229
+O11109,C0728,2026-03-01,Nashik,Fruits & Vegetables,273
+O11261,C0820,2026-10-19,Delhi,Home Essentials,433
+O10551,C0357,2026-09-11,Nashik,Groceries,2475
+O11512,C0986,2026-10-04,Delhi,Groceries,2301
+O11172,C0765,2026-08-04,Delhi,Fruits & Vegetables,304
+O10061,C0045,2026-03-17,,Snacks & Beverages,776
+O10828,C0541,2026-03-23,Delhi,Home Essentials,1163
+O11197,C0779,2026-05-22,Mumbai,Snacks & Beverages,275
+O10332,C0220,2026-05-20,Indore,Groceries,1163
+O11369,C0891,2026-11-12,Nagpur,Home Essentials,
+O11233,C0803,2026-04-26,,Home Essentials,1144
+O10809,C0529,2026-05-30,Nagpur,Home Essentials,1898
+O10010,C0008,2026-05-01,Nagpur,Snacks & Beverages,511
+O11057,C0695,2026-08-28,Pune,Fruits & Vegetables,201
+O10718,C0469,2026-08-09,Kolhapur,Home Essentials,2136
+O11042,C0687,2026-04-05,Delhi,Groceries,1239
+O10413,C0267,2026-04-14,Indore,Snacks & Beverages,935
+O10311,C0207,2026-08-10,Thane,Home Essentials,1570
+O11428,C0934,2026-07-25,Nashik,Groceries,903
+O10701,C0457,2026-07-18,Nagpur,Personal Care,1148
+O10521,C0337,2026-07-30,Thane,Personal Care,1700
+O11406,C0918,2026-08-17,Pune,Personal Care,998
+O10712,C0464,2026-10-11,Indore,Snacks & Beverages,769
+O11126,C0738,2026-02-24,Delhi,Personal Care,1503
+O11486,C0969,2026-10-04,Kolhapur,Personal Care,1488
+O11457,C0951,2026-02-18,Kolhapur,Fruits & Vegetables,866
+O11471,C0960,2026-01-23,Nashik,Personal Care,405
+O11094,C0720,2026-08-13,Nagpur,Groceries,2103
+O11373,C0894,2026-09-16,Mumbai,Snacks & Beverages,348
+O10596,C0388,2026-11-18,Nashik,Fruits & Vegetables,582
+O11356,C0879,2026-09-03,Bengaluru,Personal Care,1149
+O10305,C0204,2026-08-02,Nashik,Groceries,1718
+O11185,C0773,2026-05-16,Thane,Groceries,1007
+O10083,C0059,2026-08-08,Jaipur,Snacks & Beverages,1006
+O10910,C0599,2026-06-11,Nagpur,Fruits & Vegetables,445
+O10252,C0174,2026-09-11,Indore,Fruits & Vegetables,608
+O10146,C0105,2026-09-08,Jaipur,Fruits & Vegetables,353
+O11266,C0824,2026-10-03,Indore,Personal Care,1012
+O11378,C0898,2026-04-10,Pune,Groceries,2230
+O11218,C0790,2026-09-19,Delhi,Groceries,1784
+O10075,C0054,2026-02-02,Nagpur,Personal Care,1261
+O10933,C0616,2026-04-08,Delhi,Fruits & Vegetables,304
+O11187,C0774,2026-01-13,Delhi,Fruits & Vegetables,263
+O10238,C0162,2026-10-09,Mumbai,Fruits & Vegetables,689
+O10807,C0528,2026-03-22,Thane,Fruits & Vegetables,568
+O10138,C0097,2026-09-22,Nagpur,Snacks & Beverages,770
+O10437,C0282,2026-10-28,Jaipur,Personal Care,783
+O10267,C0182,2026-11-29,Jaipur,Snacks & Beverages,-50
+O10854,C0557,2026-09-28,Kolhapur,Home Essentials,1485
+O11506,C0982,2026-10-10,Indore,Fruits & Vegetables,814
+O10937,C0618,2026-07-24,Bengaluru,Groceries,989
+O10584,C0381,2026-08-28,Bengaluru,Personal Care,1177
+O10045,C0034,2026-03-02,Bengaluru,Fruits & Vegetables,502
+O10649,C0423,2026-03-18,Kolhapur,Snacks & Beverages,266
+O11394,C0910,2026-04-21,Kolhapur,Home Essentials,478
+O10606,C0394,2026-02-21,Indore,Home Essentials,402
+O11094,C0720,2026-08-13,Nagpur,Groceries,2103
+O11305,C0849,2026-03-21,Nashik,Groceries,1954
+O10243,C0166,2026-11-27,Mumbai,Personal Care,858
+O11479,C0965,2026-07-03,Jaipur,Personal Care,1145
+O10627,C0407,2026-11-23,Mumbai,Personal Care,581
+O11235,C0804,2026-02-25,Thane,Home Essentials,971
+O10580,C0378,2026-05-25,Thane,Groceries,775
+O10208,C0142,2026-10-03,Delhi,Groceries,1481
+O10465,C0302,2026-01-28,Jaipur,Home Essentials,1991
+O11317,C0854,2026-09-25,Nagpur,Personal Care,546
+O10995,C0654,2026-10-26,Nagpur,Snacks & Beverages,1123
+O10309,C0205,2026-11-22,Bengaluru,Personal Care,1669
+O10706,C0460,2026-04-17,Delhi,Personal Care,923
+O11173,C0766,2026-09-09,Mumbai,Home Essentials,500
+O11339,C0870,2026-08-03,Indore,Fruits & Vegetables,703
+O10168,C0120,2026-05-09,Indore,Home Essentials,2141
+O10458,C0297,2026-04-04,Mumbai,Snacks & Beverages,360
+O10062,C0045,2026-07-05,Pune,Personal Care,1344
+O10801,C0522,2026-04-15,Pune,Personal Care,891
+O10903,C0595,2026-06-16,Jaipur,Home Essentials,2056
+O11206,C0785,2026-05-11,Nashik,Personal Care,433
+O10153,C0111,2026-02-17,Pune,Snacks & Beverages,
+O10982,C0642,2026-03-03,Nagpur,Groceries,2369
+O11324,C0858,2026-04-13,Delhi,Snacks & Beverages,824
+O11411,C0922,2026-05-17,Bengaluru,Personal Care,645
+O10114,C0081,2026-08-27,Bengaluru,Home Essentials,2090
+O11156,C0755,2026-10-15,Delhi,Snacks & Beverages,1068
+O11398,C0913,2026-05-14,Bengaluru,Personal Care,254
+O10296,C0201,2026-08-23,Kolhapur,Fruits & Vegetables,327
+O11283,C0832,2026-07-19,Nashik,Personal Care,333
+O10481,C0310,2026-04-27,Thane,Personal Care,725
+O10491,C0318,2026-10-20,Bengaluru,Personal Care,1542
+O10510,C0331,2026-01-26,Mumbai,Fruits & Vegetables,633
+O11083,C0712,2026-08-02,Jaipur,Home Essentials,766
+O10524,C0339,2026-07-23,Pune,Snacks & Beverages,1182
+O10367,C0236,2026-09-13,Indore,Snacks & Beverages,1061
+O10517,C0335,2026-10-02,Pune,Home Essentials,1793
+O10784,C0511,2026-02-20,Kolhapur,Groceries,1751
+O11460,C0952,2026-07-28,Mumbai,Personal Care,1627
+O11121,C0734,2026-08-18,Indore,Groceries,2326
+O10710,C0462,2026-02-22,Thane,Snacks & Beverages,1026
+O10987,C0646,2026-03-17,Pune,Personal Care,490
+O11152,C0753,2026-03-06,Mumbai,Snacks & Beverages,1047
+O10726,C0474,2026-06-11,Pune,Groceries,1606
+O10553,C0358,2026-09-03,Bengaluru,Fruits & Vegetables,773
+O10265,C0180,2026-07-17,Kolhapur,Groceries,1623
+O10157,C0115,2026-07-21,Pune,Groceries,1035
+O10562,C0364,2026-04-07,Delhi,Groceries,2239
+O11226,C0796,2026-06-19,Pune,Home Essentials,1519
+O11529,C1000,2026-04-02,Indore,Personal Care,255
+O10713,C0465,2026-03-24,Thane,Home Essentials,1042
+O10834,C0544,2026-04-23,Nagpur,Fruits & Vegetables,
+O11494,C0973,2026-01-25,Mumbai,Personal Care,1110
+O11062,C0698,2026-07-11,Delhi,Snacks & Beverages,906
+O10067,C0049,2026-08-19,Mumbai,Fruits & Vegetables,428
+O10035,C0025,2026-08-03,Bengaluru,Personal Care,382
+O11456,C0950,2026-10-30,Jaipur,Snacks & Beverages,
+O10838,C0547,2026-11-30,Delhi,Snacks & Beverages,694
+O10503,C0327,2026-04-09,Thane,Groceries,799
+O11474,C0960,2026-09-02,Nashik,Home Essentials,755
+O11360,C0883,2026-01-29,Kolhapur,Home Essentials,
+O11495,C0974,2026-10-26,Delhi,Home Essentials,1152
+O10366,C0236,2026-06-24,Indore,Groceries,1149
+O10237,C0161,2026-09-26,Kolhapur,Snacks & Beverages,971
+O10734,C0477,2026-07-02,Kolhapur,Groceries,761
+O10359,C0233,2026-09-14,Nagpur,Groceries,936
+O11430,C0936,2026-05-02,Bengaluru,Home Essentials,1883
+O11058,C0696,2026-08-12,Kolhapur,Groceries,2110
+O10736,C0478,2026-06-14,Jaipur,Fruits & Vegetables,621
+O11249,C0814,2026-11-16,Thane,Home Essentials,2068
+O10862,C0564,2026-08-04,Kolhapur,Fruits & Vegetables,616
+O10460,C0298,2026-10-12,Jaipur,Home Essentials,739
+O10244,C0167,2026-10-03,Kolhapur,Fruits & Vegetables,239
+O11137,C0744,2026-05-10,,Snacks & Beverages,380
+O10852,C0555,2026-11-12,Thane,Fruits & Vegetables,884
+O11139,C0746,2026-09-20,Thane,Snacks & Beverages,1129
+O10898,C0591,2026-10-14,Mumbai,Snacks & Beverages,638
+O10106,C0074,2026-05-29,Delhi,Home Essentials,1579
+O11349,C0875,2026-06-03,Thane,Fruits & Vegetables,830
+O11150,C0751,2026-05-31,Nashik,Groceries,2449
+O11343,C0872,2026-05-24,Jaipur,Personal Care,951
+O10323,C0214,2026-06-27,Mumbai,Fruits & Vegetables,698
+O11481,C0965,2026-11-20,Delhi,Snacks & Beverages,724
+O11318,C0854,2026-10-21,Thane,Fruits & Vegetables,467
+O10147,C0106,2026-03-23,Indore,Groceries,1670
+O11168,C0764,2026-06-15,Nashik,Fruits & Vegetables,238
+O11503,C0979,2026-10-29,Jaipur,Fruits & Vegetables,825
+O11145,C0749,2026-09-18,Bengaluru,Personal Care,728
+O11329,C0863,2026-10-04,Thane,Home Essentials,1109
+O11179,C0769,2026-09-18,Thane,Personal Care,1138
+O10204,C0139,2026-11-13,Jaipur,Personal Care,1507
+O10975,C0638,2026-07-27,Jaipur,Fruits & Vegetables,416
+O10005,C0005,2026-03-20,Indore,Groceries,2303
+O10188,C0130,2026-06-11,Bengaluru,Fruits & Vegetables,170
+O10301,C0203,2026-03-18,Indore,Snacks & Beverages,1045
+O10137,C0097,2026-05-26,Indore,Personal Care,1005
+O10501,C0325,2026-06-16,Nashik,Fruits & Vegetables,651
+O11105,C0726,2026-02-13,Nagpur,Home Essentials,1336
+O10665,C0433,2026-04-02,Nagpur,Personal Care,934
+O11291,C0839,2026-06-15,Jaipur,Fruits & Vegetables,640
+O11038,C0684,2026-09-01,Delhi,Personal Care,523
+O11290,C0838,2026-01-03,Mumbai,Personal Care,1192
+O11483,C0967,2026-01-19,Kolhapur,Fruits & Vegetables,367
+O11475,C0961,2026-01-10,Thane,Fruits & Vegetables,631
+O10595,C0388,2026-11-08,Mumbai,Home Essentials,395
+O10364,C0235,2026-11-14,Kolhapur,Home Essentials,1308
+O10059,C0043,2026-11-24,Delhi,Groceries,404
+O11242,C0809,2026-08-27,Kolhapur,Fruits & Vegetables,621
+O10675,C0439,2026-10-23,Indore,Groceries,1690
+O10295,C0201,2026-07-06,Jaipur,Personal Care,264
+O10009,C0007,2026-01-23,Thane,Groceries,425
+O11033,C0683,2026-07-16,Delhi,Snacks & Beverages,373
+O11470,C0959,2026-04-02,,Snacks & Beverages,374
+O10199,C0137,2026-03-22,Kolhapur,Fruits & Vegetables,307
+O11517,C0991,2026-11-11,Nashik,Snacks & Beverages,1146
+O11065,C0700,2026-01-16,Kolhapur,Home Essentials,1901
+O10928,C0612,2026-10-19,Mumbai,Home Essentials,1026
+O11132,C0742,2026-03-10,Indore,Personal Care,387
+O10118,C0084,2026-11-24,Pune,Personal Care,1374
+O10272,C0187,2026-11-22,Bengaluru,Snacks & Beverages,770
+O11383,C0903,2026-01-30,Delhi,Groceries,2420
+O10462,C0300,2026-04-05,Mumbai,Home Essentials,1931
+O10633,C0409,2026-08-26,Thane,Fruits & Vegetables,724
+O11344,C0872,2026-08-01,Bengaluru,Fruits & Vegetables,195
+O10558,C0361,2026-06-01,Jaipur,Groceries,873
+O10722,C0472,2026-03-13,Delhi,Groceries,2351
+O10969,C0635,2026-04-29,Delhi,Snacks & Beverages,1090
+O10737,C0479,2026-06-02,Nagpur,Snacks & Beverages,893
+O11035,C0683,2026-09-11,Delhi,Snacks & Beverages,220
+O10637,C0412,2026-08-07,Nagpur,Groceries,2457
+O10863,C0564,2026-10-03,Delhi,Snacks & Beverages,242
+O11034,C0683,2026-08-06,Mumbai,Fruits & Vegetables,176
+O11376,C0897,2026-11-10,Delhi,Fruits & Vegetables,153
+O10441,C0284,2026-04-22,Pune,Fruits & Vegetables,740
+O11087,C0715,2026-01-24,Kolhapur,Snacks & Beverages,818
+O10313,C0208,2026-05-01,Nashik,Personal Care,854
+O11003,C0660,2026-10-28,Mumbai,Home Essentials,1208
+O10008,C0006,2026-09-11,Nashik,Fruits & Vegetables,726
+O10621,C0403,2026-09-11,Kolhapur,Snacks & Beverages,486
+O10253,C0175,2026-01-21,Thane,Snacks & Beverages,1068
+O11055,C0695,2026-04-24,Bengaluru,Home Essentials,1934
+O10985,C0644,2026-06-15,Bengaluru,Home Essentials,1452
+O10642,C0416,2026-11-29,Thane,Groceries,1238
+O10756,C0493,2026-11-09,Mumbai,Home Essentials,762
+O10097,C0068,2026-08-21,Bengaluru,Snacks & Beverages,999
+O10918,C0604,2026-05-31,Indore,Fruits & Vegetables,474
+O11096,C0722,2026-10-31,Mumbai,Groceries,777
+O10742,C0482,2026-11-12,Nagpur,Fruits & Vegetables,259
+O10993,C0652,2026-01-20,Jaipur,Snacks & Beverages,766
+O10056,C0042,2026-08-18,Mumbai,Groceries,986
+O11304,C0848,2026-04-03,Delhi,Personal Care,1508
+O11390,C0908,2026-06-16,Indore,Groceries,1384
+O10725,C0474,2026-04-10,Kolhapur,Home Essentials,1686
+O10846,C0552,2026-02-02,Pune,Fruits & Vegetables,833
+O10240,C0164,2026-04-24,Kolhapur,Home Essentials,1744
+O10136,C0096,2026-08-02,Kolhapur,Groceries,1496
+O10912,C0600,2026-08-03,Indore,Snacks & Beverages,255
+O11489,C0970,2026-05-04,Kolhapur,Fruits & Vegetables,537
+O10973,C0637,2026-06-26,Pune,Groceries,799
+O11181,C0771,2026-11-04,Jaipur,Home Essentials,1740
+O10295,C0201,2026-07-06,Jaipur,Personal Care,264
+O11086,C0714,2026-01-14,Bengaluru,Personal Care,482
+O10215,C0148,2026-02-13,Indore,Snacks & Beverages,555
+O10184,C0127,2026-02-06,Indore,Fruits & Vegetables,212
+O10109,C0077,2026-01-18,Thane,Snacks & Beverages,1054
+O11252,C0815,2026-07-29,Nagpur,Personal Care,1140
+O10206,C0140,2026-04-19,Pune,Snacks & Beverages,1061
+O10678,C0442,2026-06-07,Jaipur,Fruits & Vegetables,173
+O11361,C0884,2026-06-14,Nashik,Fruits & Vegetables,539
+O10927,C0612,2026-08-28,Thane,Groceries,1559
+O10952,C0625,2026-01-24,Indore,Snacks & Beverages,417
+O10434,C0280,2026-08-25,Bengaluru,Fruits & Vegetables,695
+O10179,C0125,2026-04-24,Nashik,Groceries,1557
+O10959,C0629,2026-04-29,Delhi,Home Essentials,1388
+O11299,C0844,2026-08-24,Indore,Fruits & Vegetables,420
+O11265,C0824,2026-08-21,Nashik,Snacks & Beverages,957
+O10967,C0634,2026-08-29,Jaipur,Personal Care,1706
+O10757,C0494,2026-04-26,Jaipur,Fruits & Vegetables,412
+O11247,C0812,2026-03-19,Nashik,Personal Care,367
+O11306,C0849,2026-07-06,Thane,Groceries,1235
+O11171,C0765,2026-06-11,Jaipur,Snacks & Beverages,556
+O10656,C0427,2026-11-03,Thane,Snacks & Beverages,313
+O10232,C0159,2026-09-20,Nashik,Groceries,1874
+O10273,C0188,2026-11-28,Pune,Snacks & Beverages,1094
+O11251,C0815,2026-06-04,Nagpur,Fruits & Vegetables,403
+O11379,C0899,2026-04-28,Nashik,Snacks & Beverages,669
+O11438,C0939,2026-10-24,Indore,Snacks & Beverages,727
+O11138,C0745,2026-03-16,Kolhapur,Home Essentials,356
+O10126,C0090,2026-07-09,Nagpur,Snacks & Beverages,729
+O11514,C0988,2026-07-31,Thane,Personal Care,835
+O11144,C0748,2026-07-14,Bengaluru,Personal Care,694
+O11403,C0917,2026-03-02,Bengaluru,Groceries,1875
+O10091,C0066,2026-01-02,Jaipur,Fruits & Vegetables,792
+O11008,C0665,2026-11-17,Nashik,Fruits & Vegetables,
+O11380,C0900,2026-11-01,Indore,Home Essentials,908
+O11473,C0960,2026-07-18,Jaipur,Personal Care,1672
+O11052,C0694,2026-05-01,Nashik,Home Essentials,608
+O10261,C0177,2026-11-13,Bengaluru,Personal Care,390
+O10285,C0194,2026-07-30,Nashik,Groceries,2336
+O10957,C0628,2026-02-26,Thane,Groceries,1152
+O10526,C0340,2026-09-28,Bengaluru,Groceries,1336
+O11153,C0754,2026-07-21,Jaipur,Home Essentials,1236
+O11189,C0775,2026-05-18,Kolhapur,Snacks & Beverages,988
+O11044,C0688,2026-03-09,Kolhapur,Personal Care,604
+O10190,C0132,2026-05-19,Kolhapur,Fruits & Vegetables,347
+O10497,C0323,2026-08-31,Nashik,Personal Care,448
+O10290,C0196,2026-11-27,Nagpur,Snacks & Beverages,583
+O10604,C0392,2026-02-23,Delhi,Groceries,1025
+O10837,C0547,2026-11-10,Mumbai,Fruits & Vegetables,889
+O11393,C0910,2026-04-04,Indore,Personal Care,266
+O10720,C0470,2026-07-24,Bengaluru,Snacks & Beverages,367
+O10723,C0472,2026-07-08,Thane,Home Essentials,1048
+O11335,C0867,2026-08-30,Pune,Personal Care,568
+O10752,C0490,2026-09-26,Bengaluru,Fruits & Vegetables,459
+O11461,C0953,2026-04-15,Pune,Snacks & Beverages,669
+O10142,C0101,2026-07-06,Nashik,Home Essentials,2086
+O10348,C0228,2026-03-05,Bengaluru,Personal Care,465
+O10111,C0079,2026-02-21,Jaipur,Fruits & Vegetables,184
+O10051,C0038,2026-08-10,Bengaluru,Fruits & Vegetables,
+O10369,C0237,2026-11-09,Delhi,Fruits & Vegetables,189
+O10085,C0061,2026-08-13,,Personal Care,1294
+O10815,C0534,2026-07-19,Bengaluru,Personal Care,1484
+O10130,C0092,2026-03-23,Kolhapur,Snacks & Beverages,885
+O11224,C0795,2026-10-13,Thane,Snacks & Beverages,1135
+O10182,C0126,2026-05-07,Delhi,Personal Care,956
+O10329,C0219,2026-06-12,Thane,Personal Care,433
+O11064,C0699,2026-10-31,Kolhapur,Fruits & Vegetables,636
+O10806,C0527,2026-07-19,Pune,Snacks & Beverages,628
+O10643,C0417,2026-07-18,Nashik,Home Essentials,849
+O11504,C0980,2026-06-15,Thane,Groceries,1091
+O11322,C0858,2026-01-12,Jaipur,Home Essentials,-120
+O11480,C0965,2026-10-02,Pune,Snacks & Beverages,663
+O10406,C0262,2026-02-12,Nashik,Groceries,1731
+O10217,C0148,2026-04-23,Pune,Home Essentials,1157
+O10692,C0451,2026-11-04,Nashik,Personal Care,1729
+O10422,C0272,2026-04-26,Thane,Snacks & Beverages,228
+O10579,C0377,2026-05-16,Mumbai,Groceries,1285
+O10490,C0318,2026-08-01,Indore,Home Essentials,2176
+O10870,C0569,2026-11-30,Bengaluru,Fruits & Vegetables,189
+O10917,C0603,2026-01-22,Jaipur,Home Essentials,1305
+O10411,C0266,2026-02-20,Delhi,Groceries,2089
+O11180,C0770,2026-11-13,Bengaluru,Personal Care,627
+O10174,C0122,2026-08-27,Thane,Fruits & Vegetables,
+O10518,C0336,2026-06-08,Kolhapur,Groceries,2148
+O10962,C0630,2026-08-11,Nagpur,Fruits & Vegetables,730
+O10202,C0138,2026-10-09,Kolhapur,Home Essentials,1168
+O11312,C0851,2026-05-01,Indore,Snacks & Beverages,417
+O10780,C0509,2026-08-24,Delhi,Groceries,1542
+O10121,C0087,2026-11-01,Pune,Fruits & Vegetables,440
+O10176,C0123,2026-07-10,Mumbai,Personal Care,1166
+O11268,C0825,2026-03-20,Delhi,Home Essentials,1909
+O10561,C0363,2026-06-09,Nagpur,Home Essentials,690
+O11389,C0908,2026-04-03,Bengaluru,Fruits & Vegetables,0
+O10564,C0366,2026-07-29,Nashik,Personal Care,1390
+O11195,C0778,2026-05-29,Pune,Personal Care,1106
+O11395,C0911,2026-10-21,Indore,Personal Care,540
+O11330,C0864,2026-04-26,Delhi,Fruits & Vegetables,198
+O10988,C0647,2026-11-09,Pune,Snacks & Beverages,383
+O11396,C0912,2026-03-13,Indore,Personal Care,
+O10891,C0585,2026-11-18,Mumbai,Groceries,503
+O11192,C0776,2026-08-22,Kolhapur,Snacks & Beverages,705
+O10771,C0503,2026-07-16,Kolhapur,Groceries,739
+O10636,C0412,2026-06-08,Thane,Groceries,2374
+O11002,C0659,2026-09-18,Bengaluru,Groceries,614
+O10299,C0202,2026-08-24,Mumbai,Groceries,1531
+O11012,C0668,2026-11-23,Kolhapur,Groceries,1636
+O10079,C0056,2026-04-14,Delhi,Fruits & Vegetables,828
+O10822,C0537,2026-04-29,Jaipur,Groceries,2424
+O10221,C0150,2026-08-08,Indore,Fruits & Vegetables,278
+O10964,C0632,2026-08-12,Jaipur,Snacks & Beverages,323
+O10114,C0081,2026-08-27,Bengaluru,Home Essentials,2090
+O10322,C0213,2026-04-10,Bengaluru,Snacks & Beverages,-120
+O11359,C0882,2026-08-04,Pune,Home Essentials,1191
+O10916,C0602,2026-10-18,Nagpur,Home Essentials,847
+O10628,C0408,2026-02-08,Jaipur,Personal Care,601
+O11217,C0790,2026-07-02,Mumbai,Snacks & Beverages,589
+O10495,C0321,2026-05-19,Mumbai,Personal Care,790
+O11098,C0724,2026-04-02,Indore,Snacks & Beverages,334
+O10799,C0521,2026-06-18,Delhi,Personal Care,1556
+O10581,C0378,2026-09-05,Pune,Home Essentials,1587
+O11518,C0992,2026-01-10,Kolhapur,Home Essentials,1828
+O10925,C0610,2026-04-24,Nashik,Home Essentials,1384
+O10534,C0345,2026-05-16,Delhi,Home Essentials,1939
+O10372,C0239,2026-07-22,Nagpur,Fruits & Vegetables,161
+O10423,C0273,2026-04-21,Thane,Personal Care,618
+O10663,C0432,2026-09-20,Mumbai,Groceries,892
+O10888,C0583,2026-08-08,Mumbai,Snacks & Beverages,462
+O11334,C0867,2026-07-23,Thane,Snacks & Beverages,456
+O10461,C0299,2026-06-02,Thane,Groceries,1595
+O11193,C0776,2026-09-23,Jaipur,Personal Care,1628
+O10430,C0276,2026-09-28,Pune,Groceries,1084
+O10412,C0266,2026-03-15,Mumbai,Home Essentials,1046
+O10947,C0622,2026-11-16,Pune,Personal Care,821
+O10851,C0555,2026-08-27,Pune,Personal Care,1179
+O11190,C0775,2026-06-29,Thane,Home Essentials,1089
+O11088,C0716,2026-07-23,Jaipur,Fruits & Vegetables,-50
+O10669,C0435,2026-04-17,Pune,Groceries,573
+O10122,C0087,2026-11-20,Nagpur,Home Essentials,1056
+O10071,C0051,2026-04-13,Jaipur,Fruits & Vegetables,532
+O10568,C0368,2026-05-13,Kolhapur,Fruits & Vegetables,899
+O10487,C0315,2026-09-19,Kolhapur,Fruits & Vegetables,750
+O11345,C0873,2026-07-02,,Home Essentials,1198
+O10436,C0281,2026-04-08,Pune,Personal Care,679
+O10248,C0171,2026-05-16,Mumbai,Fruits & Vegetables,401
+O11046,C0690,2026-04-20,Bengaluru,Fruits & Vegetables,565
+O10018,C0014,2026-08-16,Delhi,Snacks & Beverages,445
+O11114,C0730,2026-08-05,Pune,Home Essentials,663
+O11238,C0806,2026-03-14,Kolhapur,Snacks & Beverages,1096
+O11313,C0852,2026-07-01,Bengaluru,Personal Care,1195
+O10798,C0520,2026-10-25,Indore,Groceries,2158
+O11241,C0808,2026-07-21,Mumbai,Groceries,1586
+O10587,C0383,2026-08-08,Kolhapur,Home Essentials,961
+O11160,C0758,2026-05-02,Bengaluru,Snacks & Beverages,797
+O10278,C0191,2026-04-08,Indore,Groceries,2005
+O11303,C0848,2026-02-15,Thane,Fruits & Vegetables,579
+O10753,C0491,2026-07-18,Thane,Fruits & Vegetables,217
+O10377,C0242,2026-09-01,Kolhapur,Fruits & Vegetables,236
+O11270,C0826,2026-05-01,Nashik,Home Essentials,1374
+O10440,C0284,2026-02-02,Mumbai,Personal Care,530
+O10754,C0492,2026-07-14,Kolhapur,Personal Care,846
+O10340,C0224,2026-01-10,Pune,Groceries,2073
