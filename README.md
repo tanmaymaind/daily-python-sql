@@ -43,3 +43,4 @@ grow together instead of one racing ahead of the other.
 | 15 | [Pivot Tables: Region × Category](day-15-pivot-tables/) ✅ | pandas pivot_table, SQL conditional aggregation, margins / UNION ALL totals, half-up rounding from exact integers |
 | 16 | [Cohort Thinking: Do Customers Come Back?](day-16-cohort-thinking/) ✅ | first-order cohorts, ROW_NUMBER per customer, SQLite median trick, repeat rate by cohort & first category |
 | 17 | [Funnel Analysis: Signup → First Order → Second Order](day-17-funnel-analysis/) ✅ | funnel step counts, drop-off %, conversion by channel & month, median days to first order |
+| 18 | [RFM Analysis: Who Are My Best Customers, and Who Is Drifting Away?](day-18-rfm-analysis/) ✅ | RFM scoring, NTILE quintiles, segment rules, revenue at risk |
