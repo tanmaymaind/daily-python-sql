@@ -44,3 +44,4 @@ grow together instead of one racing ahead of the other.
 | 16 | [Cohort Thinking: Do Customers Come Back?](day-16-cohort-thinking/) ✅ | first-order cohorts, ROW_NUMBER per customer, SQLite median trick, repeat rate by cohort & first category |
 | 17 | [Funnel Analysis: Signup → First Order → Second Order](day-17-funnel-analysis/) ✅ | funnel step counts, drop-off %, conversion by channel & month, median days to first order |
 | 18 | [RFM Analysis: Who Are My Best Customers, and Who Is Drifting Away?](day-18-rfm-analysis/) ✅ | RFM scoring, NTILE quintiles, segment rules, revenue at risk |
+| 19 | [Rolling Average: Is My Shop Actually Growing, or Is It Just a Good Week?](day-19-rolling-average/) ✅ | 7-day rolling average, window functions, complete calendar vs skipped zero days |
