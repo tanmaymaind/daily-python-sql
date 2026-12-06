@@ -1,0 +1,2461 @@
+order_id,order_date,amount,city,category
+O01509,2026-04-30,596.0,Kolhapur,Dairy
+O01507,2026-04-29,973.0,Nashik,Dairy
+O01132,2026-03-29,1087.0,Nagpur,Personal Care
+O00868,2026-03-10,937.0,Nashik,Personal Care
+O01238,2026-04-07,482.0,Aurangabad,Snacks
+O01609,2026-05-06,704.0,Nashik,Snacks
+O01209,2026-04-04,902.0,Jalgaon,Groceries
+O01821,2026-05-22,687.0,Satara,Groceries
+O02346,2026-06-24,592.0,Kolhapur,Vegetables
+O02290,2026-06-21,1979.0,Pune,Personal Care
+O01642,2026-05-09,2282.0,Nagpur,Vegetables
+O01702,2026-05-13,571.0,Mumbai,Snacks
+O00741,2026-03-01,499.0,Kolhapur,Snacks
+O00819,2026-03-07,621.0,Nagpur,Personal Care
+O00573,2026-02-16,1720.0,Nagpur,Groceries
+O00387,2026-02-02,516.0,Aurangabad,Vegetables
+O00496,2026-02-10,1496.0,Nagpur,Vegetables
+O00858,2026-03-10,711.0,Kolhapur,Snacks
+O00634,2026-02-21,1176.0,Kolhapur,Dairy
+O00175,2026-01-17,782.0,Pune,Vegetables
+O01464,2026-04-26,734.0,Jalgaon,Personal Care
+O00266,2026-01-24,990.0,Aurangabad,Vegetables
+O01972,2026-06-01,545.0,Nashik,Snacks
+O00687,2026-02-24,736.0,Amravati,Groceries
+O00452,2026-02-06,801.0,Aurangabad,Snacks
+O00524,2026-02-12,488.0,Solapur,Snacks
+O00086,2026-01-07,877.0,Solapur,Personal Care
+O01190,2026-04-03,1208.0,Pune,Personal Care
+O01948,2026-05-30,966.0,Pune,Groceries
+O01679,2026-05-12,640.0,Nagpur,Personal Care
+O01983,2026-06-01,1257.0,Solapur,Vegetables
+O01924,2026-05-29,586.0,Amravati,Vegetables
+O00365,2026-01-31,938.0,Satara,Groceries
+O01574,2026-05-03,905.0,Amravati,Groceries
+O01271,2026-04-10,933.0,Amravati,Personal Care
+O01765,2026-05-18,697.0,Kolhapur,Vegetables
+O00236,2026-01-21,601.0,Pune,Groceries
+O01549,2026-05-02,1180.0,Pune,Snacks
+O01045,2026-03-24,189.0,Amravati,Groceries
+O00140,2026-01-12,164.0,Pune,Snacks
+O00203,2026-01-18,604.0,Pune,Personal Care
+O01781,2026-05-20,672.0,Pune,Vegetables
+O00610,2026-02-19,1219.0,Pune,Groceries
+O01308,2026-04-12,601.0,Jalgaon,Personal Care
+O00890,2026-03-12,961.0,Kolhapur,Dairy
+O01754,2026-05-16,1777.0,Satara,Personal Care
+O00159,2026-01-14,1280.0,Satara,Groceries
+O02361,2026-06-26,788.0,Kolhapur,Groceries
+O00888,2026-03-12,986.0,Nashik,Vegetables
+O00701,2026-02-25,430.0,Nashik,Dairy
+O02216,2026-06-16,944.0,Pune,Snacks
+O00273,2026-01-25,1106.0,Nashik,Dairy
+O02239,2026-06-18,922.0,Nagpur,Personal Care
+O01261,2026-04-10,735.0,Amravati,Personal Care
+O02401,2026-06-28,930.0,Kolhapur,Personal Care
+O01788,2026-05-20,850.0,Nashik,Dairy
+O00856,2026-03-10,1013.0,Kolhapur,Dairy
+O00406,2026-02-03,555.0,Amravati,Dairy
+O02073,2026-06-06,1733.0,Pune,Snacks
+O01727,2026-05-14,607.0,Jalgaon,Dairy
+O00638,2026-02-21,917.0,Nashik,Personal Care
+O00403,2026-02-03,1089.0,Satara,Dairy
+O00270,2026-01-25,2272.0,Nagpur,Dairy
+O01103,2026-03-28,577.0,Aurangabad,Dairy
+O00885,2026-03-11,1094.0,Solapur,Snacks
+O02232,2026-06-18,1137.0,Satara,Dairy
+O01931,2026-05-29,604.0,Amravati,Personal Care
+O00050,2026-01-04,296.0,Solapur,Dairy
+O00480,2026-02-09,902.0,Aurangabad,Personal Care
+O02424,2026-06-29,694.0,Nagpur,Vegetables
+O01651,2026-05-10,900.0,Satara,Groceries
+O00495,2026-02-10,1153.0,Mumbai,Personal Care
+O00852,2026-03-09,1568.0,Jalgaon,Groceries
+O01279,2026-04-11,1140.0,Aurangabad,Groceries
+O01901,2026-05-27,600.0,Nagpur,Vegetables
+O02334,2026-06-23,739.0,Nagpur,Vegetables
+O01844,2026-05-24,1152.0,Mumbai,Personal Care
+O00116,2026-01-10,795.0,Amravati,Snacks
+O01612,2026-05-07,2800.0,Nashik,Snacks
+O00644,2026-02-21,230.0,Nashik,Dairy
+O00454,2026-02-06,578.0,Satara,Dairy
+O00679,2026-02-23,468.0,Nashik,Dairy
+O01911,2026-05-28,525.0,Nagpur,Dairy
+O01618,2026-05-07,440.0,Aurangabad,Vegetables
+O00493,2026-02-10,1615.0,Jalgaon,Snacks
+O00055,2026-01-05,743.0,Solapur,Personal Care
+O01003,2026-03-21,605.0,Kolhapur,Personal Care
+O00881,2026-03-11,453.0,Aurangabad,Personal Care
+O01100,2026-03-28,545.0,Mumbai,Groceries
+O00614,2026-02-19,185.0,Satara,Dairy
+O00505,2026-02-11,812.0,Kolhapur,Vegetables
+O00212,2026-01-19,352.0,Nagpur,Dairy
+O02259,2026-06-20,918.0,Mumbai,Vegetables
+O01072,2026-03-25,1508.0,Nagpur,Snacks
+O02024,2026-06-04,1285.0,Pune,Dairy
+O00795,2026-03-06,918.0,Satara,Groceries
+O00796,2026-03-06,728.0,Jalgaon,Snacks
+O01741,2026-05-15,662.0,Aurangabad,Vegetables
+O02258,2026-06-20,1341.0,Pune,Snacks
+O00646,2026-02-21,383.0,Kolhapur,Snacks
+O01007,2026-03-21,612.0,Kolhapur,Personal Care
+O00592,2026-02-17,1354.0,Amravati,Personal Care
+O00399,2026-02-03,877.0,Jalgaon,Dairy
+O02062,2026-06-06,1524.0,Aurangabad,Personal Care
+O02350,2026-06-25,322.0,Jalgaon,Vegetables
+O01061,2026-03-25,593.0,Kolhapur,Groceries
+O00530,2026-02-13,602.0,Pune,Vegetables
+O00865,2026-03-10,1019.0,Satara,Vegetables
+O00522,2026-02-12,703.0,Amravati,Vegetables
+O00482,2026-02-09,491.0,Pune,Groceries
+O01000,2026-03-20,774.0,Aurangabad,Dairy
+O01446,2026-04-25,369.0,Amravati,Personal Care
+O00149,2026-01-13,2800.0,Solapur,Dairy
+O01236,2026-04-07,482.0,Jalgaon,Snacks
+O02019,2026-06-03,414.0,Nashik,Groceries
+O02189,2026-06-15,524.0,Aurangabad,Groceries
+O00531,2026-02-13,822.0,Mumbai,Dairy
+O00172,2026-01-16,321.0,Kolhapur,Dairy
+O01259,2026-04-09,829.0,Amravati,Vegetables
+O01779,2026-05-19,598.0,Mumbai,Dairy
+O01450,2026-04-25,646.0,Amravati,Snacks
+O00300,2026-01-26,947.0,Satara,Groceries
+O02288,2026-06-21,520.0,Pune,Snacks
+O01740,2026-05-15,1354.0,Kolhapur,Dairy
+O01737,2026-05-15,611.0,Nashik,Personal Care
+O00649,2026-02-22,784.0,Nashik,Groceries
+O00487,2026-02-10,2800.0,Kolhapur,Personal Care
+O00979,2026-03-19,675.0,Jalgaon,Dairy
+O02026,2026-06-04,1300.0,Aurangabad,Vegetables
+O01858,2026-05-24,907.0,Jalgaon,Snacks
+O01815,2026-05-22,1298.0,Solapur,Vegetables
+O00857,2026-03-10,455.0,Nagpur,Groceries
+O00651,2026-02-22,446.0,Jalgaon,Dairy
+O01365,2026-04-17,1000.0,Pune,Dairy
+O00467,2026-02-07,1005.0,Mumbai,Vegetables
+O00697,2026-02-25,1001.0,Nashik,Vegetables
+O00621,2026-02-20,1489.0,Nagpur,Groceries
+O02168,2026-06-14,387.0,Satara,Groceries
+O01887,2026-05-27,757.0,Kolhapur,Snacks
+O01289,2026-04-11,621.0,Pune,Vegetables
+O01586,2026-05-04,246.0,Kolhapur,Dairy
+O02221,2026-06-17,408.0,Mumbai,Groceries
+O00668,2026-02-23,983.0,Satara,Vegetables
+O00169,2026-01-16,1146.0,Aurangabad,Groceries
+O01690,2026-05-12,844.0,Mumbai,Snacks
+O02306,2026-06-21,649.0,Mumbai,Groceries
+O01943,2026-05-30,1370.0,Kolhapur,Personal Care
+O01135,2026-03-29,797.0,Jalgaon,Personal Care
+O01026,2026-03-22,939.0,Kolhapur,Groceries
+O00510,2026-02-11,648.0,Mumbai,Dairy
+O00944,2026-03-17,221.0,Mumbai,Snacks
+O01553,2026-05-02,532.0,Nagpur,Personal Care
+O01250,2026-04-08,1829.0,Solapur,Personal Care
+O00199,2026-01-18,942.0,Nagpur,Snacks
+O00670,2026-02-23,795.0,Jalgaon,Personal Care
+O00827,2026-03-07,1655.0,Pune,Snacks
+O01543,2026-05-02,1153.0,Nashik,Personal Care
+O02289,2026-06-21,2133.0,Pune,Dairy
+O00147,2026-01-13,1443.0,Nagpur,Snacks
+O02385,2026-06-27,846.0,Amravati,Dairy
+O01348,2026-04-15,499.0,Solapur,Vegetables
+O00547,2026-02-14,519.0,Pune,Personal Care
+O00836,2026-03-08,633.0,Jalgaon,Groceries
+O01566,2026-05-03,424.0,Solapur,Personal Care
+O01018,2026-03-22,517.0,Mumbai,Personal Care
+O01332,2026-04-14,422.0,Pune,Groceries
+O00230,2026-01-21,328.0,Nashik,Snacks
+O00097,2026-01-08,892.0,Pune,Groceries
+O01564,2026-05-03,663.0,Nashik,Vegetables
+O01180,2026-04-02,924.0,Kolhapur,Dairy
+O01590,2026-05-05,585.0,Amravati,Vegetables
+O01442,2026-04-24,784.0,Amravati,Snacks
+O00729,2026-02-28,542.0,Aurangabad,Snacks
+O01575,2026-05-03,1151.0,Jalgaon,Snacks
+O00470,2026-02-07,564.0,Jalgaon,Dairy
+O01778,2026-05-19,1133.0,Solapur,Groceries
+O01649,2026-05-10,677.0,Mumbai,Personal Care
+O02387,2026-06-27,662.0,Pune,Dairy
+O00743,2026-03-01,647.0,Mumbai,Personal Care
+O00525,2026-02-12,1904.0,Nashik,Groceries
+O01091,2026-03-27,1349.0,Amravati,Snacks
+O00523,2026-02-12,732.0,Nashik,Dairy
+O02126,2026-06-12,771.0,Jalgaon,Vegetables
+O00667,2026-02-22,-697.0,Kolhapur,Vegetables
+O00723,2026-02-28,1001.0,Mumbai,Vegetables
+O00643,2026-02-21,453.0,Nagpur,Snacks
+O01527,2026-05-01,274.0,Nagpur,Snacks
+O01915,2026-05-28,1030.0,Amravati,Groceries
+O00325,2026-01-29,968.0,Nagpur,Snacks
+O01682,2026-05-12,1050.0,Nashik,Snacks
+O01607,2026-05-06,746.0,Nagpur,Snacks
+O00546,2026-02-14,2501.0,Satara,Vegetables
+O01742,2026-05-15,277.0,Nashik,Snacks
+O01941,2026-05-30,150.0,Nashik,Personal Care
+O00839,2026-03-08,929.0,Aurangabad,Groceries
+O00863,2026-03-10,1087.0,Jalgaon,Dairy
+O01683,2026-05-12,595.0,Mumbai,Personal Care
+O00039,2026-01-04,231.0,Kolhapur,Dairy
+O00713,2026-02-26,368.0,Pune,Snacks
+O01703,2026-05-13,359.0,Jalgaon,Vegetables
+O00115,2026-01-10,1280.0,Amravati,Snacks
+O01755,2026-05-16,364.0,Kolhapur,Vegetables
+O02022,2026-06-04,548.0,Nashik,Dairy
+O00322,2026-01-28,,Aurangabad,Personal Care
+O00126,2026-01-11,452.0,Satara,Dairy
+O01000,2026-03-20,774.0,Aurangabad,Dairy
+O02187,2026-06-14,579.0,Nagpur,Vegetables
+O00990,2026-03-20,1101.0,Jalgaon,Groceries
+O02004,2026-06-02,679.0,Jalgaon,Personal Care
+O02230,2026-06-18,2228.0,Kolhapur,Personal Care
+O01016,2026-03-22,1160.0,Satara,Snacks
+O01803,2026-05-21,1262.0,Pune,Groceries
+O00034,2026-01-03,543.0,Kolhapur,Snacks
+O02220,2026-06-17,2073.0,Aurangabad,Vegetables
+O01307,2026-04-12,869.0,Jalgaon,Dairy
+O01435,2026-04-24,710.0,Kolhapur,Personal Care
+O00327,2026-01-29,484.0,Mumbai,Groceries
+O01485,2026-04-28,1365.0,Aurangabad,Vegetables
+O01286,2026-04-11,785.0,Jalgaon,Personal Care
+O02304,2026-06-21,615.0,Pune,Snacks
+O01637,2026-05-09,830.0,Satara,Snacks
+O02228,2026-06-17,1055.0,Nashik,Vegetables
+O01396,2026-04-19,624.0,Jalgaon,Dairy
+O00409,2026-02-03,296.0,Pune,Groceries
+O02098,2026-06-09,330.0,Satara,Vegetables
+O00124,2026-01-11,533.0,Pune,Groceries
+O01329,2026-04-14,1059.0,Satara,Vegetables
+O01219,2026-04-04,735.0,Mumbai,Personal Care
+O02312,2026-06-22,813.0,Mumbai,Dairy
+O01125,2026-03-29,1942.0,Mumbai,Vegetables
+O01065,2026-03-25,453.0,Nagpur,Dairy
+O02068,2026-06-06,1070.0,Satara,Dairy
+O02146,2026-06-13,512.0,Pune,Personal Care
+O01251,2026-04-08,684.0,Amravati,Personal Care
+O01436,2026-04-24,927.0,Kolhapur,Vegetables
+O02123,2026-06-11,423.0,Nagpur,Vegetables
+O02177,2026-06-14,672.0,Pune,Groceries
+O00287,2026-01-25,-561.0,Jalgaon,Snacks
+O01899,2026-05-27,402.0,Nashik,Personal Care
+O01547,2026-05-02,832.0,Satara,Vegetables
+O01840,2026-05-24,953.0,Mumbai,Personal Care
+O00968,,1165.0,Satara,Groceries
+O00762,2026-03-02,394.0,Nagpur,Groceries
+O01798,2026-05-21,490.0,Mumbai,Dairy
+O02074,2026-06-06,1164.0,Amravati,Personal Care
+O00738,2026-03-01,498.0,Jalgaon,Snacks
+O01846,2026-05-24,993.0,Pune,Vegetables
+O00087,2026-01-08,1616.0,Aurangabad,Snacks
+O02286,2026-06-21,1083.0,Satara,Snacks
+O00234,2026-01-21,647.0,Aurangabad,Groceries
+O00474,2026-02-09,878.0,Aurangabad,Groceries
+O00264,2026-01-24,556.0,Solapur,Snacks
+O01807,2026-05-21,800.0,Amravati,Personal Care
+O01870,2026-05-25,1093.0,Pune,Personal Care
+O01705,2026-05-13,567.0,Solapur,Dairy
+O00870,2026-03-11,1161.0,Mumbai,Dairy
+O00020,2026-01-02,346.0,Jalgaon,Dairy
+O01258,2026-04-09,1401.0,Satara,Personal Care
+O00173,2026-01-17,476.0,Jalgaon,Snacks
+O01315,2026-04-12,348.0,Aurangabad,Vegetables
+O01228,2026-04-06,1756.0,Solapur,Personal Care
+O01431,2026-04-24,1456.0,Nagpur,Dairy
+O01552,2026-05-02,418.0,Pune,Dairy
+O00913,2026-03-15,1388.0,Pune,Groceries
+O00217,2026-01-19,1165.0,Aurangabad,Personal Care
+O01260,2026-04-09,561.0,Pune,Personal Care
+O00725,2026-02-28,901.0,Nashik,Vegetables
+O00691,2026-02-24,2358.0,Aurangabad,Dairy
+O00949,2026-03-17,1303.0,Solapur,Snacks
+O02203,2026-06-16,356.0,Aurangabad,Groceries
+O02118,2026-06-11,1074.0,Nashik,Vegetables
+O00877,2026-03-11,369.0,Solapur,Snacks
+O01493,2026-04-28,523.0,Mumbai,Vegetables
+O01412,2026-04-21,852.0,Aurangabad,Personal Care
+O00251,2026-01-23,1390.0,Satara,Vegetables
+O00176,2026-01-17,2170.0,Nagpur,Dairy
+O01346,2026-04-15,268.0,Mumbai,Snacks
+O02111,2026-06-09,637.0,Nashik,Vegetables
+O01447,2026-04-25,241.0,Mumbai,Snacks
+O00181,2026-01-17,1199.0,Kolhapur,Dairy
+O01805,2026-05-21,1443.0,Satara,Snacks
+O01628,2026-05-08,696.0,Aurangabad,Groceries
+O00185,2026-01-17,329.0,Nashik,Personal Care
+O00615,2026-02-19,,Amravati,Dairy
+O02353,2026-06-25,564.0,Amravati,Snacks
+O00588,2026-02-17,504.0,Jalgaon,Groceries
+O01463,2026-04-26,571.0,Nashik,Snacks
+O01330,2026-04-14,690.0,Kolhapur,Dairy
+O02094,2026-06-08,1088.0,Nashik,Personal Care
+O02188,2026-06-15,478.0,Solapur,Dairy
+O01862,2026-05-25,902.0,Aurangabad,Dairy
+O01762,2026-05-18,314.0,Nashik,Groceries
+O00662,2026-02-22,1009.0,Kolhapur,Groceries
+O01409,2026-04-21,795.0,Nagpur,Personal Care
+O00201,2026-01-18,389.0,Aurangabad,Personal Care
+O02176,2026-06-14,964.0,Satara,Personal Care
+O02141,2026-06-13,1216.0,Satara,Groceries
+O01214,2026-04-04,1655.0,Satara,Personal Care
+O00745,2026-03-01,509.0,Satara,Dairy
+O00472,2026-02-07,309.0,Satara,Vegetables
+O01947,2026-05-30,1078.0,Nashik,Groceries
+O02328,2026-06-23,940.0,Jalgaon,Personal Care
+O00162,2026-01-14,400.0,Pune,Dairy
+O02036,2026-06-04,440.0,Aurangabad,Groceries
+O02321,2026-06-22,681.0,Amravati,Groceries
+O02155,2026-06-13,356.0,Nashik,Dairy
+O02006,2026-06-03,1334.0,Amravati,Personal Care
+O00791,2026-03-05,1297.0,Solapur,Personal Care
+O01561,2026-05-03,294.0,Amravati,Personal Care
+O00170,2026-01-16,775.0,Amravati,Personal Care
+O01127,2026-03-29,2576.0,Satara,Personal Care
+O01548,2026-05-02,792.0,Nagpur,Snacks
+O00659,2026-02-22,2078.0,Kolhapur,Dairy
+O01666,2026-05-11,1009.0,Nagpur,Groceries
+O00952,2026-03-17,572.0,Nashik,Dairy
+O00772,2026-03-03,743.0,Jalgaon,Personal Care
+O01334,2026-04-14,595.0,Aurangabad,Personal Care
+O01888,2026-05-27,789.0,Amravati,Vegetables
+O00453,2026-02-06,1081.0,Nashik,Snacks
+O01484,2026-04-28,611.0,Pune,Vegetables
+O01255,2026-04-09,1055.0,Nashik,Personal Care
+O00724,2026-02-28,1008.0,Satara,Groceries
+O01648,2026-05-10,1630.0,Amravati,Dairy
+O00247,2026-01-22,2800.0,Jalgaon,Vegetables
+O00062,2026-01-05,319.0,Jalgaon,Dairy
+O02109,2026-06-09,738.0,Kolhapur,Groceries
+O00154,2026-01-14,561.0,Amravati,Snacks
+O01606,2026-05-06,725.0,Mumbai,Dairy
+O01622,2026-05-08,615.0,Mumbai,Dairy
+O01155,2026-03-31,752.0,Aurangabad,Personal Care
+O02153,2026-06-13,886.0,Aurangabad,Groceries
+O00623,2026-02-20,267.0,Nashik,Groceries
+O01233,2026-04-07,407.0,Amravati,Dairy
+O02373,2026-06-27,581.0,Mumbai,Groceries
+O01995,2026-06-02,458.0,Kolhapur,Groceries
+O00438,2026-02-05,489.0,Nagpur,Dairy
+O00166,2026-01-16,456.0,Aurangabad,Dairy
+O02358,2026-06-26,749.0,Satara,Vegetables
+O01150,2026-03-30,1417.0,Nashik,Dairy
+O00200,2026-01-18,886.0,Nagpur,Vegetables
+O00207,2026-01-19,671.0,Satara,Vegetables
+O02301,2026-06-21,1031.0,Aurangabad,Personal Care
+O00271,2026-01-25,1855.0,Satara,Dairy
+O00980,2026-03-19,1018.0,Nashik,Vegetables
+O01588,2026-05-05,821.0,Aurangabad,Groceries
+O01051,2026-03-24,883.0,Jalgaon,Groceries
+O01478,2026-04-27,643.0,Amravati,Vegetables
+O01083,2026-03-26,795.0,Satara,Dairy
+O02406,2026-06-28,559.0,Satara,Vegetables
+O00935,2026-03-17,373.0,Nashik,Groceries
+O00461,2026-02-07,301.0,Amravati,Snacks
+O00538,2026-02-14,789.0,Nagpur,Groceries
+O01640,2026-05-09,814.0,Aurangabad,Personal Care
+O00053,2026-01-05,1038.0,Nagpur,Snacks
+O01859,2026-05-24,543.0,Solapur,Dairy
+O02085,2026-06-07,506.0,Amravati,Personal Care
+O01854,2026-05-24,815.0,Aurangabad,Groceries
+O02430,2026-06-29,851.0,Amravati,Vegetables
+O02169,2026-06-14,210.0,Aurangabad,Vegetables
+O01701,2026-05-13,253.0,Satara,Dairy
+O00898,2026-03-12,2085.0,Solapur,Vegetables
+O00242,2026-01-22,331.0,Jalgaon,Personal Care
+O00946,2026-03-17,396.0,Kolhapur,Vegetables
+O00455,2026-02-06,323.0,Aurangabad,Dairy
+O01386,2026-04-18,1169.0,Satara,Vegetables
+O00907,2026-03-15,583.0,Mumbai,Dairy
+O01689,2026-05-12,912.0,Kolhapur,Vegetables
+O01444,2026-04-25,702.0,Pune,Personal Care
+O01231,2026-04-06,671.0,Kolhapur,Snacks
+O00404,2026-02-03,434.0,Amravati,Personal Care
+O00269,2026-01-25,569.0,Solapur,Dairy
+O00985,2026-03-20,590.0,Pune,Snacks
+O01411,2026-04-21,472.0,Solapur,Personal Care
+O01014,2026-03-22,195.0,Kolhapur,Personal Care
+O00814,2026-03-07,1209.0,Nashik,Personal Care
+O02150,2026-06-13,824.0,Kolhapur,Groceries
+O01860,2026-05-24,248.0,Solapur,Snacks
+O00005,2026-01-01,507.0,Satara,Dairy
+O02113,2026-06-09,1780.0,Solapur,Groceries
+O01043,2026-03-24,1717.0,Aurangabad,Snacks
+O01401,2026-04-20,383.0,Mumbai,Dairy
+O01130,2026-03-29,460.0,Pune,Vegetables
+O00178,2026-01-17,446.0,Solapur,Dairy
+O01217,2026-04-04,1742.0,Satara,Groceries
+O01340,2026-04-15,700.0,Pune,Groceries
+O00832,2026-03-08,246.0,Solapur,Personal Care
+O00430,2026-02-05,1017.0,Amravati,Groceries
+O01015,2026-03-22,283.0,Pune,Dairy
+O00595,2026-02-17,1288.0,Kolhapur,Snacks
+O01012,2026-03-21,518.0,Nagpur,Vegetables
+O02069,2026-06-06,869.0,Satara,Personal Care
+O00107,2026-01-09,759.0,Jalgaon,Vegetables
+O00727,2026-02-28,1061.0,Amravati,Personal Care
+O01655,2026-05-10,589.0,Nashik,Groceries
+O01835,2026-05-23,1370.0,Mumbai,Snacks
+O01601,2026-05-05,789.0,Aurangabad,Groceries
+O00309,2026-01-27,541.0,Kolhapur,Dairy
+O00555,2026-02-14,1287.0,Amravati,Groceries
+O00346,2026-01-30,370.0,Amravati,Vegetables
+O00141,2026-01-12,2037.0,Pune,Vegetables
+O01571,2026-05-03,1059.0,Satara,Dairy
+O02266,2026-06-20,355.0,Nashik,Dairy
+O02196,2026-06-15,751.0,Satara,Vegetables
+O01277,2026-04-11,678.0,Amravati,Dairy
+O01795,2026-05-20,1802.0,Jalgaon,Dairy
+O02157,2026-06-13,638.0,Nashik,Personal Care
+O00463,2026-02-07,693.0,Mumbai,Dairy
+O00445,2026-02-06,821.0,Aurangabad,Personal Care
+O01181,2026-04-02,1189.0,Aurangabad,Dairy
+O00257,2026-01-23,360.0,Jalgaon,Groceries
+O00650,2026-02-22,411.0,Amravati,Groceries
+O01141,2026-03-30,1354.0,Nashik,Snacks
+O01712,2026-05-13,618.0,Pune,Personal Care
+O01970,2026-06-01,928.0,Mumbai,Personal Care
+O02256,2026-06-20,690.0,Nagpur,Snacks
+O01511,2026-04-30,909.0,Amravati,Vegetables
+O01239,2026-04-07,1083.0,Nagpur,Groceries
+O01198,2026-04-03,1229.0,Nagpur,Personal Care
+O01905,2026-05-28,993.0,Aurangabad,Vegetables
+O00764,2026-03-03,466.0,Solapur,Vegetables
+O01734,2026-05-15,574.0,Nagpur,Personal Care
+O00043,2026-01-04,450.0,Aurangabad,Groceries
+O01914,2026-05-28,713.0,Nagpur,Personal Care
+O01310,2026-04-12,918.0,Solapur,Personal Care
+O00498,2026-02-10,696.0,Solapur,Snacks
+O00303,2026-01-27,632.0,Jalgaon,Snacks
+O00717,2026-02-28,555.0,Amravati,Dairy
+O01427,2026-04-23,728.0,Nagpur,Dairy
+O01697,2026-05-13,2080.0,Solapur,Vegetables
+O00932,2026-03-16,2482.0,Satara,Groceries
+O01245,2026-04-08,1006.0,Satara,Personal Care
+O02088,2026-06-07,579.0,Pune,Dairy
+O02156,2026-06-13,1048.0,Amravati,Snacks
+O02332,2026-06-23,1079.0,Amravati,Dairy
+O00526,2026-02-12,1246.0,Nashik,Snacks
+O02233,2026-06-18,408.0,Pune,Dairy
+O02225,2026-06-17,752.0,Mumbai,Personal Care
+O02341,2026-06-24,822.0,Amravati,Vegetables
+O01521,2026-04-30,2144.0,Solapur,Groceries
+O00601,2026-02-18,416.0,Aurangabad,Groceries
+O00136,2026-01-12,1348.0,Amravati,Groceries
+O01670,2026-05-11,2800.0,Aurangabad,Personal Care
+O01695,2026-05-12,2615.0,Satara,Personal Care
+O00921,2026-03-15,1038.0,Aurangabad,Groceries
+O01009,2026-03-21,421.0,Nagpur,Groceries
+O00880,2026-03-11,1621.0,Aurangabad,Dairy
+O01071,2026-03-25,756.0,Nagpur,Dairy
+O01161,2026-03-31,397.0,Satara,Vegetables
+O01719,2026-05-14,773.0,Satara,Groceries
+O02043,2026-06-05,272.0,Mumbai,Vegetables
+O00803,2026-03-06,1108.0,Amravati,Vegetables
+O00035,2026-01-03,1671.0,Amravati,Vegetables
+O01279,2026-04-11,1140.0,Aurangabad,Groceries
+O00180,2026-01-17,464.0,Jalgaon,Snacks
+O00381,2026-02-01,2494.0,Aurangabad,Personal Care
+O02205,2026-06-16,894.0,Amravati,Dairy
+O00535,2026-02-13,659.0,Nashik,Vegetables
+O01959,2026-05-31,708.0,Nagpur,Snacks
+O01883,2026-05-26,1101.0,Amravati,Dairy
+O00003,2026-01-01,1071.0,Nashik,Dairy
+O01707,2026-05-13,2208.0,Pune,Personal Care
+O00886,2026-03-11,790.0,Kolhapur,Personal Care
+O01993,2026-06-02,871.0,Nagpur,Groceries
+O00468,2026-02-07,591.0,Nagpur,Groceries
+O00909,2026-03-15,1878.0,Nagpur,Vegetables
+O01936,2026-05-30,684.0,Solapur,Vegetables
+O00101,2026-01-09,872.0,Jalgaon,Dairy
+O01725,2026-05-14,1671.0,Satara,Snacks
+O02386,2026-06-27,732.0,Jalgaon,Vegetables
+O00354,2026-01-31,653.0,Jalgaon,Groceries
+O00925,2026-03-16,1728.0,Nashik,Personal Care
+O01639,2026-05-09,1203.0,Pune,Dairy
+O00987,2026-03-20,1066.0,Jalgaon,Snacks
+O01801,2026-05-21,553.0,Nagpur,Dairy
+O00930,2026-03-16,1193.0,Mumbai,Groceries
+O02185,2026-06-14,520.0,Nagpur,Personal Care
+O00958,2026-03-18,446.0,Mumbai,Vegetables
+O00215,2026-01-19,352.0,Mumbai,Snacks
+O01693,2026-05-12,1083.0,Pune,Groceries
+O00422,2026-02-04,918.0,Aurangabad,Dairy
+O00503,2026-02-11,527.0,Nagpur,Vegetables
+O01903,2026-05-28,638.0,Nagpur,Dairy
+O00292,2026-01-26,273.0,Amravati,Dairy
+O01938,2026-05-30,530.0,Aurangabad,Personal Care
+O02404,2026-06-28,1028.0,Nashik,Dairy
+O02412,2026-06-29,870.0,Pune,Vegetables
+O01544,2026-05-02,373.0,Amravati,Groceries
+O02072,2026-06-06,1180.0,Satara,Personal Care
+O01962,2026-05-31,1058.0,Nagpur,Vegetables
+O00500,2026-02-10,985.0,Kolhapur,Groceries
+O00275,2026-01-25,1250.0,Amravati,Dairy
+O02042,2026-06-05,745.0,Mumbai,Dairy
+O01423,2026-04-23,354.0,Nashik,Snacks
+O00209,2026-01-19,439.0,Solapur,Dairy
+O02264,2026-06-20,1196.0,Solapur,Personal Care
+O01489,2026-04-28,516.0,Pune,Groceries
+O00787,2026-03-04,822.0,Solapur,Vegetables
+O00253,2026-01-23,431.0,Aurangabad,Snacks
+O00489,2026-02-10,416.0,Jalgaon,Snacks
+O00250,2026-01-22,818.0,Jalgaon,Snacks
+O00426,2026-02-05,912.0,Aurangabad,Dairy
+O01351,2026-04-15,629.0,Aurangabad,Groceries
+O00161,2026-01-14,235.0,Amravati,Groceries
+O00196,2026-01-18,1079.0,Amravati,Personal Care
+O00401,2026-02-03,677.0,Pune,Snacks
+O00464,2026-02-07,561.0,Kolhapur,Vegetables
+O00705,2026-02-25,677.0,Aurangabad,Groceries
+O01855,2026-05-24,533.0,Aurangabad,Snacks
+O01287,2026-04-11,607.0,Aurangabad,Groceries
+O02120,2026-06-11,732.0,Nagpur,Vegetables
+O02342,2026-06-24,579.0,Solapur,Snacks
+O01877,2026-05-26,410.0,Aurangabad,Vegetables
+O01686,2026-05-12,423.0,Kolhapur,Groceries
+O01893,2026-05-27,297.0,Aurangabad,Groceries
+O01811,2026-05-22,671.0,Nagpur,Vegetables
+O01244,2026-04-08,1879.0,Satara,Dairy
+O00164,2026-01-16,1095.0,Aurangabad,Vegetables
+O02154,2026-06-13,273.0,Amravati,Dairy
+O01560,2026-05-03,1446.0,Nagpur,Groceries
+O02086,2026-06-07,350.0,Satara,Groceries
+O00810,2026-03-06,783.0,Nashik,Vegetables
+O00038,2026-01-03,1278.0,Satara,Dairy
+O02136,2026-06-12,522.0,Nagpur,Personal Care
+O01037,2026-03-23,925.0,Jalgaon,Dairy
+O01312,2026-04-12,239.0,Pune,Dairy
+O00551,2026-02-14,589.0,Kolhapur,Dairy
+O01232,2026-04-06,1288.0,Jalgaon,Personal Care
+O01253,2026-04-09,467.0,Pune,Dairy
+O01107,2026-03-28,369.0,Pune,Personal Care
+O02287,2026-06-21,775.0,Solapur,Dairy
+O02316,2026-06-22,243.0,Aurangabad,Personal Care
+O00094,2026-01-08,490.0,Solapur,Groceries
+O00619,2026-02-20,335.0,Aurangabad,Snacks
+O01114,2026-03-29,,Kolhapur,Groceries
+O01295,2026-04-12,1187.0,Amravati,Groceries
+O00834,2026-03-08,1370.0,Amravati,Snacks
+O01170,2026-04-01,717.0,Mumbai,Personal Care
+O01092,2026-03-27,2285.0,Nashik,Personal Care
+O00633,2026-02-21,889.0,Pune,Groceries
+O01328,2026-04-13,943.0,Solapur,Vegetables
+O00703,2026-02-25,287.0,Amravati,Groceries
+O01964,2026-05-31,440.0,Solapur,Personal Care
+O00330,2026-01-29,703.0,Satara,Dairy
+O00419,2026-02-04,517.0,Kolhapur,Personal Care
+O02029,2026-06-04,731.0,Nagpur,Groceries
+O00397,2026-02-02,350.0,Jalgaon,Personal Care
+O02219,2026-06-17,647.0,Nagpur,Vegetables
+O00974,2026-03-19,670.0,Kolhapur,Snacks
+O00125,2026-01-11,816.0,Pune,Snacks
+O00323,2026-01-28,876.0,Solapur,Personal Care
+O00604,2026-02-18,424.0,Solapur,Vegetables
+O01891,2026-05-27,391.0,Amravati,Dairy
+O02395,2026-06-27,269.0,Aurangabad,Snacks
+O00239,2026-01-22,1737.0,Nagpur,Personal Care
+O01234,2026-04-07,486.0,Aurangabad,Personal Care
+O01839,2026-05-23,1111.0,Aurangabad,Dairy
+O01831,2026-05-23,217.0,Pune,Vegetables
+O00473,2026-02-09,1025.0,Jalgaon,Snacks
+O01248,2026-04-08,745.0,Solapur,Groceries
+O02434,2026-06-29,553.0,Jalgaon,Vegetables
+O02370,2026-06-27,,Satara,Vegetables
+O01876,2026-05-26,602.0,Pune,Snacks
+O00456,2026-02-06,835.0,Nagpur,Vegetables
+O02384,2026-06-27,1090.0,Solapur,Groceries
+O01437,2026-04-24,818.0,Mumbai,Dairy
+O02180,2026-06-14,309.0,Nashik,Groceries
+O01360,2026-04-17,1188.0,Aurangabad,Vegetables
+O00996,2026-03-20,305.0,Satara,Personal Care
+O01213,2026-04-04,406.0,Kolhapur,Vegetables
+O02207,2026-06-16,659.0,Nashik,Snacks
+O01093,2026-03-27,439.0,Aurangabad,Groceries
+O00837,2026-03-08,533.0,Nagpur,Snacks
+O02048,2026-06-05,960.0,Satara,Snacks
+O02383,2026-06-27,551.0,Solapur,Snacks
+O02305,2026-06-21,2341.0,Satara,Snacks
+O00420,2026-02-04,1139.0,Kolhapur,Personal Care
+O01819,2026-05-22,776.0,Kolhapur,Groceries
+O00771,2026-03-03,361.0,Solapur,Groceries
+O00095,2026-01-08,1202.0,Mumbai,Dairy
+O00263,2026-01-24,1117.0,Amravati,Snacks
+O00418,2026-02-04,413.0,Mumbai,Personal Care
+O02402,2026-06-28,2625.0,Nagpur,Snacks
+O00892,2026-03-12,535.0,Mumbai,Personal Care
+O02195,2026-06-15,1618.0,Pune,Vegetables
+O01480,2026-04-27,501.0,Satara,Snacks
+O00763,2026-03-03,952.0,Kolhapur,Dairy
+O01069,2026-03-25,379.0,Solapur,Snacks
+O01663,2026-05-11,331.0,Pune,Dairy
+O01171,2026-04-01,918.0,Jalgaon,Snacks
+O01274,,490.0,Nashik,Vegetables
+O00088,2026-01-08,978.0,Jalgaon,Snacks
+O01999,2026-06-02,1101.0,Satara,Groceries
+O00630,2026-02-20,1566.0,Nagpur,Snacks
+O01392,2026-04-19,292.0,Mumbai,Dairy
+O01476,2026-04-27,478.0,Aurangabad,Groceries
+O01772,2026-05-19,1095.0,Aurangabad,Snacks
+O02064,2026-06-06,743.0,Nashik,Snacks
+O00338,2026-01-30,589.0,Amravati,Vegetables
+O01830,2026-05-23,944.0,Pune,Dairy
+O01148,2026-03-30,1435.0,Jalgaon,Vegetables
+O01960,2026-05-31,471.0,Satara,Dairy
+O00099,2026-01-09,1539.0,Pune,Groceries
+O01147,2026-03-30,1554.0,Solapur,Personal Care
+O01953,2026-05-30,472.0,Solapur,Groceries
+O01744,2026-05-16,844.0,Satara,Vegetables
+O01881,2026-05-26,691.0,Nagpur,Dairy
+O00887,2026-03-11,842.0,Jalgaon,Vegetables
+O00844,2026-03-09,1033.0,Nagpur,Personal Care
+O00718,2026-02-28,683.0,Aurangabad,Vegetables
+O01368,2026-04-17,494.0,Nashik,Vegetables
+O01470,2026-04-27,453.0,Kolhapur,Snacks
+O00550,2026-02-14,1097.0,Solapur,Dairy
+O01420,2026-04-23,1039.0,Pune,Snacks
+O01678,2026-05-12,744.0,Pune,Vegetables
+O00919,2026-03-15,705.0,Nagpur,Vegetables
+O02143,2026-06-13,941.0,Solapur,Snacks
+O02127,2026-06-12,1278.0,Kolhapur,Personal Care
+O00188,2026-01-18,1072.0,Jalgaon,Personal Care
+O00030,2026-01-03,603.0,Amravati,Dairy
+O00954,2026-03-18,2800.0,Kolhapur,Vegetables
+O00485,2026-02-10,2670.0,Satara,Groceries
+O00429,2026-02-05,610.0,Nashik,Personal Care
+O00379,2026-02-01,756.0,Aurangabad,Vegetables
+O01567,2026-05-03,732.0,Nashik,Personal Care
+O00491,2026-02-10,1085.0,Amravati,Personal Care
+O01064,2026-03-25,324.0,Pune,Groceries
+O01967,2026-05-31,765.0,Aurangabad,Vegetables
+O01294,2026-04-12,616.0,Amravati,Vegetables
+O01304,2026-04-12,1423.0,Satara,Vegetables
+O01243,2026-04-08,241.0,Jalgaon,Snacks
+O00483,2026-02-09,1293.0,Kolhapur,Vegetables
+O02159,2026-06-13,697.0,Amravati,Vegetables
+O01912,2026-05-28,622.0,Aurangabad,Groceries
+O00696,2026-02-25,463.0,Nagpur,Groceries
+O01956,2026-05-31,2800.0,Satara,Groceries
+O00060,2026-01-05,1795.0,Amravati,Vegetables
+O01372,2026-04-18,793.0,Amravati,Snacks
+O00866,2026-03-10,627.0,Jalgaon,Vegetables
+O00582,2026-02-17,1201.0,Pune,Vegetables
+O01756,2026-05-16,364.0,Satara,Snacks
+O01434,2026-04-24,834.0,Nashik,Snacks
+O02212,2026-06-16,818.0,Nagpur,Groceries
+O00952,2026-03-17,572.0,Nashik,Dairy
+O00221,2026-01-20,598.0,Nagpur,Snacks
+O01790,2026-05-20,1227.0,Solapur,Groceries
+O01178,2026-04-02,542.0,Satara,Groceries
+O01620,2026-05-07,1707.0,Nagpur,Personal Care
+O01357,2026-04-17,801.0,Aurangabad,Dairy
+O02333,2026-06-23,1633.0,Solapur,Snacks
+O00278,2026-01-25,367.0,Mumbai,Dairy
+O02240,2026-06-19,514.0,Amravati,Vegetables
+O02394,2026-06-27,765.0,Mumbai,Snacks
+O01780,2026-05-19,802.0,Jalgaon,Vegetables
+O02012,2026-06-03,627.0,Satara,Groceries
+O01579,2026-05-04,,Jalgaon,Groceries
+O01879,2026-05-26,2785.0,Mumbai,Personal Care
+O01473,2026-04-27,1385.0,Kolhapur,Vegetables
+O01656,2026-05-10,992.0,Pune,Dairy
+O02378,2026-06-27,791.0,Nagpur,Dairy
+O01400,2026-04-20,2800.0,Solapur,Personal Care
+O01200,2026-04-04,347.0,Solapur,Personal Care
+O00145,2026-01-13,323.0,Pune,Personal Care
+O00927,2026-03-16,553.0,Pune,Snacks
+O00720,2026-02-28,638.0,Jalgaon,Personal Care
+O00673,2026-02-23,359.0,Jalgaon,Groceries
+O01300,2026-04-12,806.0,Solapur,Groceries
+O00078,2026-01-07,1040.0,Jalgaon,Personal Care
+O01664,2026-05-11,947.0,Jalgaon,Groceries
+O02138,2026-06-12,695.0,Pune,Snacks
+O01594,2026-05-05,2076.0,Mumbai,Snacks
+O00800,2026-03-06,1091.0,Aurangabad,Dairy
+O02184,2026-06-14,344.0,Satara,Groceries
+O01089,2026-03-27,533.0,Nashik,Snacks
+O01729,2026-05-14,1041.0,Pune,Dairy
+O00335,2026-01-29,920.0,Solapur,Personal Care
+O01301,2026-04-12,1372.0,Jalgaon,Dairy
+O00306,2026-01-27,474.0,Nagpur,Dairy
+O02309,2026-06-22,634.0,Nashik,Dairy
+O01265,,410.0,Satara,Vegetables
+O00901,2026-03-13,889.0,Solapur,Snacks
+O00005,2026-01-01,507.0,Satara,Dairy
+O01082,2026-03-26,735.0,Nagpur,Vegetables
+O00370,2026-01-31,560.0,Solapur,Dairy
+O00460,2026-02-07,1023.0,Aurangabad,Personal Care
+O00635,2026-02-21,357.0,Kolhapur,Groceries
+O00122,2026-01-11,975.0,Solapur,Dairy
+O00106,2026-01-09,634.0,Jalgaon,Dairy
+O02432,2026-06-29,437.0,Aurangabad,Personal Care
+O00144,2026-01-13,775.0,Jalgaon,Snacks
+O00364,2026-01-31,707.0,Aurangabad,Groceries
+O01182,2026-04-02,1726.0,Nagpur,Personal Care
+O02075,2026-06-06,640.0,Nashik,Snacks
+O00018,2026-01-02,394.0,Nagpur,Dairy
+O00992,2026-03-20,935.0,Jalgaon,Dairy
+O01494,2026-04-28,1190.0,Solapur,Personal Care
+O00728,2026-02-28,536.0,Nagpur,Snacks
+O00117,2026-01-10,1127.0,Kolhapur,Snacks
+O00119,2026-01-10,510.0,Kolhapur,Dairy
+O00694,2026-02-24,1182.0,Kolhapur,Vegetables
+O02416,2026-06-29,854.0,Nagpur,Snacks
+O01252,2026-04-09,787.0,Nagpur,Groceries
+O01078,2026-03-26,527.0,Kolhapur,Snacks
+O01968,2026-05-31,905.0,Nashik,Snacks
+O00854,2026-03-09,881.0,Aurangabad,Dairy
+O01145,2026-03-30,1261.0,Amravati,Personal Care
+O00923,2026-03-16,988.0,Nagpur,Snacks
+O02147,2026-06-13,768.0,Amravati,Vegetables
+O01362,2026-04-17,691.0,Kolhapur,Groceries
+O02050,2026-06-05,2800.0,Satara,Personal Care
+O01551,2026-05-02,785.0,Amravati,Vegetables
+O01325,2026-04-13,300.0,Mumbai,Snacks
+O01958,2026-05-31,414.0,Pune,Personal Care
+O00520,2026-02-12,301.0,Solapur,Vegetables
+O02065,2026-06-06,1762.0,Kolhapur,Vegetables
+O01738,2026-05-15,682.0,Nagpur,Snacks
+O02034,2026-06-04,1133.0,Mumbai,Vegetables
+O02299,2026-06-21,885.0,Aurangabad,Vegetables
+O01813,2026-05-22,327.0,Kolhapur,Snacks
+O01766,2026-05-18,1632.0,Mumbai,Groceries
+O00237,2026-01-21,1225.0,Kolhapur,Dairy
+O00361,2026-01-31,924.0,Jalgaon,Snacks
+O02047,2026-06-05,652.0,Nashik,Personal Care
+O02125,2026-06-11,411.0,Nagpur,Personal Care
+O00797,2026-03-06,1867.0,Jalgaon,Vegetables
+O00261,2026-01-24,1218.0,Nagpur,Vegetables
+O01537,2026-05-01,654.0,Satara,Personal Care
+O01904,2026-05-28,684.0,Nashik,Vegetables
+O02285,2026-06-21,548.0,Satara,Groceries
+O02167,2026-06-14,671.0,Nagpur,Snacks
+O01002,2026-03-21,2296.0,Amravati,Dairy
+O00071,2026-01-06,242.0,Mumbai,Dairy
+O00661,2026-02-22,412.0,Pune,Dairy
+O01849,2026-05-24,1171.0,Mumbai,Vegetables
+O00349,2026-01-30,781.0,Mumbai,Dairy
+O02007,,432.0,Satara,Vegetables
+O00681,2026-02-23,864.0,Aurangabad,Dairy
+O02223,2026-06-17,286.0,Nagpur,Snacks
+O01796,2026-05-21,899.0,Nagpur,Personal Care
+O01333,2026-04-14,458.0,Pune,Snacks
+O02420,2026-06-29,867.0,Solapur,Snacks
+O02171,2026-06-14,1163.0,Nagpur,Dairy
+O00012,2026-01-02,329.0,Mumbai,Personal Care
+O00564,2026-02-15,1558.0,Solapur,Snacks
+O00545,2026-02-14,1599.0,Satara,Vegetables
+O00245,2026-01-22,1043.0,Amravati,Personal Care
+O02257,2026-06-20,516.0,Kolhapur,Vegetables
+O01128,2026-03-29,957.0,Jalgaon,Dairy
+O01668,2026-05-11,314.0,Pune,Dairy
+O01221,2026-04-06,981.0,Solapur,Personal Care
+O00654,2026-02-22,556.0,Satara,Vegetables
+O01585,2026-05-04,516.0,Amravati,Snacks
+O01558,2026-05-02,797.0,Satara,Dairy
+O00128,2026-01-11,1071.0,Nashik,Personal Care
+O00057,2026-01-05,1084.0,Aurangabad,Personal Care
+O01327,2026-04-13,1857.0,Satara,Dairy
+O01430,2026-04-24,348.0,Amravati,Snacks
+O02234,2026-06-18,898.0,Nashik,Personal Care
+O00229,2026-01-21,1698.0,Pune,Vegetables
+O01121,2026-03-29,480.0,Satara,Snacks
+O01046,2026-03-24,1024.0,Mumbai,Snacks
+O01768,2026-05-18,454.0,Aurangabad,Snacks
+O02175,2026-06-14,1348.0,Satara,Personal Care
+O01406,2026-04-20,482.0,Satara,Personal Care
+O00964,2026-03-18,718.0,Mumbai,Snacks
+O00393,2026-02-02,1927.0,Amravati,Vegetables
+O01482,2026-04-28,735.0,Pune,Dairy
+O02326,2026-06-23,1114.0,Nagpur,Snacks
+O02078,2026-06-06,710.0,Nashik,Personal Care
+O00684,2026-02-23,1154.0,Pune,Dairy
+O01060,2026-03-24,1101.0,Pune,Snacks
+O01387,2026-04-18,746.0,Mumbai,Dairy
+O00315,2026-01-27,1257.0,Solapur,Dairy
+O01425,2026-04-23,528.0,Solapur,Groceries
+O00103,2026-01-09,506.0,Amravati,Vegetables
+O01542,2026-05-02,702.0,Pune,Vegetables
+O00895,2026-03-12,421.0,Jalgaon,Personal Care
+O02261,2026-06-20,389.0,Nashik,Snacks
+O01739,2026-05-15,857.0,Jalgaon,Personal Care
+O00177,2026-01-17,1531.0,Solapur,Snacks
+O00574,2026-02-16,714.0,Pune,Dairy
+O00092,2026-01-08,732.0,Solapur,Vegetables
+O01241,2026-04-07,511.0,Jalgaon,Snacks
+O02186,2026-06-14,150.0,Satara,Vegetables
+O01188,2026-04-03,1012.0,Nashik,Groceries
+O02319,2026-06-22,917.0,Satara,Vegetables
+O01646,2026-05-10,883.0,Amravati,Personal Care
+O02241,2026-06-19,1009.0,Solapur,Personal Care
+O01377,2026-04-18,749.0,Solapur,Vegetables
+O00318,2026-01-28,435.0,Kolhapur,Groceries
+O02344,2026-06-24,751.0,Mumbai,Vegetables
+O01144,2026-03-30,359.0,Mumbai,Dairy
+O00011,2026-01-02,629.0,Kolhapur,Dairy
+O02311,2026-06-22,408.0,Satara,Dairy
+O01099,2026-03-28,783.0,Nashik,Dairy
+O01531,2026-05-01,525.0,Jalgaon,Personal Care
+O00389,2026-02-02,1068.0,Nashik,Snacks
+O00205,2026-01-19,646.0,Aurangabad,Groceries
+O01050,2026-03-24,395.0,Aurangabad,Personal Care
+O01305,2026-04-12,896.0,Aurangabad,Dairy
+O02237,2026-06-18,570.0,Satara,Snacks
+O01720,2026-05-14,411.0,Jalgaon,Vegetables
+O01399,2026-04-20,460.0,Mumbai,Snacks
+O01506,2026-04-29,547.0,Nagpur,Personal Care
+O00914,2026-03-15,965.0,Satara,Personal Care
+O02392,2026-06-27,887.0,Jalgaon,Snacks
+O01205,2026-04-04,800.0,Pune,Snacks
+O02399,2026-06-28,736.0,Nashik,Vegetables
+O00281,2026-01-25,1082.0,Nagpur,Groceries
+O02249,2026-06-19,709.0,Aurangabad,Groceries
+O00360,2026-01-31,554.0,Amravati,Personal Care
+O00070,2026-01-06,1331.0,Jalgaon,Groceries
+O01945,2026-05-30,206.0,Satara,Personal Care
+O02020,2026-06-03,686.0,Aurangabad,Vegetables
+O01191,2026-04-03,977.0,Mumbai,Personal Care
+O00637,2026-02-21,867.0,Satara,Dairy
+O02218,2026-06-17,650.0,Nashik,Vegetables
+O02366,2026-06-26,979.0,Jalgaon,Dairy
+O02015,2026-06-03,1196.0,Satara,Vegetables
+O01077,2026-03-25,459.0,Nashik,Snacks
+O00945,2026-03-17,845.0,Jalgaon,Snacks
+O02262,2026-06-20,755.0,Nashik,Snacks
+O01895,2026-05-27,980.0,Amravati,Groceries
+O00846,2026-03-09,421.0,Jalgaon,Groceries
+O00842,2026-03-09,583.0,Aurangabad,Personal Care
+O01254,2026-04-09,879.0,Kolhapur,Vegetables
+O00807,2026-03-06,1772.0,Nagpur,Dairy
+O01356,2026-04-17,1060.0,Mumbai,Groceries
+O00716,2026-02-28,534.0,Aurangabad,Personal Care
+O01085,2026-03-26,2800.0,Nagpur,Vegetables
+O00294,2026-01-26,881.0,Solapur,Groceries
+O00100,2026-01-09,1644.0,Nashik,Groceries
+O01515,2026-04-30,560.0,Jalgaon,Vegetables
+O01166,2026-04-01,976.0,Jalgaon,Vegetables
+O02110,2026-06-09,954.0,Amravati,Snacks
+O00421,2026-02-04,802.0,Mumbai,Groceries
+O01603,2026-05-06,302.0,Aurangabad,Vegetables
+O01247,2026-04-08,1104.0,Jalgaon,Dairy
+O01726,2026-05-14,208.0,Kolhapur,Groceries
+O00401,2026-02-03,677.0,Pune,Snacks
+O01451,2026-04-25,451.0,Jalgaon,Groceries
+O01614,2026-05-07,1328.0,Aurangabad,Dairy
+O00258,2026-01-23,285.0,Satara,Personal Care
+O01454,2026-04-25,404.0,Jalgaon,Dairy
+O00722,2026-02-28,937.0,Satara,Dairy
+O00813,2026-03-07,764.0,Nagpur,Dairy
+O00626,2026-02-20,1150.0,Kolhapur,Vegetables
+O01424,2026-04-23,856.0,Pune,Vegetables
+O00168,2026-01-16,341.0,Solapur,Groceries
+O01361,2026-04-17,687.0,Pune,Dairy
+O01407,2026-04-20,932.0,Pune,Personal Care
+O01140,2026-03-30,846.0,Solapur,Groceries
+O01873,2026-05-25,2480.0,Jalgaon,Dairy
+O02250,2026-06-19,907.0,Nashik,Groceries
+O01448,2026-04-25,651.0,Mumbai,Groceries
+O01344,2026-04-15,459.0,Nagpur,Dairy
+O00121,2026-01-11,1500.0,Pune,Vegetables
+O02172,2026-06-14,1126.0,Jalgaon,Snacks
+O02415,2026-06-29,2222.0,Pune,Dairy
+O01874,2026-05-25,547.0,Solapur,Vegetables
+O01469,2026-04-27,649.0,Amravati,Snacks
+O01208,,598.0,Mumbai,Personal Care
+O00048,2026-01-04,1072.0,Satara,Groceries
+O02268,2026-06-20,473.0,Nagpur,Personal Care
+O00339,2026-01-30,746.0,Nagpur,Vegetables
+O01724,2026-05-14,980.0,Pune,Dairy
+O00783,2026-03-04,2136.0,Nagpur,Snacks
+O01421,2026-04-23,1017.0,Jalgaon,Personal Care
+O00462,2026-02-07,759.0,Solapur,Vegetables
+O01212,2026-04-04,824.0,Pune,Vegetables
+O00948,2026-03-17,364.0,Amravati,Groceries
+O00529,2026-02-13,1999.0,Kolhapur,Snacks
+O01288,2026-04-11,734.0,Nashik,Dairy
+O00861,2026-03-10,1085.0,Satara,Groceries
+O01321,2026-04-13,392.0,Mumbai,Vegetables
+O01264,2026-04-10,1643.0,Mumbai,Vegetables
+O00710,2026-02-26,538.0,Mumbai,Dairy
+O01794,2026-05-20,750.0,Pune,Groceries
+O00504,2026-02-11,574.0,Satara,Personal Care
+O02009,2026-06-03,783.0,Solapur,Snacks
+O01483,2026-04-28,1082.0,Mumbai,Vegetables
+O00584,2026-02-17,1715.0,Nashik,Groceries
+O01520,2026-04-30,1079.0,Kolhapur,Vegetables
+O01216,2026-04-04,962.0,Nashik,Dairy
+O01518,2026-04-30,1458.0,Pune,Dairy
+O00920,2026-03-15,627.0,Jalgaon,Dairy
+O00747,2026-03-01,1445.0,Solapur,Dairy
+O01816,2026-05-22,550.0,Amravati,Dairy
+O02390,2026-06-27,1860.0,Mumbai,Vegetables
+O01152,2026-03-31,312.0,Pune,Snacks
+O02284,2026-06-21,672.0,Kolhapur,Snacks
+O00490,2026-02-10,608.0,Nashik,Dairy
+O00806,2026-03-06,1019.0,Amravati,Snacks
+O02379,2026-06-27,739.0,Jalgaon,Snacks
+O00320,2026-01-28,688.0,Amravati,Dairy
+O01776,2026-05-19,1150.0,Solapur,Dairy
+O01787,2026-05-20,783.0,Kolhapur,Vegetables
+O00874,2026-03-11,510.0,Aurangabad,Groceries
+O01817,2026-05-22,704.0,Jalgaon,Groceries
+O00905,2026-03-13,608.0,Pune,Vegetables
+O00552,2026-02-14,527.0,Nashik,Groceries
+O01136,2026-03-29,658.0,Jalgaon,Snacks
+O01708,2026-05-13,339.0,Nashik,Snacks
+O00513,2026-02-11,378.0,Kolhapur,Dairy
+O02027,2026-06-04,1132.0,Kolhapur,Snacks
+O01495,2026-04-28,822.0,Satara,Dairy
+O00739,2026-03-01,861.0,Aurangabad,Snacks
+O02352,2026-06-25,1302.0,Nagpur,Dairy
+O00609,2026-02-19,257.0,Amravati,Dairy
+O01842,2026-05-24,855.0,Solapur,Vegetables
+O01070,2026-03-25,1097.0,Nagpur,Vegetables
+O00262,2026-01-24,875.0,Mumbai,Personal Care
+O01118,2026-03-29,1231.0,Mumbai,Personal Care
+O00575,2026-02-16,1514.0,Aurangabad,Dairy
+O01716,2026-05-14,1730.0,Pune,Groceries
+O02055,2026-06-06,741.0,Nagpur,Dairy
+O00525,2026-02-12,1904.0,Nashik,Groceries
+O00702,2026-02-25,1010.0,Nagpur,Dairy
+O00554,2026-02-14,275.0,Nashik,Dairy
+O01318,2026-04-13,919.0,Pune,Personal Care
+O01056,2026-03-24,1245.0,Amravati,Groceries
+O02071,2026-06-06,663.0,Jalgaon,Vegetables
+O00768,2026-03-03,698.0,Nashik,Groceries
+O00396,2026-02-02,874.0,Nashik,Personal Care
+O02039,2026-06-05,1143.0,Solapur,Vegetables
+O01422,2026-04-23,610.0,Mumbai,Personal Care
+O00991,2026-03-20,528.0,Jalgaon,Personal Care
+O00160,2026-01-14,1402.0,Solapur,Personal Care
+O01833,2026-05-23,380.0,Nashik,Vegetables
+O00373,2026-02-01,671.0,Nashik,Snacks
+O02310,2026-06-22,510.0,Nashik,Vegetables
+O00437,2026-02-05,1427.0,Aurangabad,Snacks
+O00933,2026-03-16,410.0,Pune,Groceries
+O02095,2026-06-08,1898.0,Nashik,Dairy
+O02003,2026-06-02,883.0,Jalgaon,Vegetables
+O01101,2026-03-28,596.0,Nashik,Vegetables
+O01176,2026-04-02,724.0,Solapur,Personal Care
+O00883,2026-03-11,915.0,Pune,Snacks
+O00238,2026-01-22,995.0,Pune,Vegetables
+O00829,2026-03-08,701.0,Satara,Dairy
+O00256,2026-01-23,332.0,Mumbai,Vegetables
+O01631,2026-05-08,1437.0,Jalgaon,Vegetables
+O02151,2026-06-13,1277.0,Jalgaon,Personal Care
+O00963,2026-03-18,839.0,Nagpur,Vegetables
+O01896,2026-05-27,782.0,Kolhapur,Groceries
+O02211,2026-06-16,1342.0,Jalgaon,Snacks
+O00090,2026-01-08,626.0,Solapur,Snacks
+O00766,2026-03-03,809.0,Kolhapur,Vegetables
+O02313,2026-06-22,956.0,Pune,Personal Care
+O02049,2026-06-05,311.0,Kolhapur,Dairy
+O00516,2026-02-12,1738.0,Jalgaon,Groceries
+O02103,2026-06-09,586.0,Kolhapur,Dairy
+O02429,2026-06-29,585.0,Aurangabad,Snacks
+O00423,2026-02-04,1218.0,Kolhapur,Personal Care
+O00226,2026-01-20,803.0,Amravati,Groceries
+O00817,2026-03-07,841.0,Aurangabad,Vegetables
+O02325,2026-06-23,583.0,Kolhapur,Snacks
+O00967,2026-03-18,394.0,Amravati,Personal Care
+O01306,2026-04-12,1190.0,Jalgaon,Personal Care
+O00760,2026-03-02,559.0,Satara,Personal Care
+O01587,2026-05-05,493.0,Pune,Dairy
+O01752,2026-05-16,328.0,Satara,Personal Care
+O01595,2026-05-05,240.0,Jalgaon,Dairy
+O01721,2026-05-14,411.0,Solapur,Dairy
+O01038,2026-03-23,1116.0,Satara,Vegetables
+O02122,2026-06-11,812.0,Jalgaon,Vegetables
+O00025,2026-01-03,718.0,Nagpur,Groceries
+O00158,2026-01-14,704.0,Kolhapur,Dairy
+O02145,2026-06-13,937.0,Jalgaon,Vegetables
+O01397,2026-04-19,642.0,Jalgaon,Groceries
+O00146,2026-01-13,827.0,Pune,Vegetables
+O01154,2026-03-31,304.0,Nagpur,Groceries
+O02340,2026-06-24,2800.0,Amravati,Snacks
+O01440,2026-04-24,721.0,Nashik,Dairy
+O00443,2026-02-06,597.0,Pune,Snacks
+O01008,2026-03-21,723.0,Nashik,Dairy
+O01935,2026-05-30,2035.0,Solapur,Personal Care
+O01004,2026-03-21,894.0,Kolhapur,Snacks
+O01157,2026-03-31,1002.0,Jalgaon,Personal Care
+O01867,2026-05-25,952.0,Jalgaon,Dairy
+O00029,2026-01-03,1045.0,Nagpur,Dairy
+O01706,2026-05-13,1086.0,Mumbai,Snacks
+O01568,2026-05-03,1657.0,Mumbai,Dairy
+O00926,2026-03-16,1019.0,Satara,Personal Care
+O01852,2026-05-24,1103.0,Satara,Personal Care
+O00416,2026-02-04,675.0,Nashik,Vegetables
+O01074,2026-03-25,575.0,Solapur,Dairy
+O00412,2026-02-03,929.0,Mumbai,Snacks
+O01331,2026-04-14,1331.0,Satara,Personal Care
+O01988,2026-06-02,472.0,Satara,Snacks
+O01872,2026-05-25,916.0,Nagpur,Dairy
+O00324,2026-01-29,1116.0,Kolhapur,Personal Care
+O00293,2026-01-26,306.0,Kolhapur,Vegetables
+O00975,2026-03-19,694.0,Aurangabad,Dairy
+O01298,2026-04-12,1753.0,Kolhapur,Snacks
+O02166,2026-06-14,679.0,Aurangabad,Snacks
+O00853,2026-03-09,734.0,Aurangabad,Groceries
+O01459,2026-04-26,688.0,Satara,Vegetables
+O00714,2026-02-26,947.0,Nagpur,Snacks
+O02140,2026-06-12,660.0,Amravati,Dairy
+O02423,2026-06-29,1138.0,Kolhapur,Vegetables
+O00081,2026-01-07,1843.0,Kolhapur,Groceries
+O00216,2026-01-19,436.0,Kolhapur,Groceries
+O02163,2026-06-13,2067.0,Aurangabad,Snacks
+O00579,2026-02-16,639.0,Nagpur,Vegetables
+O01749,2026-05-16,1606.0,Kolhapur,Dairy
+O01358,2026-04-17,319.0,Nagpur,Personal Care
+O01429,2026-04-24,566.0,Solapur,Dairy
+O00027,2026-01-03,598.0,Mumbai,Groceries
+O01853,2026-05-24,721.0,Kolhapur,Vegetables
+O00671,2026-02-23,736.0,Amravati,Dairy
+O00187,2026-01-17,563.0,Nashik,Dairy
+O00628,2026-02-20,1336.0,Satara,Vegetables
+O02142,2026-06-13,623.0,Kolhapur,Groceries
+O00918,2026-03-15,508.0,Satara,Personal Care
+O00664,2026-02-22,1558.0,Jalgaon,Snacks
+O01296,2026-04-12,477.0,Aurangabad,Personal Care
+O01020,2026-03-22,1310.0,Kolhapur,Vegetables
+O01885,2026-05-26,908.0,Solapur,Snacks
+O00446,2026-02-06,453.0,Nashik,Vegetables
+O00749,2026-03-01,477.0,Mumbai,Groceries
+O02106,2026-06-09,510.0,Satara,Snacks
+O01160,2026-03-31,1016.0,Nashik,Vegetables
+O00153,2026-01-14,869.0,Satara,Dairy
+O00353,2026-01-30,1111.0,Aurangabad,Vegetables
+O01174,2026-04-02,664.0,Amravati,Vegetables
+O01455,2026-04-25,1162.0,Mumbai,Groceries
+O01189,2026-04-03,1635.0,Nagpur,Vegetables
+O00674,2026-02-23,555.0,Solapur,Dairy
+O00447,2026-02-06,789.0,Nashik,Groceries
+O00765,2026-03-03,676.0,Kolhapur,Personal Care
+O02035,2026-06-04,1242.0,Mumbai,Snacks
+O01576,2026-05-03,475.0,Mumbai,Snacks
+O02148,2026-06-13,484.0,Solapur,Personal Care
+O00543,2026-02-14,1675.0,Jalgaon,Vegetables
+O01760,2026-05-18,557.0,Mumbai,Groceries
+O01525,2026-05-01,448.0,Aurangabad,Groceries
+O02238,2026-06-18,1506.0,Nagpur,Vegetables
+O01187,2026-04-02,469.0,Mumbai,Snacks
+O00706,2026-02-25,1010.0,Satara,Snacks
+O02133,2026-06-12,1837.0,Satara,Vegetables
+O01986,2026-06-01,2480.0,Nagpur,Snacks
+O01824,2026-05-23,836.0,Satara,Dairy
+O02348,2026-06-24,923.0,Nashik,Dairy
+O01146,2026-03-30,540.0,Nashik,Dairy
+O00823,2026-03-07,1294.0,Kolhapur,Personal Care
+O02181,2026-06-14,1138.0,Kolhapur,Snacks
+O01229,2026-04-06,635.0,Mumbai,Personal Care
+O02345,2026-06-24,2800.0,Nagpur,Vegetables
+O01652,2026-05-10,1623.0,Nagpur,Groceries
+O00953,2026-03-18,1201.0,Nagpur,Personal Care
+O01461,2026-04-26,493.0,Pune,Groceries
+O00402,2026-02-03,630.0,Kolhapur,Groceries
+O00135,2026-01-12,1290.0,Solapur,Dairy
+O00781,2026-03-04,623.0,Satara,Dairy
+O01843,2026-05-24,1004.0,Satara,Snacks
+O00999,2026-03-20,1225.0,Nagpur,Snacks
+O00061,2026-01-05,340.0,Aurangabad,Personal Care
+O00833,2026-03-08,1710.0,Pune,Personal Care
+O01415,2026-04-21,704.0,Jalgaon,Dairy
+O00774,2026-03-03,847.0,Aurangabad,Snacks
+O00319,2026-01-28,2777.0,Solapur,Dairy
+O00024,2026-01-02,891.0,Aurangabad,Snacks
+O00726,2026-02-28,444.0,Nagpur,Groceries
+O00134,2026-01-11,1405.0,Nagpur,Groceries
+O01352,2026-04-16,2216.0,Satara,Dairy
+O00001,,971.0,Amravati,Groceries
+O01320,2026-04-13,683.0,Amravati,Snacks
+O01784,2026-05-20,422.0,Kolhapur,Vegetables
+O01474,2026-04-27,455.0,Nashik,Dairy
+O01369,2026-04-17,434.0,Mumbai,Groceries
+O01793,2026-05-20,2409.0,Mumbai,Groceries
+O02063,2026-06-06,1370.0,Kolhapur,Groceries
+O00023,2026-01-02,1656.0,Solapur,Personal Care
+O02376,2026-06-27,866.0,Pune,Dairy
+O01908,2026-05-28,574.0,Amravati,Personal Care
+O01203,2026-04-04,294.0,Kolhapur,Groceries
+O02160,2026-06-13,471.0,Nagpur,Dairy
+O02411,2026-06-28,747.0,Aurangabad,Groceries
+O02222,2026-06-17,1934.0,Solapur,Groceries
+O02030,2026-06-04,1139.0,Solapur,Dairy
+O01597,2026-05-05,710.0,Aurangabad,Dairy
+O01944,2026-05-30,1398.0,Pune,Groceries
+O00291,2026-01-26,-367.0,Satara,Dairy
+O00754,2026-03-01,418.0,Amravati,Vegetables
+O02279,2026-06-20,2800.0,Satara,Groceries
+O00308,2026-01-27,1225.0,Pune,Snacks
+O02242,2026-06-19,1179.0,Kolhapur,Groceries
+O00031,2026-01-03,1300.0,Pune,Snacks
+O00641,2026-02-21,1285.0,Jalgaon,Personal Care
+O02231,2026-06-18,1486.0,Satara,Personal Care
+O00539,2026-02-14,616.0,Pune,Groceries
+O01443,2026-04-24,713.0,Mumbai,Dairy
+O00751,2026-03-01,713.0,Pune,Personal Care
+O00502,2026-02-11,686.0,Amravati,Vegetables
+O01669,2026-05-11,2800.0,Nagpur,Snacks
+O02089,2026-06-07,1267.0,Mumbai,Snacks
+O01898,2026-05-27,1941.0,Nashik,Personal Care
+O00392,2026-02-02,819.0,Mumbai,Snacks
+O01894,2026-05-27,745.0,Aurangabad,Personal Care
+O00390,2026-02-02,822.0,Kolhapur,Vegetables
+O00274,2026-01-25,821.0,Solapur,Snacks
+O02374,2026-06-27,1166.0,Nagpur,Groceries
+O01439,2026-04-24,1562.0,Mumbai,Vegetables
+O02107,2026-06-09,1182.0,Aurangabad,Personal Care
+O00988,2026-03-20,1659.0,Pune,Vegetables
+O00385,2026-02-02,732.0,Nagpur,Personal Care
+O00820,2026-03-07,1411.0,Nashik,Dairy
+O02108,2026-06-09,488.0,Aurangabad,Personal Care
+O01785,2026-05-20,310.0,Aurangabad,Snacks
+O00793,2026-03-05,767.0,Nashik,Personal Care
+O01384,2026-04-18,483.0,Kolhapur,Vegetables
+O02302,2026-06-21,1184.0,Nagpur,Personal Care
+O01123,2026-03-29,295.0,Nashik,Groceries
+O02246,2026-06-19,767.0,Nashik,Groceries
+O02204,2026-06-16,806.0,Amravati,Vegetables
+O01175,2026-04-02,694.0,Jalgaon,Snacks
+O01033,2026-03-23,389.0,Nashik,Groceries
+O00663,2026-02-22,1598.0,Aurangabad,Vegetables
+O01789,2026-05-20,274.0,Pune,Vegetables
+O00255,2026-01-23,392.0,Amravati,Snacks
+O02104,2026-06-09,441.0,Mumbai,Groceries
+O00096,2026-01-08,384.0,Solapur,Vegetables
+O01909,2026-05-28,498.0,Pune,Personal Care
+O00776,2026-03-04,360.0,Nagpur,Vegetables
+O01303,2026-04-12,378.0,Kolhapur,Personal Care
+O01343,2026-04-15,1485.0,Satara,Vegetables
+O00466,2026-02-07,1352.0,Nashik,Snacks
+O00431,2026-02-05,553.0,Nashik,Personal Care
+O02245,2026-06-19,875.0,Mumbai,Groceries
+O00899,2026-03-13,608.0,Kolhapur,Groceries
+O00067,2026-01-05,684.0,Pune,Vegetables
+O01916,2026-05-28,2167.0,Nagpur,Groceries
+O00174,2026-01-17,797.0,Nagpur,Dairy
+O00591,2026-02-17,760.0,Satara,Snacks
+O00889,2026-03-12,1005.0,Aurangabad,Personal Care
+O02161,2026-06-13,618.0,Pune,Vegetables
+O00019,2026-01-02,793.0,Solapur,Personal Care
+O01990,2026-06-02,910.0,Kolhapur,Snacks
+O00137,2026-01-12,522.0,Satara,Vegetables
+O01773,2026-05-19,280.0,Nashik,Groceries
+O01457,2026-04-25,457.0,Amravati,Vegetables
+O00352,2026-01-30,1538.0,Nagpur,Dairy
+O00518,2026-02-12,438.0,Solapur,Dairy
+O01504,2026-04-29,1587.0,Satara,Groceries
+O00511,2026-02-11,716.0,Kolhapur,Groceries
+O01073,2026-03-25,791.0,Solapur,Dairy
+O01621,2026-05-08,994.0,Kolhapur,Groceries
+O00913,2026-03-15,1388.0,Pune,Groceries
+O00112,2026-01-10,1242.0,Solapur,Personal Care
+O00367,2026-01-31,399.0,Pune,Snacks
+O00334,2026-01-29,246.0,Satara,Dairy
+O02016,2026-06-03,300.0,Amravati,Dairy
+O00971,2026-03-19,665.0,Solapur,Dairy
+O01539,2026-05-01,541.0,Solapur,Dairy
+O00784,2026-03-04,1260.0,Satara,Vegetables
+O00515,2026-02-12,1395.0,Mumbai,Dairy
+O02200,2026-06-15,613.0,Nagpur,Dairy
+O01055,2026-03-24,800.0,Nagpur,Vegetables
+O00951,2026-03-17,1146.0,Nashik,Dairy
+O00246,2026-01-22,499.0,Aurangabad,Groceries
+O01743,2026-05-16,564.0,Pune,Personal Care
+O01582,2026-05-04,1710.0,Kolhapur,Snacks
+O01857,2026-05-24,732.0,Nagpur,Dairy
+O00448,2026-02-06,960.0,Pune,Vegetables
+O00355,2026-01-31,494.0,Jalgaon,Personal Care
+O00407,2026-02-03,458.0,Nashik,Personal Care
+O00118,2026-01-10,479.0,Nashik,Dairy
+O01992,2026-06-02,1058.0,Nagpur,Personal Care
+O02144,2026-06-13,911.0,Jalgaon,Snacks
+O01498,2026-04-28,682.0,Satara,Dairy
+O01086,2026-03-27,557.0,Nagpur,Snacks
+O00240,,2286.0,Kolhapur,Personal Care
+O01022,2026-03-22,604.0,Jalgaon,Dairy
+O00779,2026-03-04,1829.0,Nagpur,Personal Care
+O01984,2026-06-01,1222.0,Kolhapur,Personal Care
+O02304,2026-06-21,615.0,Pune,Snacks
+O00436,2026-02-05,185.0,Solapur,Vegetables
+O01605,2026-05-06,372.0,Nagpur,Dairy
+O01961,2026-05-31,1355.0,Pune,Dairy
+O02193,2026-06-15,707.0,Pune,Dairy
+O02213,2026-06-16,1154.0,Amravati,Personal Care
+O01889,2026-05-27,1122.0,Nagpur,Personal Care
+O01199,2026-04-03,2234.0,Solapur,Groceries
+O00304,2026-01-27,712.0,Amravati,Groceries
+O00206,2026-01-19,1009.0,Nagpur,Vegetables
+O02265,2026-06-20,578.0,Nashik,Groceries
+O02077,2026-06-06,-475.0,Satara,Dairy
+O00193,2026-01-18,822.0,Amravati,Dairy
+O00374,2026-02-01,1628.0,Pune,Dairy
+O01500,2026-04-29,663.0,Jalgaon,Snacks
+O01847,2026-05-24,527.0,Mumbai,Dairy
+O02382,2026-06-27,2303.0,Amravati,Dairy
+O01650,2026-05-10,2037.0,Aurangabad,Snacks
+O00566,2026-02-15,696.0,Aurangabad,Personal Care
+O00603,2026-02-18,264.0,Jalgaon,Groceries
+O00658,2026-02-22,572.0,Pune,Snacks
+O02101,2026-06-09,1651.0,Pune,Groceries
+O02389,2026-06-27,1211.0,Jalgaon,Vegetables
+O01371,2026-04-17,437.0,Pune,Snacks
+O01550,2026-05-02,1023.0,Nagpur,Groceries
+O00395,2026-02-02,1203.0,Pune,Personal Care
+O01850,2026-05-24,233.0,Aurangabad,Snacks
+O02375,2026-06-27,406.0,Nashik,Vegetables
+O02000,2026-06-02,1129.0,Satara,Groceries
+O01284,2026-04-11,443.0,Nashik,Snacks
+O00241,2026-01-22,619.0,Kolhapur,Vegetables
+O02209,2026-06-16,599.0,Jalgaon,Personal Care
+O01680,2026-05-12,541.0,Satara,Groceries
+O01980,2026-06-01,1065.0,Jalgaon,Groceries
+O00653,2026-02-22,1117.0,Satara,Groceries
+O01775,2026-05-19,706.0,Solapur,Snacks
+O01685,2026-05-12,367.0,Nashik,Dairy
+O01920,2026-05-29,620.0,Nagpur,Dairy
+O01875,2026-05-26,877.0,Pune,Vegetables
+O00378,2026-02-01,1102.0,Kolhapur,Groceries
+O00398,2026-02-02,608.0,Amravati,Snacks
+O01028,2026-03-22,284.0,Mumbai,Snacks
+O02040,2026-06-05,520.0,Amravati,Groceries
+O01456,2026-04-25,2742.0,Nagpur,Dairy
+O00571,2026-02-16,642.0,Jalgaon,Groceries
+O01827,2026-05-23,1053.0,Jalgaon,Dairy
+O01029,2026-03-22,588.0,Aurangabad,Snacks
+O01410,2026-04-21,930.0,Nagpur,Vegetables
+O01408,2026-04-20,1162.0,Solapur,Dairy
+O01886,2026-05-26,504.0,Solapur,Groceries
+O00302,2026-01-26,546.0,Kolhapur,Personal Care
+O01971,2026-06-01,783.0,Pune,Snacks
+O02041,2026-06-05,680.0,Aurangabad,Personal Care
+O00133,2026-01-11,756.0,Jalgaon,Personal Care
+O00896,2026-03-12,775.0,Aurangabad,Dairy
+O01681,2026-05-12,998.0,Nagpur,Snacks
+O02028,2026-06-04,1605.0,Satara,Dairy
+O02377,2026-06-27,590.0,Satara,Dairy
+O02162,2026-06-13,1197.0,Nagpur,Snacks
+O02182,2026-06-14,1609.0,Amravati,Snacks
+O01034,2026-03-23,847.0,Jalgaon,Groceries
+O02433,2026-06-29,-748.0,Nagpur,Vegetables
+O02409,2026-06-28,739.0,Nagpur,Groceries
+O00669,2026-02-23,940.0,Solapur,Dairy
+O02367,2026-06-26,682.0,Pune,Vegetables
+O00313,2026-01-27,1343.0,Pune,Groceries
+O02303,2026-06-21,1157.0,Mumbai,Dairy
+O01263,2026-04-10,1242.0,Kolhapur,Snacks
+O00432,2026-02-05,752.0,Pune,Snacks
+O00583,2026-02-17,1612.0,Mumbai,Groceries
+O01011,2026-03-21,976.0,Nashik,Dairy
+O00017,2026-01-02,397.0,Nagpur,Personal Care
+O00532,2026-02-13,0.0,Pune,Dairy
+O01491,2026-04-28,1556.0,Kolhapur,Personal Care
+O00074,2026-01-06,900.0,Pune,Snacks
+O01930,2026-05-29,1310.0,Kolhapur,Snacks
+O00973,2026-03-19,1243.0,Mumbai,Dairy
+O01096,2026-03-28,572.0,Kolhapur,Vegetables
+O00052,2026-01-04,1372.0,Nagpur,Personal Care
+O02388,2026-06-27,772.0,Aurangabad,Vegetables
+O01569,2026-05-03,391.0,Satara,Dairy
+O01978,2026-06-01,1644.0,Nashik,Snacks
+O01139,2026-03-30,262.0,Pune,Dairy
+O02276,2026-06-20,476.0,Jalgaon,Dairy
+O01834,2026-05-23,446.0,Solapur,Personal Care
+O02066,2026-06-06,2800.0,Kolhapur,Groceries
+O00182,2026-01-17,2233.0,Aurangabad,Snacks
+O00165,2026-01-16,-1717.0,Satara,Vegetables
+O01981,2026-06-01,660.0,Nagpur,Dairy
+O02084,2026-06-07,1649.0,Aurangabad,Groceries
+O01382,2026-04-18,1154.0,Pune,Snacks
+O00847,2026-03-09,708.0,Mumbai,Groceries
+O01619,2026-05-07,734.0,Mumbai,Dairy
+O02403,2026-06-28,1420.0,Satara,Vegetables
+O01257,2026-04-09,611.0,Nashik,Snacks
+O01122,2026-03-29,630.0,Amravati,Vegetables
+O00828,2026-03-07,931.0,Solapur,Dairy
+O00715,2026-02-28,1309.0,Satara,Dairy
+O01087,2026-03-27,981.0,Kolhapur,Snacks
+O00897,2026-03-12,1990.0,Kolhapur,Personal Care
+O00015,2026-01-02,923.0,Kolhapur,Personal Care
+O00557,2026-02-15,529.0,Amravati,Dairy
+O02194,2026-06-15,928.0,Mumbai,Snacks
+O00183,2026-01-17,825.0,Solapur,Dairy
+O00415,2026-02-04,869.0,Amravati,Personal Care
+O00959,2026-03-18,960.0,Mumbai,Dairy
+O00955,2026-03-18,1042.0,Kolhapur,Dairy
+O01610,2026-05-06,692.0,Kolhapur,Vegetables
+O01615,2026-05-07,730.0,Kolhapur,Groceries
+O01806,2026-05-21,761.0,Kolhapur,Dairy
+O01497,2026-04-28,476.0,Jalgaon,Dairy
+O00805,2026-03-06,736.0,Solapur,Personal Care
+O00970,2026-03-19,1272.0,Jalgaon,Vegetables
+O00558,2026-02-15,486.0,Nashik,Snacks
+O02421,2026-06-29,366.0,Nagpur,Groceries
+O00013,2026-01-02,286.0,Nashik,Snacks
+O01792,2026-05-20,1612.0,Kolhapur,Dairy
+O01638,2026-05-09,350.0,Aurangabad,Groceries
+O02097,2026-06-09,450.0,Satara,Personal Care
+O00208,2026-01-19,1564.0,Jalgaon,Groceries
+O02227,2026-06-17,583.0,Pune,Dairy
+O02132,2026-06-12,772.0,Pune,Dairy
+O00632,2026-02-20,830.0,Nagpur,Groceries
+O00586,2026-02-17,914.0,Nagpur,Snacks
+O02224,2026-06-17,918.0,Kolhapur,Groceries
+O02135,2026-06-12,187.0,Kolhapur,Vegetables
+O00755,2026-03-02,477.0,Aurangabad,Personal Care
+O00830,2026-03-08,616.0,Jalgaon,Personal Care
+O02405,2026-06-28,1570.0,Kolhapur,Groceries
+O00359,2026-01-31,823.0,Amravati,Snacks
+O00911,2026-03-15,633.0,Solapur,Vegetables
+O02235,2026-06-18,2088.0,Nagpur,Dairy
+O00777,2026-03-04,547.0,Kolhapur,Dairy
+O00678,2026-02-23,1769.0,Solapur,Vegetables
+O02349,2026-06-24,765.0,Satara,Snacks
+O02128,2026-06-12,1102.0,Nashik,Personal Care
+O01538,2026-05-01,826.0,Nashik,Snacks
+O00032,2026-01-03,283.0,Mumbai,Snacks
+O02010,2026-06-03,449.0,Kolhapur,Personal Care
+O01820,2026-05-22,867.0,Mumbai,Personal Care
+O00649,2026-02-22,784.0,Nashik,Groceries
+O01367,2026-04-17,1528.0,Kolhapur,Dairy
+O02183,2026-06-14,514.0,Mumbai,Dairy
+O01505,2026-04-29,1399.0,Aurangabad,Vegetables
+O00305,2026-01-27,399.0,Nashik,Vegetables
+O01644,2026-05-09,1195.0,Solapur,Snacks
+O01403,2026-04-20,309.0,Aurangabad,Personal Care
+O00559,2026-02-15,707.0,Solapur,Snacks
+O02017,2026-06-03,453.0,Amravati,Dairy
+O01347,2026-04-15,423.0,Jalgaon,Snacks
+O01627,2026-05-08,318.0,Satara,Snacks
+O01949,2026-05-30,399.0,Mumbai,Groceries
+O01385,2026-04-18,758.0,Solapur,Vegetables
+O02253,2026-06-20,613.0,Nashik,Groceries
+O00093,2026-01-08,690.0,Nagpur,Personal Care
+O01823,2026-05-23,256.0,Satara,Snacks
+O01335,2026-04-14,958.0,Aurangabad,Snacks
+O01095,2026-03-28,846.0,Jalgaon,Vegetables
+O02365,2026-06-26,422.0,Satara,Vegetables
+O02057,2026-06-06,1812.0,Jalgaon,Dairy
+O01311,2026-04-12,506.0,Pune,Vegetables
+O01115,2026-03-29,1008.0,Solapur,Groceries
+O01808,2026-05-21,455.0,Pune,Personal Care
+O00459,2026-02-07,670.0,Nashik,Groceries
+O00642,2026-02-21,537.0,Pune,Snacks
+O00129,2026-01-11,410.0,Aurangabad,Vegetables
+O02428,2026-06-29,444.0,Kolhapur,Dairy
+O00884,2026-03-11,1600.0,Mumbai,Groceries
+O02243,2026-06-19,362.0,Satara,Dairy
+O00177,2026-01-17,1531.0,Solapur,Snacks
+O01533,2026-05-01,1923.0,Solapur,Personal Care
+O01800,2026-05-21,732.0,Kolhapur,Snacks
+O00111,2026-01-10,1995.0,Jalgaon,Vegetables
+O00734,2026-03-01,653.0,Satara,Personal Care
+O02116,2026-06-11,1447.0,Nagpur,Dairy
+O01194,2026-04-03,811.0,Amravati,Dairy
+O01023,2026-03-22,236.0,Aurangabad,Dairy
+O00131,2026-01-11,770.0,Pune,Personal Care
+O00105,2026-01-09,990.0,Nagpur,Groceries
+O02425,2026-06-29,343.0,Solapur,Snacks
+O01769,2026-05-18,673.0,Pune,Vegetables
+O01202,2026-04-04,2042.0,Nagpur,Groceries
+O00384,2026-02-02,1006.0,Solapur,Vegetables
+O01747,2026-05-16,1799.0,Mumbai,Dairy
+O00675,2026-02-23,,Pune,Vegetables
+O01309,2026-04-12,1535.0,Jalgaon,Groceries
+O01256,2026-04-09,667.0,Aurangabad,Groceries
+O01013,2026-03-22,873.0,Nagpur,Vegetables
+O00922,2026-03-16,1742.0,Nagpur,Dairy
+O01828,2026-05-23,944.0,Kolhapur,Groceries
+O02096,2026-06-08,415.0,Amravati,Vegetables
+O01088,2026-03-27,319.0,Mumbai,Groceries
+O01177,2026-04-02,518.0,Amravati,Groceries
+O00569,2026-02-16,766.0,Solapur,Snacks
+O02364,2026-06-26,747.0,Satara,Dairy
+O01319,2026-04-13,524.0,Aurangabad,Groceries
+O01645,2026-05-09,726.0,Kolhapur,Groceries
+O00843,2026-03-09,1144.0,Jalgaon,Vegetables
+O01882,2026-05-26,762.0,Aurangabad,Snacks
+O00211,2026-01-19,1485.0,Nashik,Vegetables
+O00521,2026-02-12,2055.0,Nashik,Personal Care
+O00298,2026-01-26,286.0,Aurangabad,Vegetables
+O00394,2026-02-02,407.0,Satara,Snacks
+O01528,2026-05-01,777.0,Nashik,Groceries
+O01942,2026-05-30,1455.0,Kolhapur,Vegetables
+O01183,2026-04-02,255.0,Nagpur,Dairy
+O02137,2026-06-12,1065.0,Solapur,Groceries
+O00875,2026-03-11,2007.0,Nashik,Dairy
+O00371,2026-01-31,716.0,Aurangabad,Snacks
+O00872,2026-03-11,444.0,Aurangabad,Groceries
+O01623,2026-05-08,999.0,Mumbai,Dairy
+O01613,2026-05-07,722.0,Mumbai,Vegetables
+O01957,2026-05-31,563.0,Solapur,Personal Care
+O02317,2026-06-22,413.0,Amravati,Dairy
+O01359,2026-04-17,1266.0,Satara,Dairy
+O00831,2026-03-08,426.0,Jalgaon,Personal Care
+O01226,2026-04-06,1183.0,Nagpur,Vegetables
+O01608,2026-05-06,764.0,Aurangabad,Personal Care
+O01168,2026-04-01,788.0,Solapur,Personal Care
+O02251,2026-06-19,552.0,Satara,Personal Care
+O00282,2026-01-25,,Solapur,Personal Care
+O01845,2026-05-24,1609.0,Nashik,Vegetables
+O00186,2026-01-17,966.0,Solapur,Vegetables
+O01375,2026-04-18,1408.0,Kolhapur,Groceries
+O01513,2026-04-30,665.0,Satara,Dairy
+O00332,2026-01-29,1340.0,Pune,Dairy
+O00685,2026-02-23,486.0,Pune,Dairy
+O01097,2026-03-28,478.0,Aurangabad,Personal Care
+O02179,2026-06-14,979.0,Nashik,Dairy
+O01591,2026-05-05,401.0,Mumbai,Personal Care
+O01636,2026-05-09,997.0,Kolhapur,Vegetables
+O00645,2026-02-21,773.0,Nagpur,Vegetables
+O00891,2026-03-12,1839.0,Nagpur,Personal Care
+O02417,2026-06-29,873.0,Jalgaon,Dairy
+O00047,2026-01-04,697.0,Amravati,Snacks
+O00732,2026-02-28,473.0,Pune,Snacks
+O00345,2026-01-30,710.0,Aurangabad,Personal Care
+O01164,2026-03-31,2019.0,Nagpur,Vegetables
+O00197,2026-01-18,307.0,Mumbai,Personal Care
+O00544,2026-02-14,723.0,Aurangabad,Personal Care
+O01169,2026-04-01,1779.0,Jalgaon,Personal Care
+O01273,2026-04-10,442.0,Mumbai,Vegetables
+O00871,2026-03-11,585.0,Kolhapur,Vegetables
+O01270,2026-04-10,337.0,Satara,Vegetables
+O02354,2026-06-25,565.0,Pune,Dairy
+O01711,2026-05-13,759.0,Mumbai,Snacks
+O00860,2026-03-10,665.0,Solapur,Groceries
+O01299,2026-04-12,1324.0,Jalgaon,Dairy
+O01514,2026-04-30,571.0,Solapur,Vegetables
+O01090,2026-03-27,654.0,Jalgaon,Personal Care
+O01667,2026-05-11,697.0,Satara,Personal Care
+O02199,2026-06-15,931.0,Solapur,Groceries
+O00712,2026-02-26,447.0,Amravati,Dairy
+O00317,2026-01-28,488.0,Nagpur,Dairy
+O01063,2026-03-25,986.0,Solapur,Personal Care
+O02087,2026-06-07,433.0,Kolhapur,Dairy
+O01041,2026-03-24,1673.0,Pune,Personal Care
+O02014,2026-06-03,1354.0,Amravati,Dairy
+O02152,2026-06-13,1288.0,Pune,Vegetables
+O00695,2026-02-25,903.0,Nagpur,Dairy
+O01963,2026-05-31,345.0,Solapur,Personal Care
+O01179,2026-04-02,819.0,Kolhapur,Dairy
+O00075,2026-01-07,1511.0,Nagpur,Dairy
+O02368,2026-06-26,831.0,Jalgaon,Vegetables
+O02201,2026-06-15,666.0,Jalgaon,Personal Care
+O00528,2026-02-13,1275.0,Amravati,Snacks
+O00277,2026-01-25,762.0,Jalgaon,Snacks
+O02314,2026-06-22,371.0,Nashik,Snacks
+O01517,2026-04-30,1950.0,Aurangabad,Dairy
+O00400,2026-02-03,620.0,Nagpur,Groceries
+O01460,2026-04-26,705.0,Pune,Snacks
+O01578,2026-05-04,988.0,Jalgaon,Snacks
+O02360,2026-06-26,756.0,Jalgaon,Dairy
+O02414,2026-06-29,888.0,Nashik,Snacks
+O01030,2026-03-23,549.0,Nashik,Vegetables
+O01871,2026-05-25,636.0,Aurangabad,Personal Care
+O00577,2026-02-16,2255.0,Pune,Personal Care
+O00366,2026-01-31,489.0,Jalgaon,Snacks
+O00311,2026-01-27,983.0,Kolhapur,Snacks
+O00589,2026-02-17,710.0,Solapur,Groceries
+O00576,2026-02-16,1090.0,Pune,Vegetables
+O02217,2026-06-16,423.0,Kolhapur,Vegetables
+O02419,2026-06-29,255.0,Amravati,Groceries
+O02038,2026-06-05,545.0,Nashik,Groceries
+O01654,2026-05-10,911.0,Nashik,Vegetables
+O02117,2026-06-11,448.0,Solapur,Vegetables
+O00082,2026-01-07,756.0,Pune,Groceries
+O01723,2026-05-14,,Nagpur,Personal Care
+O01280,2026-04-11,309.0,Aurangabad,Snacks
+O01736,2026-05-15,1458.0,Pune,Personal Care
+O01733,2026-05-15,473.0,Pune,Snacks
+O01996,2026-06-02,653.0,Pune,Snacks
+O01449,2026-04-25,449.0,Jalgaon,Snacks
+O02418,2026-06-29,548.0,Mumbai,Vegetables
+O00756,2026-03-02,1354.0,Pune,Snacks
+O01466,2026-04-26,1072.0,Pune,Groceries
+O01868,2026-05-25,1064.0,Jalgaon,Vegetables
+O01137,2026-03-30,507.0,Amravati,Personal Care
+O00965,2026-03-18,338.0,Solapur,Vegetables
+O01519,2026-04-30,479.0,Pune,Dairy
+O00548,2026-02-14,710.0,Amravati,Vegetables
+O00917,2026-03-15,440.0,Aurangabad,Vegetables
+O01341,2026-04-15,2389.0,Satara,Dairy
+O02320,2026-06-22,543.0,Solapur,Dairy
+O02275,2026-06-20,1638.0,Kolhapur,Personal Care
+O01322,2026-04-13,373.0,Aurangabad,Personal Care
+O01563,2026-05-03,411.0,Aurangabad,Groceries
+O01019,2026-03-22,940.0,Kolhapur,Groceries
+O01167,2026-04-01,480.0,Solapur,Vegetables
+O01973,2026-06-01,797.0,Solapur,Vegetables
+O02281,2026-06-21,1492.0,Pune,Snacks
+O01067,2026-03-25,501.0,Amravati,Vegetables
+O02291,2026-06-21,2419.0,Amravati,Personal Care
+O01405,2026-04-20,977.0,Amravati,Groceries
+O00033,2026-01-03,1340.0,Kolhapur,Vegetables
+O01694,2026-05-12,1201.0,Mumbai,Snacks
+O00849,2026-03-09,1328.0,Kolhapur,Vegetables
+O01349,2026-04-15,188.0,Jalgaon,Vegetables
+O02407,2026-06-28,783.0,Jalgaon,Dairy
+O01098,2026-03-28,763.0,Nagpur,Snacks
+O01108,2026-03-29,783.0,Aurangabad,Snacks
+O02335,2026-06-24,1252.0,Aurangabad,Vegetables
+O01573,2026-05-03,427.0,Mumbai,Groceries
+O01112,2026-03-29,624.0,Nashik,Groceries
+O02244,2026-06-19,1159.0,Satara,Groceries
+O00652,2026-02-22,744.0,Nagpur,Snacks
+O01048,2026-03-24,579.0,Amravati,Dairy
+O01974,2026-06-01,604.0,Aurangabad,Personal Care
+O02210,2026-06-16,460.0,Satara,Groceries
+O01774,2026-05-19,1092.0,Nagpur,Vegetables
+O00152,2026-01-13,1775.0,Jalgaon,Groceries
+O00786,2026-03-04,994.0,Solapur,Personal Care
+O00556,2026-02-15,824.0,Jalgaon,Dairy
+O01592,2026-05-05,1347.0,Jalgaon,Groceries
+O00627,2026-02-20,872.0,Pune,Snacks
+O02255,2026-06-20,1259.0,Aurangabad,Groceries
+O00790,2026-03-05,332.0,Satara,Dairy
+O02031,2026-06-04,402.0,Amravati,Dairy
+O00148,2026-01-13,831.0,Mumbai,Snacks
+O00533,2026-02-13,1747.0,Pune,Dairy
+O01922,2026-05-29,368.0,Pune,Snacks
+O00753,2026-03-01,793.0,Satara,Groceries
+O00611,2026-02-19,2243.0,Satara,Vegetables
+O00235,2026-01-21,505.0,Pune,Snacks
+O01223,2026-04-06,604.0,Nagpur,Groceries
+O02033,2026-06-04,237.0,Satara,Personal Care
+O01836,2026-05-23,1256.0,Kolhapur,Dairy
+O01804,2026-05-21,429.0,Pune,Snacks
+O01718,2026-05-14,932.0,Aurangabad,Dairy
+O01661,2026-05-10,795.0,Nagpur,Dairy
+O00815,2026-03-07,1070.0,Aurangabad,Personal Care
+O00940,2026-03-17,321.0,Aurangabad,Vegetables
+O00191,2026-01-18,755.0,Aurangabad,Personal Care
+O00065,2026-01-05,1282.0,Kolhapur,Snacks
+O01486,2026-04-28,1280.0,Satara,Snacks
+O01211,2026-04-04,2144.0,Pune,Personal Care
+O02422,2026-06-29,807.0,Solapur,Personal Care
+O00692,2026-02-24,1067.0,Pune,Dairy
+O00073,2026-01-06,731.0,Nashik,Vegetables
+O02347,2026-06-24,1083.0,Jalgaon,Personal Care
+O02338,2026-06-24,1429.0,Mumbai,Dairy
+O00280,2026-01-25,664.0,Satara,Snacks
+O00142,2026-01-13,1569.0,Satara,Personal Care
+O00444,2026-02-06,1031.0,Pune,Vegetables
+O01290,2026-04-11,1654.0,Solapur,Snacks
+O00084,2026-01-07,410.0,Jalgaon,Dairy
+O02056,2026-06-06,747.0,Solapur,Personal Care
+O00840,2026-03-09,515.0,Mumbai,Snacks
+O01173,2026-04-02,642.0,Jalgaon,Dairy
+O01838,2026-05-23,1104.0,Pune,Personal Care
+O00348,2026-01-30,592.0,Nashik,Snacks
+O01262,2026-04-10,648.0,Kolhapur,Vegetables
+O00279,2026-01-25,1781.0,Kolhapur,Vegetables
+O01659,2026-05-10,824.0,Jalgaon,Snacks
+O00752,2026-03-01,2244.0,Mumbai,Groceries
+O00042,2026-01-04,2800.0,Solapur,Groceries
+O02178,2026-06-14,2480.0,Nashik,Dairy
+O00413,2026-02-04,761.0,Satara,Dairy
+O00382,2026-02-01,428.0,Solapur,Personal Care
+O01413,2026-04-21,519.0,Mumbai,Dairy
+O01617,2026-05-07,298.0,Pune,Groceries
+O00549,2026-02-14,716.0,Mumbai,Dairy
+O00721,2026-02-28,577.0,Jalgaon,Personal Care
+O00492,2026-02-10,2298.0,Aurangabad,Groceries
+O01602,2026-05-06,1086.0,Aurangabad,Dairy
+O00114,2026-01-10,1129.0,Pune,Groceries
+O01880,2026-05-26,533.0,Mumbai,Vegetables
+O00424,2026-02-04,204.0,Nagpur,Vegetables
+O02114,2026-06-09,816.0,Nashik,Dairy
+O00744,2026-03-01,437.0,Jalgaon,Groceries
+O00479,2026-02-09,288.0,Pune,Personal Care
+O00295,2026-01-26,739.0,Mumbai,Groceries
+O01865,2026-05-25,1574.0,Amravati,Groceries
+O00578,2026-02-16,1114.0,Nagpur,Dairy
+O01822,2026-05-22,776.0,Kolhapur,Vegetables
+O01672,2026-05-11,451.0,Satara,Groceries
+O00120,2026-01-11,482.0,Jalgaon,Groceries
+O00676,2026-02-23,1537.0,Solapur,Vegetables
+O01589,2026-05-05,793.0,Satara,Groceries
+O00259,2026-01-24,822.0,Nashik,Groceries
+O00789,2026-03-05,726.0,Nagpur,Personal Care
+O00059,2026-01-05,445.0,Nashik,Vegetables
+O01323,2026-04-13,696.0,Amravati,Dairy
+O01317,2026-04-13,472.0,Aurangabad,Personal Care
+O01629,2026-05-08,931.0,Satara,Vegetables
+O00076,2026-01-07,988.0,Nagpur,Vegetables
+O01902,2026-05-28,583.0,Aurangabad,Dairy
+O00519,2026-02-12,619.0,Kolhapur,Groceries
+O01626,2026-05-08,756.0,Kolhapur,Dairy
+O00123,2026-01-11,1093.0,Nagpur,Vegetables
+O02410,2026-06-28,272.0,Satara,Groceries
+O02330,2026-06-23,625.0,Amravati,Snacks
+O01433,2026-04-24,399.0,Mumbai,Groceries
+O01510,2026-04-30,693.0,Amravati,Vegetables
+O01732,2026-05-15,844.0,Aurangabad,Dairy
+O02139,2026-06-12,1499.0,Aurangabad,Personal Care
+O01966,2026-05-31,763.0,Nashik,Snacks
+O00063,2026-01-05,387.0,Amravati,Snacks
+O00342,2026-01-30,601.0,Aurangabad,Dairy
+O00816,2026-03-07,372.0,Satara,Groceries
+O00568,2026-02-15,577.0,Amravati,Vegetables
+O00769,2026-03-03,335.0,Aurangabad,Personal Care
+O00826,2026-03-07,287.0,Jalgaon,Vegetables
+O01477,2026-04-27,783.0,Nagpur,Groceries
+O02037,2026-06-05,826.0,Solapur,Groceries
+O00079,2026-01-07,735.0,Kolhapur,Snacks
+O01417,2026-04-21,1553.0,Kolhapur,Groceries
+O01677,2026-05-12,308.0,Solapur,Personal Care
+O02363,2026-06-26,542.0,Nagpur,Snacks
+O02079,2026-06-07,220.0,Jalgaon,Dairy
+O01856,2026-05-24,576.0,Mumbai,Personal Care
+O00469,2026-02-07,855.0,Satara,Snacks
+O01746,2026-05-16,508.0,Kolhapur,Snacks
+O01156,2026-03-31,904.0,Amravati,Snacks
+O01193,2026-04-03,924.0,Aurangabad,Personal Care
+O00248,2026-01-22,1772.0,Nashik,Personal Care
+O01745,2026-05-16,1156.0,Solapur,Dairy
+O01249,2026-04-08,580.0,Aurangabad,Dairy
+O00028,2026-01-03,947.0,Nagpur,Snacks
+O00737,2026-03-01,1057.0,Jalgaon,Personal Care
+O01985,2026-06-01,2800.0,Pune,Groceries
+O00497,2026-02-10,772.0,Pune,Dairy
+O00986,2026-03-20,1263.0,Nagpur,Dairy
+O00647,2026-02-21,313.0,Mumbai,Groceries
+O00808,,461.0,Kolhapur,Vegetables
+O00876,2026-03-11,874.0,Pune,Personal Care
+O01565,2026-05-03,792.0,Amravati,Personal Care
+O01218,2026-04-04,687.0,Amravati,Vegetables
+O00748,2026-03-01,460.0,Amravati,Personal Care
+O01402,2026-04-20,2233.0,Jalgaon,Personal Care
+O00507,2026-02-11,681.0,Pune,Personal Care
+O00171,2026-01-16,475.0,Pune,Dairy
+O01106,2026-03-28,2648.0,Pune,Groceries
+O00838,2026-03-08,360.0,Jalgaon,Vegetables
+O00742,2026-03-01,894.0,Kolhapur,Dairy
+O01687,2026-05-12,508.0,Nagpur,Snacks
+O00014,2026-01-02,1082.0,Nagpur,Groceries
+O01111,2026-03-29,1606.0,Amravati,Groceries
+O00228,2026-01-21,,Nagpur,Personal Care
+O01342,2026-04-15,1136.0,Satara,Groceries
+O01116,2026-03-29,511.0,Jalgaon,Vegetables
+O02102,2026-06-09,756.0,Pune,Groceries
+O01398,2026-04-19,470.0,Jalgaon,Personal Care
+O00587,2026-02-17,1162.0,Kolhapur,Personal Care
+O00983,2026-03-19,559.0,Kolhapur,Snacks
+O01376,2026-04-18,710.0,Nashik,Snacks
+O00625,2026-02-20,1048.0,Jalgaon,Personal Care
+O00465,2026-02-07,619.0,Mumbai,Groceries
+O02190,2026-06-15,392.0,Amravati,Personal Care
+O01184,2026-04-02,772.0,Aurangabad,Snacks
+O02023,2026-06-04,670.0,Pune,Vegetables
+O01688,2026-05-12,1054.0,Kolhapur,Personal Care
+O01159,2026-03-31,1419.0,Jalgaon,Groceries
+O00451,2026-02-06,1136.0,Kolhapur,Personal Care
+O00859,2026-03-10,1064.0,Aurangabad,Vegetables
+O01138,2026-03-30,549.0,Mumbai,Dairy
+O01502,2026-04-29,1462.0,Aurangabad,Vegetables
+O00411,2026-02-03,722.0,Aurangabad,Snacks
+O01292,2026-04-12,894.0,Jalgaon,Snacks
+O02393,2026-06-27,498.0,Mumbai,Personal Care
+O00976,2026-03-19,924.0,Nashik,Dairy
+O00541,2026-02-14,407.0,Nagpur,Dairy
+O01381,2026-04-18,2800.0,Nashik,Personal Care
+O01611,2026-05-07,466.0,Mumbai,Vegetables
+O00227,2026-01-21,0.0,Amravati,Snacks
+O01699,2026-05-13,988.0,Mumbai,Groceries
+O01225,2026-04-06,544.0,Satara,Vegetables
+O02226,2026-06-17,566.0,Kolhapur,Dairy
+O00864,2026-03-10,635.0,Amravati,Snacks
+O00077,2026-01-07,398.0,Nagpur,Snacks
+O00476,2026-02-09,832.0,Aurangabad,Snacks
+O01937,2026-05-30,239.0,Kolhapur,Snacks
+O01939,2026-05-30,334.0,Nashik,Dairy
+O01339,2026-04-14,823.0,Mumbai,Vegetables
+O01626,2026-05-08,756.0,Kolhapur,Dairy
+O02119,2026-06-11,436.0,Amravati,Groceries
+O01919,2026-05-29,1280.0,Jalgaon,Groceries
+O02273,2026-06-20,695.0,Mumbai,Vegetables
+O02025,2026-06-04,306.0,Nashik,Groceries
+O00969,2026-03-18,691.0,Aurangabad,Groceries
+O00046,2026-01-04,527.0,Aurangabad,Vegetables
+O01353,2026-04-16,722.0,Kolhapur,Groceries
+O00904,2026-03-13,469.0,Jalgaon,Dairy
+O00299,2026-01-26,579.0,Solapur,Vegetables
+O01782,2026-05-20,904.0,Kolhapur,Groceries
+O00130,2026-01-11,1179.0,Mumbai,Dairy
+O00597,2026-02-18,296.0,Satara,Groceries
+O01598,2026-05-05,827.0,Jalgaon,Vegetables
+O02359,2026-06-26,1132.0,Nashik,Personal Care
+O01952,2026-05-30,1603.0,Amravati,Personal Care
+O01635,2026-05-09,460.0,Amravati,Personal Care
+O01730,2026-05-15,1534.0,Amravati,Personal Care
+O01049,2026-03-24,798.0,Solapur,Groceries
+O01799,2026-05-21,1110.0,Nagpur,Personal Care
+O02191,2026-06-15,929.0,Aurangabad,Groceries
+O00102,2026-01-09,519.0,Solapur,Snacks
+O00961,2026-03-18,698.0,Nagpur,Vegetables
+O00757,2026-03-02,446.0,Jalgaon,Vegetables
+O01269,2026-04-10,1061.0,Pune,Groceries
+O00593,2026-02-17,917.0,Nashik,Vegetables
+O00682,2026-02-23,418.0,Pune,Dairy
+O01210,2026-04-04,255.0,Mumbai,Vegetables
+O00778,2026-03-04,309.0,Pune,Groceries
+O00984,2026-03-20,409.0,Nagpur,Vegetables
+O01158,2026-03-31,1120.0,Mumbai,Dairy
+O01052,2026-03-24,1000.0,Jalgaon,Personal Care
+O01625,2026-05-08,1056.0,Solapur,Dairy
+O01704,2026-05-13,1338.0,Mumbai,Snacks
+O01555,2026-05-02,728.0,Nagpur,Dairy
+O01110,2026-03-29,945.0,Pune,Snacks
+O00731,2026-02-28,1350.0,Amravati,Groceries
+O01604,2026-05-06,734.0,Amravati,Dairy
+O00780,2026-03-04,510.0,Nashik,Groceries
+O00934,2026-03-17,589.0,Nashik,Dairy
+O01038,2026-03-23,1116.0,Satara,Vegetables
+O00377,2026-02-01,914.0,Satara,Personal Care
+O00719,2026-02-28,1162.0,Mumbai,Dairy
+O00982,2026-03-19,735.0,Aurangabad,Personal Care
+O00313,2026-01-27,1343.0,Pune,Groceries
+O01530,2026-05-01,652.0,Aurangabad,Vegetables
+O01017,2026-03-22,597.0,Nagpur,Vegetables
+O00848,2026-03-09,800.0,Nagpur,Personal Care
+O01599,2026-05-05,496.0,Nagpur,Snacks
+O01814,2026-05-22,1365.0,Amravati,Snacks
+O01172,2026-04-02,325.0,Mumbai,Snacks
+O01616,2026-05-07,521.0,Nagpur,Dairy
+O00210,2026-01-19,431.0,Satara,Snacks
+O01541,2026-05-02,944.0,Mumbai,Groceries
+O00873,2026-03-11,512.0,Nagpur,Personal Care
+O00775,2026-03-03,1309.0,Aurangabad,Vegetables
+O01692,2026-05-12,1071.0,Solapur,Snacks
+O01267,2026-04-10,797.0,Solapur,Dairy
+O00417,2026-02-04,451.0,Aurangabad,Personal Care
+O01496,2026-04-28,593.0,Mumbai,Personal Care
+O01987,2026-06-01,516.0,Jalgaon,Dairy
+O01700,2026-05-13,247.0,Kolhapur,Snacks
+O00639,2026-02-21,348.0,Solapur,Personal Care
+O02397,2026-06-28,1029.0,Mumbai,Groceries
+O01394,2026-04-19,762.0,Mumbai,Dairy
+O00811,2026-03-06,685.0,Jalgaon,Vegetables
+O02125,2026-06-11,411.0,Nagpur,Personal Care
+O01047,2026-03-24,774.0,Amravati,Personal Care
+O00297,2026-01-26,703.0,Solapur,Vegetables
+O00471,2026-02-07,957.0,Kolhapur,Snacks
+O00707,2026-02-25,1357.0,Amravati,Vegetables
+O02427,2026-06-29,1015.0,Mumbai,Vegetables
+O01812,2026-05-22,1101.0,Aurangabad,Vegetables
+O00336,2026-01-29,755.0,Jalgaon,Personal Care
+O01275,2026-04-10,369.0,Nashik,Groceries
+O01675,2026-05-11,530.0,Solapur,Snacks
+O01933,2026-05-29,894.0,Jalgaon,Groceries
+O02327,2026-06-23,474.0,Jalgaon,Snacks
+O01426,2026-04-23,635.0,Nashik,Dairy
+O01119,2026-03-29,436.0,Kolhapur,Personal Care
+O00862,2026-03-10,560.0,Kolhapur,Vegetables
+O00233,2026-01-21,1094.0,Satara,Dairy
+O00994,2026-03-20,150.0,Satara,Groceries
+O00966,2026-03-18,966.0,Solapur,Vegetables
+O00363,2026-01-31,538.0,Jalgaon,Groceries
+O01142,2026-03-30,405.0,Mumbai,Personal Care
+O01546,2026-05-02,685.0,Amravati,Personal Care
+O00104,2026-01-09,595.0,Nagpur,Snacks
+O01338,2026-04-14,673.0,Jalgaon,Vegetables
+O02099,2026-06-09,1027.0,Mumbai,Snacks
+O01378,2026-04-18,565.0,Kolhapur,Dairy
+O01556,2026-05-02,485.0,Nagpur,Vegetables
+O01810,2026-05-21,480.0,Nagpur,Vegetables
+O00098,2026-01-09,1025.0,Nagpur,Vegetables
+O00567,2026-02-15,1058.0,Mumbai,Snacks
+O02054,2026-06-06,435.0,Satara,Snacks
+O02173,2026-06-14,503.0,Nashik,Personal Care
+O01057,2026-03-24,1076.0,Jalgaon,Snacks
+O01388,2026-04-18,1057.0,Solapur,Personal Care
+O01698,2026-05-13,803.0,Amravati,Dairy
+O02323,2026-06-23,716.0,Nagpur,Vegetables
+O00978,2026-03-19,477.0,Kolhapur,Personal Care
+O01285,2026-04-11,1534.0,Satara,Personal Care
+O02081,2026-06-07,752.0,Jalgaon,Personal Care
+O01075,2026-03-25,0.0,Nashik,Vegetables
+O00372,2026-01-31,1130.0,Mumbai,Dairy
+O01151,2026-03-31,726.0,Mumbai,Groceries
+O01005,2026-03-21,1167.0,Kolhapur,Vegetables
+O00957,2026-03-18,1332.0,Satara,Dairy
+O01126,2026-03-29,624.0,Satara,Personal Care
+O01283,2026-04-11,982.0,Nagpur,Snacks
+O01826,2026-05-23,1464.0,Amravati,Snacks
+O01441,2026-04-24,429.0,Satara,Personal Care
+O02263,2026-06-20,1405.0,Solapur,Dairy
+O00376,2026-02-01,754.0,Pune,Dairy
+O00818,2026-03-07,448.0,Satara,Personal Care
+O00622,2026-02-20,202.0,Kolhapur,Groceries
+O00283,2026-01-25,713.0,Satara,Vegetables
+O01266,2026-04-10,363.0,Amravati,Groceries
+O02090,2026-06-07,942.0,Pune,Snacks
+O01545,2026-05-02,592.0,Mumbai,Personal Care
+O01291,2026-04-11,1323.0,Jalgaon,Personal Care
+O01791,2026-05-20,883.0,Mumbai,Groceries
+O02202,2026-06-16,1615.0,Aurangabad,Groceries
+O02044,2026-06-05,1469.0,Solapur,Dairy
+O01149,2026-03-30,1342.0,Pune,Groceries
+O01728,2026-05-14,787.0,Satara,Snacks
+O01524,2026-05-01,1277.0,Jalgaon,Vegetables
+O01975,2026-06-01,682.0,Amravati,Personal Care
+O01393,2026-04-19,1057.0,Solapur,Snacks
+O02294,2026-06-21,498.0,Mumbai,Vegetables
+O01462,2026-04-26,385.0,Satara,Dairy
+O02149,2026-06-13,931.0,Jalgaon,Snacks
+O02170,2026-06-14,929.0,Amravati,Personal Care
+O02214,2026-06-16,311.0,Nashik,Snacks
+O00567,2026-02-15,1058.0,Mumbai,Snacks
+O01713,2026-05-13,632.0,Satara,Snacks
+O01691,2026-05-12,609.0,Nagpur,Dairy
+O00936,2026-03-17,789.0,Mumbai,Snacks
+O01298,2026-04-12,1753.0,Kolhapur,Snacks
+O00624,2026-02-20,481.0,Satara,Groceries
+O00770,2026-03-03,2063.0,Amravati,Snacks
+O01523,2026-05-01,658.0,Mumbai,Groceries
+O00231,2026-01-21,510.0,Satara,Groceries
+O02283,2026-06-21,1674.0,Nagpur,Vegetables
+O00572,2026-02-16,471.0,Nashik,Personal Care
+O02134,2026-06-12,932.0,Solapur,Vegetables
+O01389,2026-04-18,881.0,Satara,Snacks
+O01336,2026-04-14,1027.0,Mumbai,Vegetables
+O01968,2026-05-31,905.0,Nashik,Snacks
+O00746,2026-03-01,504.0,Nashik,Groceries
+O01186,2026-04-02,1138.0,Nagpur,Dairy
+O01717,2026-05-14,993.0,Nashik,Dairy
+O00598,2026-02-18,280.0,Amravati,Vegetables
+O00284,2026-01-25,271.0,Solapur,Vegetables
+O00368,2026-01-31,415.0,Pune,Snacks
+O01940,2026-05-30,1178.0,Pune,Personal Care
+O01021,2026-03-22,1311.0,Pune,Dairy
+O00599,2026-02-18,267.0,Jalgaon,Snacks
+O01162,2026-03-31,726.0,Jalgaon,Groceries
+O00640,2026-02-21,769.0,Pune,Snacks
+O00855,2026-03-09,461.0,Pune,Vegetables
+O00351,2026-01-30,615.0,Nashik,Groceries
+O00534,2026-02-13,494.0,Jalgaon,Groceries
+O01109,2026-03-29,1357.0,Mumbai,Groceries
+O00080,2026-01-07,393.0,Jalgaon,Groceries
+O00204,2026-01-19,612.0,Satara,Groceries
+O00809,2026-03-06,1239.0,Kolhapur,Vegetables
+O01207,2026-04-04,444.0,Solapur,Groceries
+O01472,2026-04-27,1225.0,Pune,Personal Care
+O01584,2026-05-04,689.0,Mumbai,Groceries
+O00553,2026-02-14,1735.0,Mumbai,Snacks
+O00157,2026-01-14,740.0,Aurangabad,Vegetables
+O01653,2026-05-10,786.0,Pune,Vegetables
+O02331,2026-06-23,881.0,Amravati,Vegetables
+O01293,2026-04-12,1546.0,Aurangabad,Groceries
+O00950,2026-03-17,520.0,Pune,Dairy
+O01104,2026-03-28,815.0,Satara,Personal Care
+O00943,2026-03-17,904.0,Amravati,Vegetables
+O02315,2026-06-22,203.0,Nashik,Dairy
+O00960,2026-03-18,386.0,Kolhapur,Snacks
+O01918,2026-05-29,518.0,Nagpur,Vegetables
+O02307,2026-06-21,632.0,Nashik,Dairy
+O01079,2026-03-26,561.0,Nagpur,Vegetables
+O01366,2026-04-17,549.0,Kolhapur,Vegetables
+O00912,2026-03-15,816.0,Mumbai,Dairy
+O00110,2026-01-09,758.0,Pune,Snacks
+O01757,2026-05-16,1852.0,Solapur,Snacks
+O01131,2026-03-29,1444.0,Satara,Snacks
+O00002,2026-01-01,1118.0,Mumbai,Snacks
+O01129,2026-03-29,1171.0,Jalgaon,Snacks
+O00562,2026-02-15,370.0,Nashik,Personal Care
+O00049,2026-01-04,579.0,Kolhapur,Vegetables
+O01066,2026-03-25,472.0,Satara,Personal Care
+O00939,2026-03-17,546.0,Nagpur,Personal Care
+O00357,2026-01-31,731.0,Kolhapur,Personal Care
+O01526,2026-05-01,855.0,Pune,Snacks
+O00435,2026-02-05,636.0,Satara,Snacks
+O02292,2026-06-21,836.0,Solapur,Personal Care
+O00007,2026-01-01,2323.0,Satara,Snacks
+O01040,2026-03-23,1368.0,Aurangabad,Snacks
+O01364,2026-04-17,1013.0,Amravati,Personal Care
+O01934,2026-05-30,1510.0,Jalgaon,Groceries
+O01133,2026-03-29,494.0,Mumbai,Personal Care
+O00689,2026-02-24,463.0,Nashik,Vegetables
+O01577,2026-05-03,1703.0,Kolhapur,Groceries
+O00792,2026-03-05,398.0,Nashik,Dairy
+O01593,2026-05-05,2310.0,Kolhapur,Personal Care
+O00457,2026-02-06,1320.0,Amravati,Personal Care
+O02129,2026-06-12,844.0,Kolhapur,Groceries
+O00782,2026-03-04,458.0,Jalgaon,Dairy
+O00439,2026-02-05,833.0,Amravati,Groceries
+O00139,2026-01-12,1377.0,Kolhapur,Groceries
+O01929,2026-05-29,643.0,Jalgaon,Personal Care
+O00596,2026-02-18,687.0,Nagpur,Vegetables
+O01928,2026-05-29,485.0,Aurangabad,Groceries
+O00433,2026-02-05,332.0,Amravati,Vegetables
+O00388,2026-02-02,338.0,Aurangabad,Vegetables
+O01281,2026-04-11,378.0,Nagpur,Personal Care
+O00590,2026-02-17,1708.0,Nashik,Groceries
+O00244,2026-01-22,670.0,Mumbai,Vegetables
+O01035,2026-03-23,746.0,Mumbai,Snacks
+O00220,2026-01-20,602.0,Aurangabad,Vegetables
+O00478,2026-02-09,844.0,Amravati,Vegetables
+O01076,2026-03-25,842.0,Mumbai,Vegetables
+O02372,2026-06-27,,Pune,Vegetables
+O00608,2026-02-19,947.0,Satara,Personal Care
+O02067,2026-06-06,288.0,Jalgaon,Dairy
+O00312,2026-01-27,655.0,Amravati,Vegetables
+O00537,2026-02-13,549.0,Aurangabad,Vegetables
+O01120,2026-03-29,-1338.0,Pune,Snacks
+O01039,2026-03-23,1516.0,Amravati,Personal Care
+O02300,2026-06-21,679.0,Satara,Groceries
+O01753,2026-05-16,727.0,Solapur,Groceries
+O00494,2026-02-10,740.0,Mumbai,Dairy
+O02076,2026-06-06,1030.0,Satara,Personal Care
+O00677,2026-02-23,439.0,Mumbai,Personal Care
+O00440,2026-02-05,600.0,Mumbai,Personal Care
+O00512,2026-02-11,843.0,Nashik,Dairy
+O00620,2026-02-20,1220.0,Jalgaon,Vegetables
+O01227,2026-04-06,740.0,Nagpur,Dairy
+O02274,2026-06-20,867.0,Pune,Personal Care
+O00022,2026-01-02,697.0,Pune,Groceries
+O02051,2026-06-05,786.0,Satara,Groceries
+O02206,2026-06-16,669.0,Aurangabad,Dairy
+O01313,2026-04-12,1772.0,Jalgaon,Vegetables
+O01010,2026-03-21,648.0,Kolhapur,Dairy
+O01802,2026-05-21,1398.0,Amravati,Dairy
+O00331,2026-01-29,420.0,Amravati,Groceries
+O02435,2026-06-29,1592.0,Aurangabad,Snacks
+O02260,2026-06-20,1282.0,Amravati,Vegetables
+O00260,2026-01-24,654.0,Solapur,Groceries
+O00321,2026-01-28,1066.0,Solapur,Snacks
+O00704,2026-02-25,813.0,Mumbai,Personal Care
+O00214,2026-01-19,562.0,Nashik,Dairy
+O01326,2026-04-13,666.0,Aurangabad,Vegetables
+O00631,2026-02-20,465.0,Nagpur,Groceries
+O02032,2026-06-04,408.0,Satara,Snacks
+O00928,2026-03-16,,Kolhapur,Snacks
+O01204,2026-04-04,584.0,Amravati,Vegetables
+O00340,2026-01-30,674.0,Satara,Groceries
+O01503,2026-04-29,582.0,Nashik,Groceries
+O01536,2026-05-01,1293.0,Mumbai,Vegetables
+O02431,2026-06-29,610.0,Pune,Snacks
+O01832,2026-05-23,194.0,Satara,Groceries
+O01246,2026-04-08,1045.0,Solapur,Dairy
+O01913,2026-05-28,613.0,Nashik,Vegetables
+O01674,2026-05-11,1034.0,Nashik,Personal Care
+O00508,2026-02-11,1214.0,Nashik,Groceries
+O02270,2026-06-20,912.0,Pune,Dairy
+O00486,2026-02-10,540.0,Kolhapur,Groceries
+O00344,2026-01-30,1154.0,Nashik,Dairy
+O02115,2026-06-11,1101.0,Aurangabad,Dairy
+O00414,2026-02-04,1420.0,Solapur,Dairy
+O00138,2026-01-12,379.0,Pune,Groceries
+O01124,2026-03-29,677.0,Kolhapur,Groceries
+O00867,2026-03-10,369.0,Jalgaon,Dairy
+O02345,2026-06-24,2800.0,Nagpur,Vegetables
+O01624,2026-05-08,880.0,Nagpur,Personal Care
+O00947,2026-03-17,246.0,Satara,Personal Care
+O01580,2026-05-04,846.0,Mumbai,Personal Care
+O00151,2026-01-13,276.0,Solapur,Personal Care
+O01763,2026-05-18,665.0,Aurangabad,Snacks
+O00337,2026-01-30,674.0,Nagpur,Snacks
+O02254,2026-06-20,1024.0,Jalgaon,Vegetables
+O02278,2026-06-20,997.0,Amravati,Snacks
+O00296,2026-01-26,324.0,Jalgaon,Groceries
+O01884,2026-05-26,624.0,Amravati,Groceries
+O00629,,1096.0,Satara,Dairy
+O00068,2026-01-06,1274.0,Nagpur,Dairy
+O01453,2026-04-25,786.0,Nashik,Dairy
+O01222,2026-04-06,316.0,Pune,Groceries
+O01481,2026-04-28,1716.0,Pune,Snacks
+O00585,2026-02-17,841.0,Solapur,Vegetables
+O01641,2026-05-09,812.0,Solapur,Personal Care
+O02060,2026-06-06,1437.0,Mumbai,Personal Care
+O02295,2026-06-21,598.0,Mumbai,Dairy
+O00167,2026-01-16,738.0,Aurangabad,Groceries
+O01414,2026-04-21,700.0,Nagpur,Vegetables
+O00386,2026-02-02,616.0,Nagpur,Dairy
+O01488,2026-04-28,513.0,Nashik,Personal Care
+O02343,2026-06-24,714.0,Pune,Dairy
+O02380,2026-06-27,337.0,Nagpur,Personal Care
+O01759,2026-05-18,1161.0,Solapur,Snacks
+O00066,2026-01-05,1040.0,Kolhapur,Groceries
+O02296,2026-06-21,433.0,Kolhapur,Groceries
+O00686,2026-02-24,1238.0,Solapur,Snacks
+O00759,2026-03-02,375.0,Solapur,Vegetables
+O01751,2026-05-16,1069.0,Nagpur,Groceries
+O00761,2026-03-02,730.0,Jalgaon,Personal Care
+O00540,2026-02-14,786.0,Amravati,Groceries
+O01900,2026-05-27,544.0,Nagpur,Snacks
+O02070,2026-06-06,728.0,Amravati,Groceries
+O00501,2026-02-10,1053.0,Jalgaon,Groceries
+O01950,2026-05-30,615.0,Pune,Dairy
+O01042,2026-03-24,1935.0,Nashik,Groceries
+O01363,2026-04-17,295.0,Mumbai,Dairy
+O01786,2026-05-20,1702.0,Nashik,Groceries
+O01432,2026-04-24,1022.0,Mumbai,Snacks
+O01951,2026-05-30,262.0,Solapur,Snacks
+O01829,2026-05-23,1017.0,Nashik,Groceries
+O00850,2026-03-09,736.0,Jalgaon,Groceries
+O00072,2026-01-06,1546.0,Jalgaon,Snacks
+O01714,2026-05-13,2427.0,Jalgaon,Dairy
+O00801,2026-03-06,1036.0,Nashik,Dairy
+O00600,2026-02-18,943.0,Pune,Vegetables
+O01715,2026-05-14,2055.0,Pune,Groceries
+O00449,2026-02-06,450.0,Satara,Snacks
+O01955,2026-05-31,2342.0,Nagpur,Snacks
+O02130,2026-06-12,731.0,Amravati,Groceries
+O01445,2026-04-25,441.0,Nashik,Snacks
+O00698,2026-02-25,531.0,Aurangabad,Snacks
+O00956,2026-03-18,1468.0,Nashik,Personal Care
+O00845,2026-03-09,521.0,Nagpur,Snacks
+O00841,2026-03-09,319.0,Nashik,Personal Care
+O01373,,1274.0,Nagpur,Vegetables
+O00041,2026-01-04,1348.0,Jalgaon,Personal Care
+O00198,2026-01-18,551.0,Kolhapur,Snacks
+O00143,2026-01-13,401.0,Jalgaon,Personal Care
+O00441,2026-02-05,619.0,Kolhapur,Dairy
+O02236,2026-06-18,608.0,Pune,Dairy
+O02398,2026-06-28,717.0,Jalgaon,Dairy
+O00612,2026-02-19,2191.0,Amravati,Groceries
+O00616,2026-02-19,552.0,Pune,Snacks
+O01554,2026-05-02,355.0,Pune,Dairy
+O01596,2026-05-05,715.0,Jalgaon,Vegetables
+O00735,2026-03-01,629.0,Jalgaon,Groceries
+O02355,2026-06-25,1083.0,Mumbai,Snacks
+O01917,2026-05-29,1345.0,Amravati,Groceries
+O00026,2026-01-03,1490.0,Mumbai,Snacks
+O00893,2026-03-12,403.0,Jalgaon,Vegetables
+O00350,2026-01-30,1076.0,Satara,Personal Care
+O01748,2026-05-16,669.0,Nagpur,Vegetables
+O02297,2026-06-21,1308.0,Solapur,Snacks
+O00016,2026-01-02,706.0,Pune,Snacks
+O00509,2026-02-11,637.0,Mumbai,Dairy
+O01991,2026-06-02,562.0,Pune,Snacks
+O01475,2026-04-27,1398.0,Amravati,Personal Care
+O01230,2026-04-06,347.0,Mumbai,Personal Care
+O00798,2026-03-06,361.0,Nashik,Dairy
+O00655,2026-02-22,1089.0,Pune,Personal Care
+O00109,2026-01-09,653.0,Amravati,Groceries
+O00218,2026-01-20,1696.0,Mumbai,Dairy
+O02371,2026-06-27,816.0,Satara,Snacks
+O00672,2026-02-23,511.0,Kolhapur,Groceries
+O00785,2026-03-04,300.0,Pune,Vegetables
+O01634,2026-05-09,1542.0,Kolhapur,Vegetables
+O01084,2026-03-26,830.0,Pune,Dairy
+O02059,,1081.0,Amravati,Dairy
+O00690,2026-02-24,962.0,Kolhapur,Dairy
+O00475,2026-02-09,538.0,Aurangabad,Vegetables
+O00224,2026-01-20,1103.0,Nashik,Groceries
+O01825,2026-05-23,1632.0,Jalgaon,Dairy
+O01989,2026-06-02,1077.0,Nagpur,Personal Care
+O00924,2026-03-16,351.0,Mumbai,Groceries
+O01468,2026-04-26,2800.0,Aurangabad,Personal Care
+O00008,2026-01-01,403.0,Solapur,Dairy
+O02298,2026-06-21,858.0,Solapur,Dairy
+O00288,2026-01-26,650.0,Solapur,Personal Care
+O00693,2026-02-24,481.0,Kolhapur,Vegetables
+O01869,2026-05-25,1231.0,Solapur,Dairy
+O00286,2026-01-25,279.0,Nashik,Dairy
+O01467,2026-04-26,513.0,Kolhapur,Dairy
+O02045,2026-06-05,661.0,Nagpur,Snacks
+O01032,2026-03-23,1346.0,Nagpur,Dairy
+O00155,2026-01-14,919.0,Mumbai,Vegetables
+O01926,2026-05-29,297.0,Kolhapur,Personal Care
+O02408,2026-06-28,912.0,Satara,Groceries
+O00993,2026-03-20,1492.0,Nagpur,Personal Care
+O00730,2026-02-28,1680.0,Satara,Groceries
+O01395,2026-04-19,1187.0,Aurangabad,Dairy
+O00252,2026-01-23,946.0,Aurangabad,Personal Care
+O01068,2026-03-25,607.0,Nashik,Dairy
+O00484,2026-02-10,197.0,Nashik,Groceries
+O01770,2026-05-18,453.0,Aurangabad,Personal Care
+O00699,2026-02-25,2800.0,Jalgaon,Dairy
+O02271,2026-06-20,1119.0,Mumbai,Groceries
+O01062,2026-03-25,388.0,Satara,Snacks
+O02272,2026-06-20,933.0,Nagpur,Personal Care
+O00083,2026-01-07,823.0,Satara,Groceries
+O00428,2026-02-05,529.0,Pune,Vegetables
+O01345,2026-04-15,490.0,Kolhapur,Vegetables
+O01094,2026-03-28,1156.0,Jalgaon,Groceries
+O00222,2026-01-20,1541.0,Amravati,Groceries
+O01633,2026-05-08,801.0,Nashik,Groceries
+O00995,2026-03-20,2526.0,Aurangabad,Dairy
+O01117,2026-03-29,1149.0,Solapur,Dairy
+O01165,2026-03-31,260.0,Mumbai,Groceries
+O00051,2026-01-04,323.0,Nagpur,Snacks
+O01163,2026-03-31,1283.0,Mumbai,Personal Care
+O01673,2026-05-11,1077.0,Pune,Personal Care
+O00520,2026-02-12,301.0,Solapur,Vegetables
+O01671,2026-05-11,717.0,Pune,Personal Care
+O00333,2026-01-29,869.0,Nagpur,Groceries
+O01722,2026-05-14,1434.0,Solapur,Snacks
+O00488,2026-02-10,2040.0,Pune,Vegetables
+O02080,2026-06-07,1298.0,Solapur,Snacks
+O01220,2026-04-04,1459.0,Amravati,Vegetables
+O01529,2026-05-01,483.0,Nashik,Snacks
+O01906,2026-05-28,1961.0,Satara,Snacks
+O01969,2026-06-01,1205.0,Satara,Vegetables
+O01540,2026-05-02,1039.0,Kolhapur,Vegetables
+O02061,2026-06-06,987.0,Nagpur,Vegetables
+O00268,2026-01-25,555.0,Mumbai,Snacks
+O01771,2026-05-18,606.0,Aurangabad,Personal Care
+O01404,2026-04-20,903.0,Nashik,Dairy
+O01890,2026-05-27,807.0,Amravati,Groceries
+O01658,2026-05-10,1800.0,Nashik,Snacks
+O01058,2026-03-24,2376.0,Nagpur,Dairy
+O01201,2026-04-04,1032.0,Pune,Dairy
+O01562,2026-05-03,835.0,Kolhapur,Vegetables
+O00700,2026-02-25,595.0,Satara,Dairy
+O01224,2026-04-06,311.0,Pune,Personal Care
+O02337,2026-06-24,547.0,Pune,Groceries
+O00329,2026-01-29,640.0,Mumbai,Dairy
+O02001,2026-06-02,239.0,Satara,Dairy
+O00458,2026-02-06,1419.0,Solapur,Snacks
+O01684,2026-05-12,1089.0,Pune,Personal Care
+O00316,2026-01-28,1389.0,Solapur,Groceries
+O02011,2026-06-03,2800.0,Nagpur,Groceries
+O01278,2026-04-11,696.0,Nashik,Groceries
+O02248,2026-06-19,1345.0,Nagpur,Personal Care
+O01657,2026-05-10,999.0,Amravati,Snacks
+O00477,2026-02-09,662.0,Nashik,Vegetables
+O00971,2026-03-19,665.0,Solapur,Dairy
+O00733,2026-02-28,625.0,Jalgaon,Vegetables
+O02092,2026-06-07,456.0,Nagpur,Vegetables
+O00750,2026-03-01,1296.0,Kolhapur,Snacks
+O02124,2026-06-11,559.0,Mumbai,Groceries
+O00225,2026-01-20,1222.0,Amravati,Groceries
+O00767,2026-03-03,750.0,Aurangabad,Groceries
+O00219,2026-01-20,2472.0,Nashik,Dairy
+O00194,2026-01-18,1384.0,Solapur,Personal Care
+O00656,2026-02-22,672.0,Satara,Personal Care
+O01946,2026-05-30,438.0,Solapur,Dairy
+O00802,2026-03-06,801.0,Nashik,Groceries
+O00289,2026-01-26,1065.0,Mumbai,Personal Care
+O01196,2026-04-03,458.0,Jalgaon,Vegetables
+O00156,2026-01-14,818.0,Kolhapur,Dairy
+O00869,2026-03-11,657.0,Satara,Personal Care
+O01508,2026-04-30,566.0,Mumbai,Snacks
+O00405,2026-02-03,1038.0,Pune,Personal Care
+O00514,2026-02-11,2066.0,Pune,Groceries
+O00190,2026-01-18,577.0,Aurangabad,Personal Care
+O01731,2026-05-15,529.0,Satara,Groceries
+O00442,2026-02-05,1721.0,Pune,Personal Care
+O01027,2026-03-22,495.0,Amravati,Vegetables
+O02267,2026-06-20,1028.0,Aurangabad,Personal Care
+O00736,2026-03-01,1158.0,Satara,Dairy
+O00657,2026-02-22,630.0,Nagpur,Personal Care
+O02318,2026-06-22,605.0,Jalgaon,Groceries
+O01809,2026-05-21,444.0,Jalgaon,Vegetables
+O01416,2026-04-21,856.0,Aurangabad,Personal Care
+O00150,2026-01-13,1637.0,Aurangabad,Vegetables
+O02021,2026-06-03,676.0,Kolhapur,Vegetables
+O01535,2026-05-01,496.0,Nagpur,Snacks
+O01024,2026-03-22,371.0,Aurangabad,Groceries
+O01910,2026-05-28,607.0,Pune,Personal Care
+O02091,2026-06-07,703.0,Mumbai,Groceries
+O01153,2026-03-31,779.0,Nagpur,Groceries
+O01197,2026-04-03,506.0,Aurangabad,Groceries
+O01863,2026-05-25,564.0,Amravati,Dairy
+O00506,2026-02-11,526.0,Aurangabad,Dairy
+O02329,2026-06-23,697.0,Jalgaon,Personal Care
+O01927,2026-05-29,545.0,Aurangabad,Snacks
+O01925,2026-05-29,354.0,Kolhapur,Vegetables
+O00915,2026-03-15,380.0,Kolhapur,Groceries
+O01031,2026-03-23,689.0,Mumbai,Dairy
+O01073,2026-03-25,791.0,Solapur,Dairy
+O00189,2026-01-18,1000.0,Amravati,Personal Care
+O00085,2026-01-07,1647.0,Jalgaon,Personal Care
+O01354,2026-04-16,834.0,Aurangabad,Personal Care
+O01660,2026-05-10,1349.0,Nagpur,Groceries
+O02356,2026-06-25,772.0,Mumbai,Groceries
+O00804,2026-03-06,311.0,Aurangabad,Dairy
+O01471,2026-04-27,461.0,Nashik,Dairy
+O01837,2026-05-23,1480.0,Nashik,Snacks
+O01534,2026-05-01,1462.0,Amravati,Snacks
+O01452,2026-04-25,224.0,Solapur,Groceries
+O00356,2026-01-31,408.0,Pune,Vegetables
+O01380,2026-04-18,1317.0,Pune,Snacks
+O01479,2026-04-27,2139.0,Jalgaon,Personal Care
+O02164,2026-06-13,866.0,Solapur,Personal Care
+O00037,2026-01-03,1207.0,Amravati,Dairy
+O00602,2026-02-18,521.0,Kolhapur,Snacks
+O01215,2026-04-04,442.0,Aurangabad,Personal Care
+O00822,2026-03-07,530.0,Nashik,Personal Care
+O00069,2026-01-06,757.0,Kolhapur,Groceries
+O00916,2026-03-15,322.0,Mumbai,Groceries
+O00009,2026-01-01,920.0,Nashik,Personal Care
+O01235,2026-04-07,365.0,Aurangabad,Groceries
+O01932,2026-05-29,1128.0,Satara,Dairy
+O00981,2026-03-19,675.0,Mumbai,Dairy
+O01143,2026-03-30,1139.0,Kolhapur,Dairy
+O00314,2026-01-27,567.0,Satara,Personal Care
+O00788,2026-03-04,544.0,Satara,Groceries
+O01053,2026-03-24,882.0,Amravati,Dairy
+O00561,2026-02-15,587.0,Aurangabad,Snacks
+O00265,2026-01-24,522.0,Mumbai,Personal Care
+O02351,2026-06-25,858.0,Aurangabad,Dairy
+O01206,2026-04-04,1527.0,Kolhapur,Dairy
+O02339,2026-06-24,1421.0,Aurangabad,Vegetables
+O00799,2026-03-06,1405.0,Satara,Vegetables
+O01709,2026-05-13,1548.0,Mumbai,Snacks
+O00536,2026-02-13,1177.0,Pune,Groceries
+O00997,2026-03-20,640.0,Pune,Dairy
+O00045,2026-01-04,295.0,Nagpur,Personal Care
+O01282,2026-04-11,826.0,Nashik,Vegetables
+O02192,2026-06-15,419.0,Mumbai,Groceries
+O00223,2026-01-20,931.0,Nashik,Snacks
+O02400,2026-06-28,1228.0,Nagpur,Personal Care
+O00021,2026-01-02,740.0,Kolhapur,Groceries
+O01374,,926.0,Mumbai,Dairy
+O01134,2026-03-29,561.0,Mumbai,Dairy
+O01997,2026-06-02,1084.0,Mumbai,Groceries
+O01195,2026-04-03,622.0,Nagpur,Groceries
+O01522,2026-05-01,338.0,Nashik,Snacks
+O00938,2026-03-17,620.0,Satara,Groceries
+O01907,2026-05-28,1476.0,Solapur,Personal Care
+O02046,2026-06-05,552.0,Jalgaon,Groceries
+O01390,2026-04-19,535.0,Pune,Personal Care
+O02336,2026-06-24,1026.0,Satara,Personal Care
+O01632,2026-05-08,720.0,Jalgaon,Vegetables
+O02229,2026-06-18,514.0,Solapur,Personal Care
+O00243,2026-01-22,370.0,Mumbai,Snacks
+O01185,2026-04-02,996.0,Amravati,Personal Care
+O02369,2026-06-26,764.0,Kolhapur,Snacks
+O01761,2026-05-18,742.0,Aurangabad,Snacks
+O00560,2026-02-15,772.0,Jalgaon,Personal Care
+O00044,2026-01-04,1123.0,Nagpur,Snacks
+O01458,,1311.0,Amravati,Vegetables
+O00091,2026-01-08,602.0,Nagpur,Vegetables
+O00343,2026-01-30,894.0,Pune,Dairy
+O02215,2026-06-16,907.0,Solapur,Dairy
+O00058,2026-01-05,1008.0,Pune,Groceries
+O00347,2026-01-30,933.0,Jalgaon,Personal Care
+O02058,2026-06-06,794.0,Mumbai,Snacks
+O00272,2026-01-25,853.0,Nashik,Snacks
+O01337,2026-04-14,0.0,Amravati,Dairy
+O01324,2026-04-13,1181.0,Mumbai,Groceries
+O00711,2026-02-26,1190.0,Amravati,Snacks
+O00358,2026-01-31,482.0,Nagpur,Personal Care
+O01965,2026-05-31,582.0,Nashik,Groceries
+O02324,2026-06-23,1657.0,Mumbai,Snacks
+O00542,2026-02-14,1072.0,Nagpur,Dairy
+O00660,2026-02-22,1529.0,Mumbai,Groceries
+O00369,2026-01-31,429.0,Pune,Dairy
+O01848,2026-05-24,402.0,Jalgaon,Snacks
+O00290,2026-01-26,1214.0,Nashik,Snacks
+O00910,2026-03-15,369.0,Solapur,Dairy
+O00605,2026-02-18,574.0,Mumbai,Groceries
+O00254,2026-01-23,1169.0,Pune,Dairy
+O01297,2026-04-12,688.0,Nagpur,Dairy
+O02208,2026-06-16,1010.0,Nagpur,Vegetables
+O02197,2026-06-15,899.0,Aurangabad,Personal Care
+O01059,2026-03-24,390.0,Amravati,Dairy
+O01818,2026-05-22,820.0,Jalgaon,Groceries
+O01501,2026-04-29,560.0,Solapur,Personal Care
+O02082,2026-06-07,1346.0,Aurangabad,Vegetables
+O00179,2026-01-17,651.0,Amravati,Groceries
+O00010,2026-01-01,518.0,Solapur,Groceries
+O01570,2026-05-03,340.0,Nagpur,Groceries
+O00821,2026-03-07,453.0,Aurangabad,Dairy
+O01557,2026-05-02,1504.0,Solapur,Snacks
+O00636,2026-02-21,2319.0,Mumbai,Personal Care
+O02198,2026-06-15,480.0,Nagpur,Vegetables
+O02105,2026-06-09,634.0,Nashik,Vegetables
+O01512,2026-04-30,462.0,Nagpur,Groceries
+O00648,2026-02-22,257.0,Pune,Vegetables
+O00894,2026-03-12,1954.0,Nagpur,Personal Care
+O00882,2026-03-11,490.0,Aurangabad,Groceries
+O02005,2026-06-02,1147.0,Solapur,Dairy
+O01898,2026-05-27,1941.0,Nashik,Personal Care
+O01665,2026-05-11,598.0,Solapur,Groceries
+O00499,2026-02-10,665.0,Mumbai,Personal Care
+O02281,2026-06-21,1492.0,Pune,Snacks
+O01113,2026-03-29,482.0,Amravati,Snacks
+O00824,2026-03-07,987.0,Mumbai,Groceries
+O00425,2026-02-04,1380.0,Mumbai,Dairy
+O01081,2026-03-26,1778.0,Satara,Personal Care
+O01676,2026-05-11,660.0,Mumbai,Vegetables
+O01391,2026-04-19,413.0,Satara,Personal Care
+O02396,2026-06-28,1505.0,Nashik,Vegetables
+O01662,2026-05-11,2273.0,Nashik,Personal Care
+O00594,2026-02-17,1000.0,Aurangabad,Dairy
+O02112,2026-06-09,1182.0,Amravati,Snacks
+O00929,2026-03-16,1049.0,Aurangabad,Groceries
+O01750,2026-05-16,404.0,Jalgaon,Personal Care
+O00941,2026-03-17,747.0,Kolhapur,Groceries
+O00606,2026-02-19,860.0,Pune,Vegetables
+O00362,2026-01-31,736.0,Solapur,Groceries
+O01686,2026-05-12,423.0,Kolhapur,Groceries
+O01314,2026-04-12,490.0,Jalgaon,Dairy
+O01419,2026-04-23,246.0,Pune,Personal Care
+O00565,2026-02-15,703.0,Solapur,Dairy
+O00688,2026-02-24,694.0,Nagpur,Vegetables
+O01770,2026-05-18,453.0,Aurangabad,Personal Care
+O01036,2026-03-23,640.0,Solapur,Personal Care
+O01998,2026-06-02,1537.0,Satara,Dairy
+O01977,2026-06-01,994.0,Mumbai,Personal Care
+O00249,2026-01-22,-769.0,Solapur,Vegetables
+O00977,2026-03-19,451.0,Solapur,Personal Care
+O00851,2026-03-09,825.0,Mumbai,Groceries
+O00680,2026-02-23,447.0,Jalgaon,Personal Care
+O02083,2026-06-07,531.0,Kolhapur,Vegetables
+O00481,2026-02-09,366.0,Amravati,Vegetables
+O01572,2026-05-03,1025.0,Jalgaon,Snacks
+O00972,2026-03-19,488.0,Satara,Vegetables
+O02013,2026-06-03,373.0,Nashik,Groceries
+O00527,2026-02-12,1022.0,Mumbai,Dairy
+O02008,2026-06-03,937.0,Mumbai,Snacks
+O00570,2026-02-16,641.0,Mumbai,Snacks
+O00301,2026-01-26,1298.0,Jalgaon,Groceries
+O01001,2026-03-21,514.0,Satara,Vegetables
+O01532,2026-05-01,836.0,Pune,Groceries
+O00004,2026-01-01,1094.0,Aurangabad,Personal Care
+O01954,2026-05-30,0.0,Satara,Personal Care
+O00036,2026-01-03,720.0,Satara,Personal Care
+O01710,2026-05-13,572.0,Solapur,Vegetables
+O02121,2026-06-11,771.0,Kolhapur,Groceries
+O02158,2026-06-13,1682.0,Amravati,Personal Care
+O01242,2026-04-08,1000.0,Kolhapur,Personal Care
+O00563,2026-02-15,492.0,Satara,Personal Care
+O02426,2026-06-29,1072.0,Nagpur,Dairy
+O00056,2026-01-05,735.0,Jalgaon,Personal Care
+O02131,2026-06-12,326.0,Mumbai,Vegetables
+O02293,2026-06-21,809.0,Nagpur,Personal Care
+O00581,2026-02-16,599.0,Kolhapur,Vegetables
+O01851,2026-05-24,434.0,Solapur,Personal Care
+O00408,2026-02-03,542.0,Jalgaon,Dairy
+O01976,2026-06-01,1145.0,Amravati,Dairy
+O01923,2026-05-29,205.0,Aurangabad,Vegetables
+O02053,2026-06-05,995.0,Solapur,Groceries
+O01777,2026-05-19,578.0,Solapur,Personal Care
+O00132,2026-01-11,740.0,Mumbai,Groceries
+O00232,2026-01-21,1453.0,Nashik,Vegetables
+O01982,2026-06-01,764.0,Nashik,Groceries
+O00683,2026-02-23,853.0,Pune,Vegetables
+O01797,2026-05-21,926.0,Nagpur,Groceries
+O01370,2026-04-17,1016.0,Mumbai,Dairy
+O00825,2026-03-07,1004.0,Aurangabad,Dairy
+O02052,2026-06-05,2345.0,Aurangabad,Personal Care
+O00617,2026-02-19,424.0,Solapur,Personal Care
+O00391,2026-02-02,680.0,Mumbai,Snacks
+O01487,2026-04-28,1070.0,Nagpur,Dairy
+O00665,2026-02-22,816.0,Satara,Snacks
+O01025,2026-03-22,756.0,Satara,Snacks
+O01764,2026-05-18,515.0,Satara,Groceries
+O00618,2026-02-20,1969.0,Aurangabad,Vegetables
+O00213,2026-01-19,938.0,Nashik,Groceries
+O00900,2026-03-13,1149.0,Jalgaon,Vegetables
+O01647,2026-05-10,1023.0,Jalgaon,Personal Care
+O01767,2026-05-18,346.0,Aurangabad,Personal Care
+O02165,2026-06-14,759.0,Kolhapur,Dairy
+O00310,2026-01-27,945.0,Pune,Snacks
+O01559,2026-05-03,917.0,Jalgaon,Groceries
+O00902,2026-03-13,977.0,Jalgaon,Snacks
+O01861,2026-05-25,994.0,Nashik,Dairy
+O00276,2026-01-25,735.0,Amravati,Dairy
+O00607,2026-02-19,1425.0,Nashik,Groceries
+O01783,2026-05-20,919.0,Pune,Vegetables
+O00375,2026-02-01,2038.0,Jalgaon,Dairy
+O00108,2026-01-09,,Aurangabad,Groceries
+O00878,2026-03-11,1176.0,Nagpur,Personal Care
+O01878,2026-05-26,347.0,Jalgaon,Groceries
+O00740,2026-03-01,513.0,Mumbai,Vegetables
+O02002,2026-06-02,442.0,Mumbai,Groceries
+O00380,2026-02-01,284.0,Satara,Dairy
+O00040,2026-01-04,174.0,Jalgaon,Groceries
+O00812,2026-03-06,598.0,Nagpur,Vegetables
+O00006,2026-01-01,933.0,Nashik,Snacks
+O00064,2026-01-05,513.0,Nashik,Groceries
+O00998,2026-03-20,2535.0,Mumbai,Personal Care
+O00879,2026-03-11,698.0,Satara,Snacks
+O01892,2026-05-27,507.0,Satara,Groceries
+O00903,2026-03-13,855.0,Pune,Vegetables
+O01105,2026-03-28,478.0,Mumbai,Dairy
+O00962,2026-03-18,349.0,Solapur,Dairy
+O02100,2026-06-09,580.0,Amravati,Vegetables
+O01866,2026-05-25,2800.0,Aurangabad,Groceries
+O00427,2026-02-05,1202.0,Kolhapur,Personal Care
+O00285,2026-01-25,680.0,Jalgaon,Snacks
+O01054,2026-03-24,1172.0,Kolhapur,Snacks
+O01276,2026-04-10,456.0,Pune,Snacks
+O01516,2026-04-30,1190.0,Nagpur,Personal Care
+O00942,2026-03-17,2553.0,Nashik,Personal Care
+O00341,2026-01-30,854.0,Jalgaon,Vegetables
+O00794,2026-03-05,585.0,Nashik,Snacks
+O01383,2026-04-18,367.0,Amravati,Personal Care
+O01102,2026-03-28,738.0,Solapur,Personal Care
+O01994,2026-06-02,571.0,Nashik,Groceries
+O02308,2026-06-21,625.0,Jalgaon,Vegetables
+O02093,2026-06-07,388.0,Satara,Snacks
+O02277,2026-06-20,856.0,Nagpur,Snacks
+O02018,2026-06-03,1890.0,Nashik,Personal Care
+O01268,2026-04-10,1734.0,Pune,Groceries
+O02174,2026-06-14,774.0,Nagpur,Vegetables
+O00517,2026-02-12,774.0,Nashik,Groceries
+O01350,2026-04-15,1161.0,Aurangabad,Snacks
+O01583,2026-05-04,586.0,Satara,Personal Care
+O00666,2026-02-22,1083.0,Jalgaon,Dairy
+O01240,2026-04-07,801.0,Solapur,Personal Care
+O01302,2026-04-12,549.0,Jalgaon,Vegetables
+O01428,2026-04-24,650.0,Mumbai,Dairy
+O02247,2026-06-19,2346.0,Solapur,Vegetables
+O01438,2026-04-24,1407.0,Nashik,Vegetables
+O02381,2026-06-27,626.0,Amravati,Personal Care
+O01735,2026-05-15,1358.0,Aurangabad,Groceries
+O00580,2026-02-16,890.0,Jalgaon,Snacks
+O00113,2026-01-10,404.0,Aurangabad,Vegetables
+O01272,2026-04-10,326.0,Pune,Personal Care
+O00931,2026-03-16,554.0,Kolhapur,Vegetables
+O00383,2026-02-01,267.0,Mumbai,Dairy
+O01418,2026-04-21,981.0,Satara,Snacks
+O00127,2026-01-11,346.0,Mumbai,Personal Care
+O00450,2026-02-06,2353.0,Amravati,Groceries
+O01006,2026-03-21,684.0,Aurangabad,Groceries
+O01864,2026-05-25,1022.0,Solapur,Vegetables
+O01841,2026-05-24,564.0,Amravati,Dairy
+O00089,2026-01-08,678.0,Nagpur,Personal Care
+O00908,2026-03-15,1045.0,Mumbai,Dairy
+O01979,2026-06-01,442.0,Pune,Snacks
+O00708,2026-02-25,608.0,Aurangabad,Personal Care
+O01499,2026-04-29,333.0,Kolhapur,Groceries
+O01581,2026-05-04,1611.0,Aurangabad,Groceries
+O01643,2026-05-09,2259.0,Pune,Personal Care
+O01600,2026-05-05,359.0,Pune,Dairy
+O01696,2026-05-12,741.0,Satara,Dairy
+O00192,2026-01-18,767.0,Satara,Personal Care
+O02282,2026-06-21,946.0,Nagpur,Dairy
+O01921,2026-05-29,749.0,Solapur,Dairy
+O00613,2026-02-19,660.0,Amravati,Personal Care
+O01758,2026-05-16,797.0,Amravati,Personal Care
+O00906,2026-03-15,626.0,Amravati,Dairy
+O00184,2026-01-17,1761.0,Nagpur,Dairy
+O00410,2026-02-03,1247.0,Nashik,Groceries
+O02322,2026-06-22,688.0,Aurangabad,Groceries
+O01237,,2588.0,Amravati,Snacks
+O00434,2026-02-05,1550.0,Pune,Groceries
+O01492,2026-04-28,508.0,Nashik,Snacks
+O01490,2026-04-28,2263.0,Nashik,Snacks
+O02269,2026-06-20,261.0,Nagpur,Groceries
+O00709,2026-02-26,526.0,Nashik,Dairy
+O00326,2026-01-29,1883.0,Satara,Dairy
+O01897,2026-05-27,415.0,Nagpur,Dairy
+O01080,2026-03-26,1587.0,Amravati,Vegetables
+O02362,2026-06-26,731.0,Solapur,Dairy
+O01316,2026-04-13,1298.0,Pune,Vegetables
+O00054,2026-01-05,450.0,Kolhapur,Personal Care
+O00195,2026-01-18,634.0,Nagpur,Vegetables
+O00989,2026-03-20,295.0,Nashik,Vegetables
+O00773,2026-03-03,964.0,Mumbai,Groceries
+O00202,2026-01-18,396.0,Kolhapur,Vegetables
+O02252,2026-06-20,930.0,Nagpur,Groceries
+O00328,2026-01-29,1141.0,Satara,Vegetables
+O02280,2026-06-20,339.0,Jalgaon,Dairy
+O01192,,936.0,Nashik,Groceries
+O02413,2026-06-29,537.0,Amravati,Personal Care
+O00307,2026-01-27,615.0,Jalgaon,Groceries
+O02391,2026-06-27,595.0,Nagpur,Snacks
+O00267,2026-01-25,651.0,Aurangabad,Vegetables
+O00163,2026-01-14,853.0,Mumbai,Snacks
+O01465,2026-04-26,584.0,Nagpur,Snacks
+O00835,2026-03-08,527.0,Kolhapur,Snacks
+O01355,2026-04-16,1627.0,Aurangabad,Groceries
+O02357,2026-06-25,901.0,Amravati,Dairy
+O01044,2026-03-24,1495.0,Jalgaon,Personal Care
+O00937,2026-03-17,1822.0,Satara,Groceries
+O01379,2026-04-18,2697.0,Nagpur,Personal Care
+O00758,2026-03-02,541.0,Nashik,Dairy
+O01630,2026-05-08,1139.0,Jalgaon,Personal Care
