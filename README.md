@@ -45,3 +45,4 @@ grow together instead of one racing ahead of the other.
 | 17 | [Funnel Analysis: Signup → First Order → Second Order](day-17-funnel-analysis/) ✅ | funnel step counts, drop-off %, conversion by channel & month, median days to first order |
 | 18 | [RFM Analysis: Who Are My Best Customers, and Who Is Drifting Away?](day-18-rfm-analysis/) ✅ | RFM scoring, NTILE quintiles, segment rules, revenue at risk |
 | 19 | [Rolling Average: Is My Shop Actually Growing, or Is It Just a Good Week?](day-19-rolling-average/) ✅ | 7-day rolling average, window functions, complete calendar vs skipped zero days |
+| 20 | [Percentile and Top-N per Group: Which Products Carry Each Category, and Where Do Salaries Really Sit?](day-20-percentile-top-n-per-group/) ✅ | Top 3 products carry 49.84% of revenue; P90 salary Rs. 1,02,600, top 10% earners take 20.57% of the salary bill |
