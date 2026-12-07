@@ -1,0 +1,1259 @@
+sale_id,product_name,category,city,units,unit_price,sale_date
+590,Orient Electric Iron,Home Appliances,Kolkata,5,1442,2026-09-12
+281,Acer Aspire Lite,Laptops,Hyderabad,6,43073,2026-06-04
+680,Milton Casserole Set,Kitchen,Delhi,3,2043,2026-08-25
+1063,Plum Moisturizer,Beauty,Mumbai,9,616,2026-11-08
+914,Biba Kurti,Fashion,Delhi,4,1737,2026-11-27
+274,ASUS VivoBook 15,Laptops,Delhi,2,53044,2026-08-13
+1060,Mamaearth Face Wash,Beauty,Ahmedabad,11,338,2026-01-25
+1160,Himalaya Face Pack,Beauty,Hyderabad,3,256,2026-08-17
+774,Butterfly Wet Grinder,Kitchen,Hyderabad,5,5575,2026-01-08
+1101,Maybelline Kajal,Beauty,Delhi,3,387,2026-05-03
+412,Voltas 1.5T AC,Home Appliances,Ahmedabad,5,35713,2026-07-18
+967,Woodland Boots,Fashion,Mumbai,1,4400,2026-01-06
+127,POCO X6,Mobiles,Mumbai,4,22042,2026-09-15
+254,Dell Inspiron 15,Laptops,Ahmedabad,1,60811,2026-02-10
+114,iPhone 15,Mobiles,Lucknow,9,64085,2026-05-09
+485,Philips Mixer Grinder,Home Appliances,Delhi,2,5242,2026-03-04
+748,Prestige Induction Cooktop,Kitchen,Lucknow,3,3628,2026-02-04
+704,Wonderchef Fry Pan,Kitchen,Mumbai,5,1795,2026-10-10
+553,Eureka Forbes Vacuum Cleaner,Home Appliances,Chennai,1,9440,2026-11-25
+388,Lenovo LOQ,Laptops,Bengaluru,5,66593,2026-11-26
+466,Bajaj Ceiling Fan,Home Appliances,Chennai,5,2565,2026-08-30
+663,Milton Casserole Set,Kitchen,Bengaluru,3,1942,2026-10-06
+191,Infinix Note 40,Mobiles,Kolkata,4,16652,2026-04-29
+613,Prestige Pressure Cooker 5L,Kitchen,Hyderabad,1,1539,2026-03-01
+131,POCO X6,Mobiles,Chennai,4,,2026-06-19
+597,Orient Electric Iron,Home Appliances,Pune,3,1542,2026-08-12
+298,Acer Aspire Lite,Laptops,Jaipur,12,43986,2026-11-26
+1061,Plum Moisturizer,Beauty,Mumbai,5,580,2026-04-29
+479,Bajaj Ceiling Fan,Home Appliances,Pune,4,2405,2026-08-12
+1182,L'Oreal Hair Oil,Beauty,Lucknow,1,543,2026-03-16
+534,Crompton Air Cooler,Home Appliances,Lucknow,2,9995,2026-08-19
+238,Lenovo IdeaPad Slim 3,Laptops,Ahmedabad,8,46579,2026-10-30
+17,Samsung Galaxy M34,Mobiles,Bengaluru,4,16275,2026-06-02
+907,Biba Kurti,Fashion,Lucknow,4,1863,2026-06-04
+154,Motorola G84,Mobiles,Kolkata,2,19637,2026-02-06
+204,HP 15s,Laptops,Lucknow,3,55600,2026-08-16
+867,Roadster Cotton Shirt,Fashion,Mumbai,7,1028,2026-07-30
+552,Eureka Forbes Vacuum Cleaner,Home Appliances,Kolkata,1,9159,2026-01-01
+162,Oppo Reno 11,Mobiles,Chennai,4,29919,2026-11-14
+665,Milton Casserole Set,Kitchen,Delhi,2,1947,2026-07-14
+785,Sunflame Chimney,Kitchen,Jaipur,2,13332,2026-03-29
+506,Havells Water Heater,Home Appliances,Lucknow,3,7680,2026-01-05
+279,ASUS VivoBook 15,Laptops,Hyderabad,4,55074,2026-08-10
+922,Adidas Sneakers,Fashion,Hyderabad,3,7288,2026-09-06
+731,Tupperware Storage Set,Kitchen,Hyderabad,2,2596,2026-10-16
+649,Pigeon Gas Stove 4 Burner,Kitchen,Ahmedabad,4,6933,2026-05-08
+1199,L'Oreal Hair Oil,Beauty,Mumbai,5,530,2026-03-18
+457,Samsung 7kg Washing Machine,Home Appliances,Bengaluru,7,25141,2026-04-10
+1191,L'Oreal Hair Oil,Beauty,Hyderabad,3,528,2026-02-17
+1141,Himalaya Face Pack,Beauty,Lucknow,4,251,2026-10-24
+229,Lenovo IdeaPad Slim 3,Laptops,Chennai,12,51092,2026-06-02
+828,Nike Running Shoes,Fashion,Bengaluru,2,5891,2026-09-29
+1124,Forest Essentials Serum,Beauty,Jaipur,5,1430,2026-04-08
+1178,Sugar Matte Lipstick,Beauty,Bengaluru,3,714,2026-08-26
+75,Vivo Y200,Mobiles,Jaipur,7,21849,2026-05-02
+133,POCO X6,Mobiles,Ahmedabad,4,21348,2026-04-22
+1136,Forest Essentials Serum,Beauty,Bengaluru,3,1559,2026-06-01
+315,MacBook Air M3,Laptops,Kolkata,1,104917,2026-02-28
+93,Realme 12 Pro,Mobiles,Ahmedabad,1,26022,2026-09-27
+769,Butterfly Wet Grinder,Kitchen,Mumbai,2,5374,2026-01-04
+231,Lenovo IdeaPad Slim 3,Laptops,Lucknow,2,,2026-03-22
+287,Acer Aspire Lite,Laptops,Pune,12,42426,2026-03-03
+120,iPhone 15,Mobiles,Lucknow,1,64526,2026-06-27
+197,Infinix Note 40,Mobiles,Chennai,2,16113,2026-05-27
+350,Samsung Galaxy Book 4,Laptops,Chennai,4,64604,2026-04-28
+755,Prestige Induction Cooktop,Kitchen,Kolkata,2,3351,2026-06-18
+1000,FabIndia Handloom Saree,Fashion,Lucknow,6,3438,2026-03-09
+568,LG Microwave Oven,Home Appliances,Lucknow,2,11741,2026-10-02
+78,Vivo Y200,Mobiles,Chennai,6,22588,2026-05-15
+124,POCO X6,Mobiles,Lucknow,6,22590,2026-03-17
+8,Samsung Galaxy M34,Mobiles,Pune,11,15747,2026-01-14
+737,Tupperware Storage Set,Kitchen,Pune,9,2521,2026-11-30
+981,FabIndia Handloom Saree,Fashion,Kolkata,3,3619,2026-06-29
+813,Levi's 511 Jeans,Fashion,Pune,7,3092,2026-10-14
+173,Oppo Reno 11,Mobiles,Mumbai,4,28887,2026-01-21
+961,Woodland Boots,Fashion,Bengaluru,3,4575,2026-06-26
+794,Sunflame Chimney,Kitchen,Mumbai,2,12706,2026-01-14
+727,Tupperware Storage Set,Kitchen,Lucknow,7,2563,2026-03-11
+1020,Lakme Lipstick,Beauty,Hyderabad,4,777,2026-11-06
+105,iPhone 15,Mobiles,Delhi,9,69611,2026-08-08
+1129,Forest Essentials Serum,Beauty,Delhi,3,,2026-03-24
+195,Infinix Note 40,Mobiles,Jaipur,4,16309,2026-10-25
+188,Infinix Note 40,Mobiles,Lucknow,2,15824,2026-01-28
+683,Borosil Glass Bowl Set,Kitchen,Lucknow,1,955,2026-11-11
+555,Eureka Forbes Vacuum Cleaner,Home Appliances,Jaipur,3,9435,2026-01-12
+396,Lenovo LOQ,Laptops,Ahmedabad,5,68603,2026-07-17
+344,Samsung Galaxy Book 4,Laptops,Pune,6,65665,2026-11-17
+170,Oppo Reno 11,Mobiles,Mumbai,7,30098,2026-10-06
+1090,Biotique Shampoo,Beauty,Pune,10,295,2026-10-08
+220,HP 15s,Laptops,Kolkata,1,51179,2026-01-18
+451,Samsung 7kg Washing Machine,Home Appliances,Lucknow,5,25623,2026-08-07
+562,LG Microwave Oven,Home Appliances,Lucknow,3,12067,2026-03-28
+1111,Maybelline Kajal,Beauty,Jaipur,4,400,2026-01-18
+22,Redmi Note 13,Mobiles,Jaipur,9,18416,2026-02-05
+821,Nike Running Shoes,Fashion,Hyderabad,6,6113,2026-03-15
+852,Puma T-Shirt,Fashion,Kolkata,1,1284,2026-02-12
+121,POCO X6,Mobiles,Ahmedabad,11,22497,2026-11-02
+740,Tupperware Storage Set,Kitchen,Hyderabad,9,2468,2026-10-16
+470,Bajaj Ceiling Fan,Home Appliances,Chennai,2,2490,2026-01-03
+1140,Forest Essentials Serum,Beauty,Delhi,3,1444,2026-04-15
+65,Vivo Y200,Mobiles,Jaipur,6,22025,2026-03-07
+1011,Lakme Lipstick,Beauty,Ahmedabad,4,807,2026-03-09
+592,Orient Electric Iron,Home Appliances,Ahmedabad,9,1434,2026-05-28
+844,Puma T-Shirt,Fashion,Hyderabad,4,1273,2026-03-12
+1043,Mamaearth Face Wash,Beauty,Kolkata,4,347,2026-05-26
+848,Puma T-Shirt,Fashion,Jaipur,1,1283,2026-07-26
+621,Hawkins Cooker 3L,Kitchen,Pune,5,1301,2026-10-09
+271,ASUS VivoBook 15,Laptops,Lucknow,4,57655,2026-01-29
+395,Lenovo LOQ,Laptops,Pune,1,66576,2026-11-01
+333,MSI Modern 14,Laptops,Lucknow,2,54540,2026-10-06
+291,Acer Aspire Lite,Laptops,Jaipur,12,43462,2026-04-19
+693,Borosil Glass Bowl Set,Kitchen,Hyderabad,3,1045,2026-07-09
+665,Milton Casserole Set,Kitchen,Delhi,2,1947,2026-07-14
+551,Eureka Forbes Vacuum Cleaner,Home Appliances,Bengaluru,2,8862,2026-01-14
+631,Hawkins Cooker 3L,Kitchen,Kolkata,6,1246,2026-10-17
+626,Hawkins Cooker 3L,Kitchen,Kolkata,3,1253,2026-01-08
+610,Prestige Pressure Cooker 5L,Kitchen,Hyderabad,5,1513,2026-05-07
+698,Borosil Glass Bowl Set,Kitchen,Ahmedabad,1,1048,2026-04-01
+1154,Himalaya Face Pack,Beauty,Kolkata,1,253,2026-03-25
+196,Infinix Note 40,Mobiles,Chennai,2,15883,2026-03-16
+261,ASUS VivoBook 15,Laptops,Jaipur,4,54406,2026-02-10
+400,Lenovo LOQ,Laptops,Jaipur,5,68888,2026-03-01
+1084,Biotique Shampoo,Beauty,Ahmedabad,4,307,2026-09-14
+426,LG 260L Fridge,Home Appliances,Bengaluru,4,31391,2026-05-06
+643,Pigeon Gas Stove 4 Burner,Kitchen,Ahmedabad,1,6785,2026-01-26
+101,iPhone 15,Mobiles,Ahmedabad,4,68910,2026-08-29
+296,Acer Aspire Lite,Laptops,Kolkata,4,41722,2026-10-26
+606,Prestige Pressure Cooker 5L,Kitchen,Pune,2,1558,2026-03-19
+668,Milton Casserole Set,Kitchen,Bengaluru,1,2073,2026-07-29
+912,Biba Kurti,Fashion,Chennai,5,1742,2026-09-28
+1096,Biotique Shampoo,Beauty,Ahmedabad,2,297,2026-06-02
+1117,Maybelline Kajal,Beauty,Jaipur,1,380,2026-06-01
+974,Woodland Boots,Fashion,Mumbai,3,4517,2026-06-08
+242,Dell Inspiron 15,Laptops,Lucknow,2,60811,2026-06-06
+16,Samsung Galaxy M34,Mobiles,Chennai,11,16188,2026-02-18
+480,Bajaj Ceiling Fan,Home Appliances,Bengaluru,5,2442,2026-11-17
+614,Prestige Pressure Cooker 5L,Kitchen,Lucknow,3,1508,2026-08-25
+879,Roadster Cotton Shirt,Fashion,Delhi,3,1034,2026-11-26
+1076,Plum Moisturizer,Beauty,Pune,5,618,2026-02-05
+984,FabIndia Handloom Saree,Fashion,Ahmedabad,7,3597,2026-09-15
+1069,Plum Moisturizer,Beauty,Jaipur,9,571,2026-05-19
+632,Hawkins Cooker 3L,Kitchen,Kolkata,9,1296,2026-07-20
+919,Biba Kurti,Fashion,Mumbai,7,1814,2026-03-12
+410,Voltas 1.5T AC,Home Appliances,Delhi,3,33299,2026-10-23
+345,Samsung Galaxy Book 4,Laptops,Mumbai,5,63307,2026-06-04
+175,Oppo Reno 11,Mobiles,Lucknow,4,29927,2026-10-12
+744,Prestige Induction Cooktop,Kitchen,Mumbai,1,3400,2026-07-02
+1130,Forest Essentials Serum,Beauty,Jaipur,5,1477,2026-07-24
+164,Oppo Reno 11,Mobiles,Chennai,5,30314,2026-04-24
+831,Nike Running Shoes,Fashion,Chennai,4,6046,2026-04-17
+109,iPhone 15,Mobiles,Delhi,9,64332,2026-08-09
+816,Levi's 511 Jeans,Fashion,Jaipur,9,3098,2026-02-02
+1143,Himalaya Face Pack,Beauty,Bengaluru,1,248,2026-09-24
+545,Eureka Forbes Vacuum Cleaner,Home Appliances,Hyderabad,1,9033,2026-10-29
+286,Acer Aspire Lite,Laptops,Lucknow,2,42381,2026-08-07
+868,Roadster Cotton Shirt,Fashion,Ahmedabad,4,999,2026-06-13
+636,Hawkins Cooker 3L,Kitchen,Chennai,8,1283,2026-03-29
+60,OnePlus Nord CE 4,Mobiles,Chennai,2,25745,2026-04-16
+302,MacBook Air M3,Laptops,Bengaluru,7,99986,2026-06-23
+422,LG 260L Fridge,Home Appliances,Jaipur,1,31460,2026-02-07
+717,Wonderchef Fry Pan,Kitchen,Hyderabad,2,1771,2026-10-21
+1077,Plum Moisturizer,Beauty,Lucknow,5,627,2026-11-09
+48,OnePlus Nord CE 4,Mobiles,Lucknow,3,24071,2026-01-13
+463,Bajaj Ceiling Fan,Home Appliances,Mumbai,5,2624,2026-02-06
+823,Nike Running Shoes,Fashion,Mumbai,6,6206,2026-01-05
+589,Orient Electric Iron,Home Appliances,Kolkata,8,1562,2026-09-23
+411,Voltas 1.5T AC,Home Appliances,Bengaluru,3,36325,2026-05-03
+142,Motorola G84,Mobiles,Chennai,2,20097,2026-04-15
+600,Orient Electric Iron,Home Appliances,Hyderabad,5,1542,2026-10-30
+1087,Biotique Shampoo,Beauty,Delhi,10,299,2026-10-30
+81,Realme 12 Pro,Mobiles,Kolkata,2,26361,2026-08-14
+239,Lenovo IdeaPad Slim 3,Laptops,Mumbai,4,50141,2026-09-15
+706,Wonderchef Fry Pan,Kitchen,Hyderabad,5,1884,2026-08-19
+904,Biba Kurti,Fashion,Ahmedabad,5,1861,2026-03-06
+260,Dell Inspiron 15,Laptops,Chennai,3,58506,2026-02-12
+366,HP Victus Gaming,Laptops,Ahmedabad,9,73350,2026-02-23
+280,ASUS VivoBook 15,Laptops,Hyderabad,5,56979,2026-02-25
+1167,Sugar Matte Lipstick,Beauty,Kolkata,7,690,2026-08-02
+810,Levi's 511 Jeans,Fashion,Bengaluru,3,3002,2026-08-29
+865,Roadster Cotton Shirt,Fashion,Kolkata,6,998,2026-09-07
+675,Milton Casserole Set,Kitchen,Kolkata,1,1937,2026-01-13
+279,ASUS VivoBook 15,Laptops,Hyderabad,,55074,2026-08-10
+1093,Biotique Shampoo,Beauty,Bengaluru,4,311,2026-05-05
+99,Realme 12 Pro,Mobiles,Mumbai,3,27225,2026-07-06
+1024,Nivea Body Lotion,Beauty,Chennai,8,521,2026-05-17
+200,Infinix Note 40,Mobiles,Chennai,2,15731,2026-01-03
+702,Wonderchef Fry Pan,Kitchen,Ahmedabad,3,1832,2026-07-29
+1023,Nivea Body Lotion,Beauty,Kolkata,9,516,2026-02-28
+36,Redmi Note 13,Mobiles,Bengaluru,9,17753,2026-09-29
+707,Wonderchef Fry Pan,Kitchen,Mumbai,5,1806,2026-01-03
+536,Crompton Air Cooler,Home Appliances,Pune,2,9589,2026-01-09
+1037,Nivea Body Lotion,Beauty,Hyderabad,9,478,2026-09-05
+826,Nike Running Shoes,Fashion,Ahmedabad,1,5790,2026-02-06
+337,MSI Modern 14,Laptops,Bengaluru,2,54318,2026-10-17
+1146,Himalaya Face Pack,Beauty,Jaipur,1,261,2026-06-04
+163,Oppo Reno 11,Mobiles,Lucknow,1,29482,2026-04-28
+1197,L'Oreal Hair Oil,Beauty,Hyderabad,3,527,2026-01-02
+1156,Himalaya Face Pack,Beauty,Pune,2,239,2026-03-07
+1072,Plum Moisturizer,Beauty,Chennai,3,629,2026-06-08
+1188,L'Oreal Hair Oil,Beauty,Lucknow,6,576,2026-08-31
+916,Biba Kurti,Fashion,Pune,2,1745,2026-04-21
+1169,Sugar Matte Lipstick,Beauty,Lucknow,7,729,2026-06-15
+1078,Plum Moisturizer,Beauty,Lucknow,3,598,2026-10-03
+1017,Lakme Lipstick,Beauty,Pune,4,786,2026-06-23
+1168,Sugar Matte Lipstick,Beauty,Bengaluru,8,720,2026-03-11
+187,Infinix Note 40,Mobiles,Jaipur,4,16165,2026-02-04
+804,Levi's 511 Jeans,Fashion,Ahmedabad,3,2883,2026-01-26
+931,Adidas Sneakers,Fashion,Delhi,1,7211,2026-09-07
+40,Redmi Note 13,Mobiles,Lucknow,9,18386,2026-06-01
+775,Butterfly Wet Grinder,Kitchen,Bengaluru,5,5467,2026-10-15
+300,Acer Aspire Lite,Laptops,Mumbai,12,44189,2026-05-25
+70,Vivo Y200,Mobiles,Bengaluru,7,22956,2026-01-23
+272,ASUS VivoBook 15,Laptops,Jaipur,3,55121,2026-10-26
+1121,Forest Essentials Serum,Beauty,Hyderabad,1,1546,2026-08-20
+866,Roadster Cotton Shirt,Fashion,Mumbai,4,950,2026-02-04
+480,Bajaj Ceiling Fan,Home Appliances,Bengaluru,5,2442,2026-11-17
+1051,Mamaearth Face Wash,Beauty,Bengaluru,11,346,2026-09-09
+1014,Lakme Lipstick,Beauty,Pune,1,802,2026-03-11
+1147,Himalaya Face Pack,Beauty,Mumbai,3,259,2026-09-10
+218,HP 15s,Laptops,Lucknow,6,50962,2026-11-01
+530,Crompton Air Cooler,Home Appliances,Jaipur,1,10080,2026-04-04
+1127,Forest Essentials Serum,Beauty,Hyderabad,4,1449,2026-04-20
+986,FabIndia Handloom Saree,Fashion,Hyderabad,1,3526,2026-01-15
+837,Nike Running Shoes,Fashion,Jaipur,3,5747,2026-08-17
+990,FabIndia Handloom Saree,Fashion,Chennai,5,3441,2026-07-16
+616,Prestige Pressure Cooker 5L,Kitchen,Pune,5,1571,2026-06-10
+594,Orient Electric Iron,Home Appliances,Delhi,5,1513,2026-05-28
+214,HP 15s,Laptops,Mumbai,7,53945,2026-03-26
+671,Milton Casserole Set,Kitchen,Delhi,1,2085,2026-08-17
+365,HP Victus Gaming,Laptops,Mumbai,4,70886,2026-04-18
+167,Oppo Reno 11,Mobiles,Jaipur,5,31184,2026-11-15
+550,Eureka Forbes Vacuum Cleaner,Home Appliances,Delhi,2,9333,2026-05-10
+38,Redmi Note 13,Mobiles,Jaipur,3,18761,2026-07-18
+872,Roadster Cotton Shirt,Fashion,Bengaluru,4,1018,2026-06-18
+1165,Sugar Matte Lipstick,Beauty,Bengaluru,3,723,2026-07-05
+677,Milton Casserole Set,Kitchen,Ahmedabad,4,1962,2026-11-28
+870,Roadster Cotton Shirt,Fashion,Lucknow,1,998,2026-11-05
+123,POCO X6,Mobiles,Pune,6,22234,2026-07-04
+1036,Nivea Body Lotion,Beauty,Jaipur,9,507,2026-05-22
+1049,Mamaearth Face Wash,Beauty,Lucknow,7,358,2026-06-02
+970,Woodland Boots,Fashion,Delhi,7,4389,2026-05-30
+795,Sunflame Chimney,Kitchen,Mumbai,1,12659,2026-01-03
+478,Bajaj Ceiling Fan,Home Appliances,Lucknow,7,2551,2026-09-14
+96,Realme 12 Pro,Mobiles,Ahmedabad,2,26137,2026-06-05
+905,Biba Kurti,Fashion,Kolkata,7,1880,2026-03-05
+652,Pigeon Gas Stove 4 Burner,Kitchen,Kolkata,4,6678,2026-01-06
+825,Nike Running Shoes,Fashion,Mumbai,1,5767,2026-06-09
+709,Wonderchef Fry Pan,Kitchen,Pune,6,1776,2026-07-09
+802,Levi's 511 Jeans,Fashion,Delhi,9,3139,2026-02-04
+678,Milton Casserole Set,Kitchen,Mumbai,3,1948,2026-01-18
+913,Biba Kurti,Fashion,Pune,1,1794,2026-08-05
+630,Hawkins Cooker 3L,Kitchen,Chennai,2,1237,2026-01-24
+212,HP 15s,Laptops,Mumbai,4,53925,2026-01-23
+619,Prestige Pressure Cooker 5L,Kitchen,Pune,3,1560,2026-04-23
+544,Eureka Forbes Vacuum Cleaner,Home Appliances,Mumbai,3,8888,2026-03-26
+997,FabIndia Handloom Saree,Fashion,Chennai,1,3548,2026-02-20
+372,HP Victus Gaming,Laptops,Kolkata,4,76357,2026-06-17
+508,Havells Water Heater,Home Appliances,Delhi,4,7607,2026-04-30
+989,FabIndia Handloom Saree,Fashion,Mumbai,2,3505,2026-04-25
+1189,L'Oreal Hair Oil,Beauty,Jaipur,1,531,2026-06-26
+1120,Maybelline Kajal,Beauty,Delhi,4,396,2026-05-18
+129,POCO X6,Mobiles,Chennai,7,21907,2026-09-22
+620,Prestige Pressure Cooker 5L,Kitchen,Hyderabad,3,1525,2026-07-02
+1050,Mamaearth Face Wash,Beauty,Delhi,7,333,2026-06-07
+1041,Mamaearth Face Wash,Beauty,Mumbai,,366,2026-02-06
+720,Wonderchef Fry Pan,Kitchen,Kolkata,9,1854,2026-10-24
+104,iPhone 15,Mobiles,Delhi,4,66729,2026-05-24
+52,OnePlus Nord CE 4,Mobiles,Mumbai,5,26246,2026-09-11
+900,Allen Solly Blazer,Fashion,Lucknow,6,5897,2026-10-27
+416,Voltas 1.5T AC,Home Appliances,Delhi,3,35704,2026-09-26
+214,HP 15s,Laptops,Mumbai,7,,2026-03-26
+1056,Mamaearth Face Wash,Beauty,Bengaluru,7,361,2026-03-26
+874,Roadster Cotton Shirt,Fashion,Kolkata,,979,2026-03-06
+413,Voltas 1.5T AC,Home Appliances,Jaipur,,33756,2026-01-04
+749,Prestige Induction Cooktop,Kitchen,Chennai,2,3399,2026-07-12
+472,Bajaj Ceiling Fan,Home Appliances,Pune,1,2560,2026-09-12
+765,Butterfly Wet Grinder,Kitchen,Delhi,1,5474,2026-01-13
+993,FabIndia Handloom Saree,Fashion,Delhi,2,3415,2026-09-04
+957,HRX Track Pants,Fashion,Mumbai,3,889,2026-04-23
+481,Philips Mixer Grinder,Home Appliances,Mumbai,1,5053,2026-08-18
+1184,L'Oreal Hair Oil,Beauty,Ahmedabad,6,527,2026-02-20
+635,Hawkins Cooker 3L,Kitchen,Lucknow,2,1240,2026-11-11
+908,Biba Kurti,Fashion,Mumbai,1,1881,2026-11-22
+806,Levi's 511 Jeans,Fashion,Mumbai,3,3057,2026-01-28
+44,OnePlus Nord CE 4,Mobiles,Delhi,3,25347,2026-10-03
+375,HP Victus Gaming,Laptops,Mumbai,2,73027,2026-11-10
+705,Wonderchef Fry Pan,Kitchen,Delhi,5,1789,2026-06-04
+190,Infinix Note 40,Mobiles,Hyderabad,4,16457,2026-10-04
+303,MacBook Air M3,Laptops,Mumbai,5,96378,2026-10-30
+331,MSI Modern 14,Laptops,Jaipur,3,56248,2026-05-25
+909,Biba Kurti,Fashion,Bengaluru,5,1769,2026-11-02
+557,Eureka Forbes Vacuum Cleaner,Home Appliances,Ahmedabad,1,9282,2026-04-21
+297,Acer Aspire Lite,Laptops,Lucknow,12,43540,2026-03-27
+615,Prestige Pressure Cooker 5L,Kitchen,Bengaluru,,1524,2026-11-01
+679,Milton Casserole Set,Kitchen,Delhi,1,,2026-06-24
+180,Oppo Reno 11,Mobiles,Delhi,4,30986,2026-07-16
+558,Eureka Forbes Vacuum Cleaner,Home Appliances,Kolkata,2,8888,2026-03-06
+622,Hawkins Cooker 3L,Kitchen,Ahmedabad,3,1345,2026-10-17
+299,Acer Aspire Lite,Laptops,Lucknow,4,41898,2026-02-11
+972,Woodland Boots,Fashion,Mumbai,3,4492,2026-07-14
+891,Allen Solly Blazer,Fashion,Pune,4,6061,2026-03-21
+137,POCO X6,Mobiles,Mumbai,9,22180,2026-09-19
+62,Vivo Y200,Mobiles,Bengaluru,2,21700,2026-05-06
+602,Prestige Pressure Cooker 5L,Kitchen,Jaipur,4,1429,2026-11-10
+739,Tupperware Storage Set,Kitchen,Chennai,11,2568,2026-11-16
+208,HP 15s,Laptops,Chennai,1,54620,2026-06-03
+185,Infinix Note 40,Mobiles,Lucknow,1,16619,2026-10-15
+50,OnePlus Nord CE 4,Mobiles,Delhi,5,24362,2026-06-12
+735,Tupperware Storage Set,Kitchen,Pune,9,2578,2026-05-06
+906,Biba Kurti,Fashion,Mumbai,5,1790,2026-10-11
+306,MacBook Air M3,Laptops,Mumbai,5,102066,2026-07-08
+684,Borosil Glass Bowl Set,Kitchen,Mumbai,2,1039,2026-08-13
+420,Voltas 1.5T AC,Home Appliances,Ahmedabad,7,33762,2026-11-15
+491,Philips Mixer Grinder,Home Appliances,Lucknow,1,5203,2026-04-08
+583,Orient Electric Iron,Home Appliances,Mumbai,2,1465,2026-01-31
+856,Puma T-Shirt,Fashion,Jaipur,2,1260,2026-06-09
+527,Crompton Air Cooler,Home Appliances,Chennai,1,9557,2026-11-15
+871,Roadster Cotton Shirt,Fashion,Chennai,3,996,2026-07-30
+738,Tupperware Storage Set,Kitchen,Mumbai,2,2468,2026-06-09
+401,Voltas 1.5T AC,Home Appliances,Bengaluru,2,36283,2026-03-20
+257,Dell Inspiron 15,Laptops,Hyderabad,3,60182,2026-04-22
+1134,Forest Essentials Serum,Beauty,Jaipur,5,1484,2026-04-22
+31,Redmi Note 13,Mobiles,Ahmedabad,3,18493,2026-05-30
+469,Bajaj Ceiling Fan,Home Appliances,Chennai,4,2554,2026-11-11
+1053,Mamaearth Face Wash,Beauty,Pune,4,345,2026-01-12
+944,HRX Track Pants,Fashion,Kolkata,7,878,2026-06-28
+1172,Sugar Matte Lipstick,Beauty,Delhi,4,695,2026-05-10
+437,LG 260L Fridge,Home Appliances,Lucknow,3,31255,2026-07-23
+658,Pigeon Gas Stove 4 Burner,Kitchen,Mumbai,1,7239,2026-08-29
+444,Samsung 7kg Washing Machine,Home Appliances,Mumbai,2,25047,2026-01-09
+655,Pigeon Gas Stove 4 Burner,Kitchen,Chennai,2,7279,2026-04-30
+232,Lenovo IdeaPad Slim 3,Laptops,Delhi,8,51116,2026-08-06
+566,LG Microwave Oven,Home Appliances,Ahmedabad,1,11838,2026-06-07
+449,Samsung 7kg Washing Machine,Home Appliances,Chennai,7,24409,2026-04-27
+82,Realme 12 Pro,Mobiles,Kolkata,1,24701,2026-04-22
+489,Philips Mixer Grinder,Home Appliances,Bengaluru,2,4776,2026-05-19
+842,Puma T-Shirt,Fashion,Chennai,1,1244,2026-04-24
+860,Puma T-Shirt,Fashion,Ahmedabad,4,1280,2026-04-27
+1155,Himalaya Face Pack,Beauty,Ahmedabad,-2,251,2026-11-24
+880,Roadster Cotton Shirt,Fashion,Pune,3,1049,2026-01-19
+895,Allen Solly Blazer,Fashion,Delhi,1,6253,2026-11-13
+849,Puma T-Shirt,Fashion,Pune,2,1291,2026-05-14
+498,Philips Mixer Grinder,Home Appliances,Delhi,3,4841,2026-04-09
+507,Havells Water Heater,Home Appliances,Delhi,8,8120,2026-04-19
+440,LG 260L Fridge,Home Appliances,Chennai,9,30744,2026-11-19
+983,FabIndia Handloom Saree,Fashion,Jaipur,5,3332,2026-04-07
+95,Realme 12 Pro,Mobiles,Delhi,3,25028,2026-05-30
+522,Crompton Air Cooler,Home Appliances,Kolkata,2,10351,2026-11-01
+634,Hawkins Cooker 3L,Kitchen,Bengaluru,9,1331,2026-08-21
+428,LG 260L Fridge,Home Appliances,Delhi,6,31271,2026-04-09
+1062,Plum Moisturizer,Beauty,Kolkata,6,613,2026-01-11
+89,Realme 12 Pro,Mobiles,Lucknow,2,27064,2026-09-17
+1032,Nivea Body Lotion,Beauty,Chennai,11,485,2026-06-04
+141,Motorola G84,Mobiles,Jaipur,2,20861,2026-07-18
+504,Havells Water Heater,Home Appliances,Bengaluru,3,7901,2026-07-14
+445,Samsung 7kg Washing Machine,Home Appliances,Delhi,9,25797,2026-08-04
+151,Motorola G84,Mobiles,Pune,2,19421,2026-06-19
+812,Levi's 511 Jeans,Fashion,Kolkata,6,2925,2026-10-21
+122,POCO X6,Mobiles,Mumbai,11,21590,2026-09-10
+367,HP Victus Gaming,Laptops,Ahmedabad,6,73366,2026-07-14
+244,Dell Inspiron 15,Laptops,Hyderabad,1,56580,2026-09-16
+1038,Nivea Body Lotion,Beauty,Delhi,9,519,2026-06-01
+789,Sunflame Chimney,Kitchen,Jaipur,3,13409,2026-04-02
+7,Samsung Galaxy M34,Mobiles,Chennai,6,16099,2026-02-13
+666,Milton Casserole Set,Kitchen,Pune,3,2002,2026-07-18
+1003,Lakme Lipstick,Beauty,Kolkata,2,816,2026-10-22
+371,HP Victus Gaming,Laptops,Lucknow,6,71891,2026-05-24
+1085,Biotique Shampoo,Beauty,Hyderabad,10,300,2026-06-13
+153,Motorola G84,Mobiles,Pune,2,19918,2026-10-15
+882,Allen Solly Blazer,Fashion,Hyderabad,7,5703,2026-03-10
+415,Voltas 1.5T AC,Home Appliances,Chennai,2,33982,2026-10-03
+948,HRX Track Pants,Fashion,Lucknow,9,932,2026-05-22
+1092,Biotique Shampoo,Beauty,Jaipur,8,296,2026-07-28
+551,Eureka Forbes Vacuum Cleaner,Home Appliances,Bengaluru,2,,2026-01-14
+1070,Plum Moisturizer,Beauty,Hyderabad,2,627,2026-01-05
+143,Motorola G84,Mobiles,Hyderabad,11,20446,2026-05-23
+673,Milton Casserole Set,Kitchen,Hyderabad,1,2066,2026-05-12
+745,Prestige Induction Cooktop,Kitchen,Kolkata,3,3401,2026-11-30
+1079,Plum Moisturizer,Beauty,Lucknow,,617,2026-09-23
+1046,Mamaearth Face Wash,Beauty,Lucknow,11,363,2026-02-09
+538,Crompton Air Cooler,Home Appliances,Delhi,2,9631,
+1171,Sugar Matte Lipstick,Beauty,Delhi,4,685,2026-07-27
+638,Hawkins Cooker 3L,Kitchen,Delhi,8,1282,2026-02-22
+1075,Plum Moisturizer,Beauty,Bengaluru,6,619,2026-03-05
+54,OnePlus Nord CE 4,Mobiles,Bengaluru,10,25925,2026-02-18
+791,Sunflame Chimney,Kitchen,Delhi,1,12989,2026-08-29
+956,HRX Track Pants,Fashion,Jaipur,7,877,2026-07-07
+511,Havells Water Heater,Home Appliances,Delhi,7,8089,2026-04-19
+267,ASUS VivoBook 15,Laptops,Bengaluru,5,57650,2026-06-12
+417,Voltas 1.5T AC,Home Appliances,Jaipur,1,35748,2026-07-04
+864,Roadster Cotton Shirt,Fashion,Jaipur,6,1006,2026-08-31
+210,HP 15s,Laptops,Chennai,7,55185,2026-01-18
+657,Pigeon Gas Stove 4 Burner,Kitchen,Bengaluru,4,6707,2026-07-06
+421,LG 260L Fridge,Home Appliances,Hyderabad,3,31322,2026-09-29
+39,Redmi Note 13,Mobiles,Lucknow,9,18735,2026-09-17
+488,Philips Mixer Grinder,Home Appliances,Pune,1,5161,2026-11-23
+460,Samsung 7kg Washing Machine,Home Appliances,Kolkata,3,25433,2026-01-18
+776,Butterfly Wet Grinder,Kitchen,Jaipur,3,5401,2026-07-26
+728,Tupperware Storage Set,Kitchen,Jaipur,5,2453,2026-10-01
+889,Allen Solly Blazer,Fashion,Bengaluru,1,5969,2026-05-18
+1008,Lakme Lipstick,Beauty,Pune,4,794,2026-07-18
+493,Philips Mixer Grinder,Home Appliances,Chennai,1,5163,2026-04-30
+235,Lenovo IdeaPad Slim 3,Laptops,Chennai,6,51311,2026-02-05
+2,Samsung Galaxy M34,Mobiles,Mumbai,2,16967,2026-05-31
+588,Orient Electric Iron,Home Appliances,Mumbai,9,1522,2026-08-07
+378,HP Victus Gaming,Laptops,Jaipur,6,72685,2026-10-20
+888,Allen Solly Blazer,Fashion,Hyderabad,6,6015,2026-04-26
+968,Woodland Boots,Fashion,Kolkata,5,4430,2026-02-15
+519,Havells Water Heater,Home Appliances,Mumbai,4,8138,2026-02-03
+817,Levi's 511 Jeans,Fashion,Delhi,0,3043,2026-09-14
+250,Dell Inspiron 15,Laptops,Kolkata,1,59708,2026-09-10
+949,HRX Track Pants,Fashion,Chennai,4,854,2026-01-25
+374,HP Victus Gaming,Laptops,Hyderabad,9,71897,2026-01-30
+951,HRX Track Pants,Fashion,Lucknow,3,860,2026-05-26
+425,LG 260L Fridge,Home Appliances,Bengaluru,3,28911,2026-01-29
+1198,L'Oreal Hair Oil,Beauty,Jaipur,6,526,2026-05-20
+964,Woodland Boots,Fashion,Ahmedabad,7,4636,2026-02-16
+945,HRX Track Pants,Fashion,Chennai,7,926,2026-11-23
+1058,Mamaearth Face Wash,Beauty,Mumbai,4,347,2026-08-22
+554,Eureka Forbes Vacuum Cleaner,Home Appliances,Pune,3,8848,2026-08-30
+528,Crompton Air Cooler,Home Appliances,Hyderabad,3,10094,2026-09-16
+98,Realme 12 Pro,Mobiles,Jaipur,1,27169,2026-03-21
+760,Prestige Induction Cooktop,Kitchen,Jaipur,4,3613,2026-07-12
+224,Lenovo IdeaPad Slim 3,Laptops,Hyderabad,12,46693,2026-05-10
+184,Infinix Note 40,Mobiles,Hyderabad,4,15500,2026-03-25
+1013,Lakme Lipstick,Beauty,Jaipur,1,765,2026-05-14
+580,LG Microwave Oven,Home Appliances,Chennai,1,12343,2026-11-26
+19,Samsung Galaxy M34,Mobiles,Chennai,2,17124,2026-07-11
+787,Sunflame Chimney,Kitchen,Pune,3,13236,2026-03-25
+591,Orient Electric Iron,Home Appliances,Ahmedabad,6,1514,2026-06-01
+447,Samsung 7kg Washing Machine,Home Appliances,Delhi,7,23765,2026-07-09
+954,HRX Track Pants,Fashion,Hyderabad,7,896,2026-01-14
+516,Havells Water Heater,Home Appliances,Ahmedabad,4,7963,2026-09-02
+574,LG Microwave Oven,Home Appliances,Delhi,5,12364,2026-02-01
+450,Samsung 7kg Washing Machine,Home Appliances,Jaipur,7,24358,2026-01-05
+899,Allen Solly Blazer,Fashion,Mumbai,8,5819,2026-06-14
+1026,Nivea Body Lotion,Beauty,Lucknow,6,516,2026-10-12
+334,MSI Modern 14,Laptops,Pune,4,59271,2026-10-28
+355,Samsung Galaxy Book 4,Laptops,Chennai,2,64542,2026-07-07
+925,Adidas Sneakers,Fashion,Chennai,1,6785,2026-05-25
+216,HP 15s,Laptops,Mumbai,1,55322,2026-03-28
+874,Roadster Cotton Shirt,Fashion,Kolkata,1,979,2026-03-06
+240,Lenovo IdeaPad Slim 3,Laptops,Lucknow,8,48717,2026-09-05
+263,ASUS VivoBook 15,Laptops,Chennai,4,52796,2026-06-26
+733,Tupperware Storage Set,Kitchen,Delhi,7,2390,2026-08-21
+953,HRX Track Pants,Fashion,Ahmedabad,6,893,2026-05-03
+703,Wonderchef Fry Pan,Kitchen,Bengaluru,8,1777,2026-03-11
+92,Realme 12 Pro,Mobiles,Mumbai,3,26996,2026-01-28
+74,Vivo Y200,Mobiles,Lucknow,2,21106,2026-10-02
+979,Woodland Boots,Fashion,Ahmedabad,1,4691,2026-08-23
+754,Prestige Induction Cooktop,Kitchen,Pune,1,3650,2026-08-06
+618,Prestige Pressure Cooker 5L,Kitchen,Lucknow,4,1563,2026-08-12
+834,Nike Running Shoes,Fashion,Ahmedabad,4,6087,
+1074,Plum Moisturizer,Beauty,Pune,3,616,2026-05-04
+815,Levi's 511 Jeans,Fashion,Bengaluru,1,2897,2026-06-02
+893,Allen Solly Blazer,Fashion,Chennai,1,6221,2026-05-28
+456,Samsung 7kg Washing Machine,Home Appliances,Bengaluru,9,25017,2026-06-11
+503,Havells Water Heater,Home Appliances,Ahmedabad,5,7969,2026-05-21
+1187,L'Oreal Hair Oil,Beauty,Chennai,1,551,2026-08-31
+1030,Nivea Body Lotion,Beauty,Kolkata,6,506,2026-01-07
+158,Motorola G84,Mobiles,Jaipur,11,19491,2026-02-18
+1064,Plum Moisturizer,Beauty,Ahmedabad,8,610,2026-06-20
+1104,Maybelline Kajal,Beauty,Jaipur,7,388,2026-02-12
+625,Hawkins Cooker 3L,Kitchen,Hyderabad,3,1243,2026-01-29
+1179,Sugar Matte Lipstick,Beauty,Lucknow,4,667,2026-09-23
+408,Voltas 1.5T AC,Home Appliances,Mumbai,2,35268,2026-01-14
+875,Roadster Cotton Shirt,Fashion,Lucknow,9,1005,2026-03-28
+700,Borosil Glass Bowl Set,Kitchen,Lucknow,2,981,2026-07-25
+377,HP Victus Gaming,Laptops,Ahmedabad,7,69488,2026-06-11
+811,Levi's 511 Jeans,Fashion,Ahmedabad,9,3134,2026-11-14
+34,Redmi Note 13,Mobiles,Pune,2,18468,2026-09-02
+838,Nike Running Shoes,Fashion,Hyderabad,6,5839,2026-05-10
+332,MSI Modern 14,Laptops,Kolkata,2,58082,2026-04-05
+539,Crompton Air Cooler,Home Appliances,Hyderabad,2,9534,2026-01-27
+308,MacBook Air M3,Laptops,Delhi,4,100110,2026-10-13
+904,Biba Kurti,Fashion,Ahmedabad,5,1861,2026-03-06
+358,Samsung Galaxy Book 4,Laptops,Mumbai,2,62107,2026-04-26
+1109,Maybelline Kajal,Beauty,Delhi,1,413,2026-08-19
+119,iPhone 15,Mobiles,Chennai,7,65291,2026-05-03
+222,Lenovo IdeaPad Slim 3,Laptops,Kolkata,12,46794,2026-06-30
+1158,Himalaya Face Pack,Beauty,Mumbai,2,243,2026-06-16
+382,Lenovo LOQ,Laptops,Ahmedabad,1,71104,2026-04-03
+399,Lenovo LOQ,Laptops,Ahmedabad,4,69155,2026-05-07
+1123,Forest Essentials Serum,Beauty,Mumbai,3,1528,2026-09-29
+47,OnePlus Nord CE 4,Mobiles,Bengaluru,8,,2026-08-30
+1052,Mamaearth Face Wash,Beauty,Chennai,5,352,2026-11-10
+77,Vivo Y200,Mobiles,Mumbai,2,22015,2026-05-27
+405,Voltas 1.5T AC,Home Appliances,Delhi,6,35289,2026-06-15
+134,POCO X6,Mobiles,Bengaluru,7,22730,2026-06-16
+676,Milton Casserole Set,Kitchen,Mumbai,2,2061,2026-05-20
+462,Bajaj Ceiling Fan,Home Appliances,Hyderabad,2,2621,2026-03-31
+1006,Lakme Lipstick,Beauty,Chennai,2,782,2026-07-25
+936,Adidas Sneakers,Fashion,Mumbai,3,6776,2026-11-21
+537,Crompton Air Cooler,Home Appliances,Chennai,1,9550,2026-01-15
+1039,Nivea Body Lotion,Beauty,Kolkata,11,475,2026-10-13
+359,Samsung Galaxy Book 4,Laptops,Chennai,5,63671,2026-01-15
+939,Adidas Sneakers,Fashion,Bengaluru,4,7080,2026-04-23
+293,Acer Aspire Lite,Laptops,Jaipur,8,43572,2026-11-12
+1175,Sugar Matte Lipstick,Beauty,Pune,8,710,2026-07-24
+424,LG 260L Fridge,Home Appliances,Bengaluru,9,31103,2026-06-19
+596,Orient Electric Iron,Home Appliances,Lucknow,9,1531,2026-07-29
+251,Dell Inspiron 15,Laptops,Kolkata,3,60007,2026-05-04
+674,Milton Casserole Set,Kitchen,Pune,2,1938,2026-07-11
+514,Havells Water Heater,Home Appliances,Pune,7,7912,2026-05-28
+752,Prestige Induction Cooktop,Kitchen,Delhi,4,3349,2026-01-30
+139,POCO X6,Mobiles,Delhi,9,21916,2026-04-26
+962,Woodland Boots,Fashion,Bengaluru,4,4478,2026-07-25
+237,Lenovo IdeaPad Slim 3,Laptops,Chennai,12,50199,2026-06-12
+648,Pigeon Gas Stove 4 Burner,Kitchen,Lucknow,3,7036,2026-08-05
+578,LG Microwave Oven,Home Appliances,Delhi,2,12152,2026-05-17
+442,Samsung 7kg Washing Machine,Home Appliances,Ahmedabad,5,24154,2026-08-03
+659,Pigeon Gas Stove 4 Burner,Kitchen,Mumbai,2,7191,2026-10-17
+686,Borosil Glass Bowl Set,Kitchen,Jaipur,3,962,2026-08-21
+277,ASUS VivoBook 15,Laptops,Chennai,5,53673,2026-08-13
+743,Prestige Induction Cooktop,Kitchen,Delhi,5,3467,2026-07-03
+517,Havells Water Heater,Home Appliances,Bengaluru,4,8286,2026-10-20
+569,LG Microwave Oven,Home Appliances,Jaipur,5,11592,2026-04-21
+265,ASUS VivoBook 15,Laptops,Mumbai,4,56868,2026-07-06
+711,Wonderchef Fry Pan,Kitchen,Ahmedabad,9,1811,2026-10-27
+651,Pigeon Gas Stove 4 Burner,Kitchen,Mumbai,4,7149,2026-01-26
+113,iPhone 15,Mobiles,Delhi,4,67405,2026-09-25
+471,Bajaj Ceiling Fan,Home Appliances,Chennai,1,2458,2026-09-19
+20,Samsung Galaxy M34,Mobiles,Delhi,7,17291,2026-08-25
+347,Samsung Galaxy Book 4,Laptops,Chennai,1,60114,2026-07-14
+547,Eureka Forbes Vacuum Cleaner,Home Appliances,Hyderabad,1,8569,2026-11-05
+792,Sunflame Chimney,Kitchen,Jaipur,1,13149,2026-01-31
+1162,Sugar Matte Lipstick,Beauty,Pune,4,712,2026-08-01
+647,Pigeon Gas Stove 4 Burner,Kitchen,Bengaluru,2,7209,2026-08-26
+29,Redmi Note 13,Mobiles,Mumbai,8,17814,2026-05-11
+225,Lenovo IdeaPad Slim 3,Laptops,Chennai,2,48036,2026-08-18
+762,Butterfly Wet Grinder,Kitchen,Jaipur,1,5334,2026-08-28
+975,Woodland Boots,Fashion,Ahmedabad,3,4670,2026-07-15
+85,Realme 12 Pro,Mobiles,Pune,3,25553,2026-08-17
+576,LG Microwave Oven,Home Appliances,Mumbai,3,11664,2026-03-21
+1107,Maybelline Kajal,Beauty,Kolkata,3,391,2026-03-21
+183,Infinix Note 40,Mobiles,Kolkata,2,15515,2026-11-11
+136,POCO X6,Mobiles,Pune,2,22560,2026-08-31
+1045,Mamaearth Face Wash,Beauty,Hyderabad,7,334,2026-03-30
+1074,Plum Moisturizer,Beauty,Pune,3,616,
+348,Samsung Galaxy Book 4,Laptops,Delhi,5,60644,2026-08-08
+368,HP Victus Gaming,Laptops,Bengaluru,7,70098,2026-07-19
+439,LG 260L Fridge,Home Appliances,Hyderabad,4,29282,2026-02-07
+1192,L'Oreal Hair Oil,Beauty,Mumbai,5,552,2026-04-29
+24,Redmi Note 13,Mobiles,Mumbai,5,17628,2026-02-21
+747,Prestige Induction Cooktop,Kitchen,Jaipur,4,3668,2026-10-20
+687,Borosil Glass Bowl Set,Kitchen,Pune,3,978,2026-08-24
+607,Prestige Pressure Cooker 5L,Kitchen,Jaipur,2,1473,2026-11-15
+102,iPhone 15,Mobiles,Delhi,4,63996,2026-01-18
+189,Infinix Note 40,Mobiles,Lucknow,1,15235,2026-09-02
+542,Eureka Forbes Vacuum Cleaner,Home Appliances,Ahmedabad,1,9108,2026-08-14
+106,iPhone 15,Mobiles,Chennai,1,69594,2026-01-09
+419,Voltas 1.5T AC,Home Appliances,Pune,2,34157,2026-04-27
+461,Bajaj Ceiling Fan,Home Appliances,Chennai,1,2477,2026-06-26
+397,Lenovo LOQ,Laptops,Bengaluru,2,68984,2026-08-18
+326,MSI Modern 14,Laptops,Mumbai,3,56037,2026-06-05
+496,Philips Mixer Grinder,Home Appliances,Delhi,2,5001,2026-01-04
+160,Motorola G84,Mobiles,Kolkata,2,19674,
+521,Crompton Air Cooler,Home Appliances,Bengaluru,2,9818,2026-05-14
+1190,L'Oreal Hair Oil,Beauty,Kolkata,3,569,2026-05-02
+1118,Maybelline Kajal,Beauty,Bengaluru,5,411,2026-01-26
+661,Milton Casserole Set,Kitchen,Hyderabad,3,2081,2026-02-07
+830,Nike Running Shoes,Fashion,Mumbai,4,5968,2026-08-10
+992,FabIndia Handloom Saree,Fashion,Ahmedabad,5,3556,2026-10-28
+1,Samsung Galaxy M34,Mobiles,Delhi,7,15958,2026-03-30
+664,Milton Casserole Set,Kitchen,Chennai,1,2023,2026-04-24
+234,Lenovo IdeaPad Slim 3,Laptops,Chennai,4,46905,2026-09-02
+1166,Sugar Matte Lipstick,Beauty,Ahmedabad,7,,2026-10-05
+827,Nike Running Shoes,Fashion,Delhi,4,6275,2026-04-12
+230,Lenovo IdeaPad Slim 3,Laptops,Chennai,4,46929,2026-01-20
+732,Tupperware Storage Set,Kitchen,Ahmedabad,4,2512,2026-11-17
+1100,Biotique Shampoo,Beauty,Jaipur,2,308,2026-01-31
+777,Butterfly Wet Grinder,Kitchen,Delhi,1,5676,2026-01-01
+312,MacBook Air M3,Laptops,Bengaluru,6,99251,2026-07-28
+780,Butterfly Wet Grinder,Kitchen,Bengaluru,4,5769,2026-04-18
+573,LG Microwave Oven,Home Appliances,Chennai,4,12268,2026-03-09
+325,MSI Modern 14,Laptops,Lucknow,1,56400,2026-04-30
+937,Adidas Sneakers,Fashion,Delhi,4,6670,2026-08-18
+201,HP 15s,Laptops,Pune,4,51052,2026-08-30
+565,LG Microwave Oven,Home Appliances,Jaipur,2,12177,2026-03-02
+72,Vivo Y200,Mobiles,Chennai,11,22215,2026-11-18
+1177,Sugar Matte Lipstick,Beauty,Jaipur,8,697,2026-02-20
+1105,Maybelline Kajal,Beauty,Pune,3,395,2026-11-16
+361,HP Victus Gaming,Laptops,Lucknow,6,70151,2026-02-12
+1193,L'Oreal Hair Oil,Beauty,Kolkata,3,536,2026-03-20
+289,Acer Aspire Lite,Laptops,Chennai,12,41321,2026-03-14
+930,Adidas Sneakers,Fashion,Lucknow,4,6973,2026-04-30
+1048,Mamaearth Face Wash,Beauty,Jaipur,5,339,2026-09-26
+43,OnePlus Nord CE 4,Mobiles,Jaipur,3,24633,2026-06-17
+455,Samsung 7kg Washing Machine,Home Appliances,Delhi,5,25298,2026-01-03
+1021,Nivea Body Lotion,Beauty,Ahmedabad,11,510,2026-04-19
+858,Puma T-Shirt,Fashion,Bengaluru,2,1299,2026-02-07
+61,Vivo Y200,Mobiles,Ahmedabad,4,22014,2026-08-12
+976,Woodland Boots,Fashion,Mumbai,1,4348,2026-03-02
+973,Woodland Boots,Fashion,Chennai,4,4430,2026-02-03
+902,Biba Kurti,Fashion,Hyderabad,1,1886,2026-03-03
+1173,Sugar Matte Lipstick,Beauty,Hyderabad,8,692,2026-08-03
+577,LG Microwave Oven,Home Appliances,Hyderabad,3,11453,2026-08-22
+206,HP 15s,Laptops,Chennai,3,51455,2026-02-11
+1150,Himalaya Face Pack,Beauty,Chennai,1,243,2026-04-11
+543,Eureka Forbes Vacuum Cleaner,Home Appliances,Bengaluru,1,9298,2026-02-16
+1019,Lakme Lipstick,Beauty,Lucknow,4,798,2026-09-06
+1088,Biotique Shampoo,Beauty,Lucknow,4,309,2026-07-05
+718,Wonderchef Fry Pan,Kitchen,Kolkata,6,1767,2026-06-22
+217,HP 15s,Laptops,Bengaluru,1,55418,2026-05-26
+1170,Sugar Matte Lipstick,Beauty,Delhi,6,666,2026-01-14
+640,Hawkins Cooker 3L,Kitchen,Delhi,9,1247,2026-09-22
+145,Motorola G84,Mobiles,Lucknow,5,20910,2026-10-04
+316,MacBook Air M3,Laptops,Jaipur,5,98112,2026-01-14
+381,Lenovo LOQ,Laptops,Delhi,2,69767,2026-05-26
+646,Pigeon Gas Stove 4 Burner,Kitchen,Lucknow,4,6684,2026-04-30
+935,Adidas Sneakers,Fashion,Lucknow,1,6923,2026-10-30
+64,Vivo Y200,Mobiles,Bengaluru,2,21637,2026-07-13
+969,Woodland Boots,Fashion,Mumbai,8,4661,2026-02-26
+115,iPhone 15,Mobiles,Mumbai,6,69264,2026-09-13
+269,ASUS VivoBook 15,Laptops,Kolkata,3,53742,2026-08-26
+1015,Lakme Lipstick,Beauty,Ahmedabad,1,786,2026-04-20
+249,Dell Inspiron 15,Laptops,Jaipur,3,58967,2026-06-13
+921,Adidas Sneakers,Fashion,Mumbai,3,7268,2026-02-10
+688,Borosil Glass Bowl Set,Kitchen,Ahmedabad,2,1048,2026-07-30
+112,iPhone 15,Mobiles,Hyderabad,7,65188,2026-05-08
+1028,Nivea Body Lotion,Beauty,Hyderabad,2,524,2026-03-13
+1055,Mamaearth Face Wash,Beauty,Ahmedabad,11,336,2026-03-19
+653,Pigeon Gas Stove 4 Burner,Kitchen,Chennai,1,7241,2026-02-04
+10,Samsung Galaxy M34,Mobiles,Bengaluru,2,17201,2026-09-27
+135,POCO X6,Mobiles,Delhi,7,22352,2026-07-24
+1080,Plum Moisturizer,Beauty,Hyderabad,3,591,2026-10-10
+809,Levi's 511 Jeans,Fashion,Hyderabad,7,2864,2026-09-18
+624,Hawkins Cooker 3L,Kitchen,Delhi,3,1313,2026-11-23
+97,Realme 12 Pro,Mobiles,Bengaluru,2,26966,2026-03-02
+1125,Forest Essentials Serum,Beauty,Kolkata,3,1445,2026-07-20
+438,LG 260L Fridge,Home Appliances,Mumbai,7,29315,2026-07-23
+579,LG Microwave Oven,Home Appliances,Bengaluru,2,12354,2026-06-16
+719,Wonderchef Fry Pan,Kitchen,Bengaluru,3,1751,2026-02-10
+714,Wonderchef Fry Pan,Kitchen,Delhi,2,1837,2026-05-18
+247,Dell Inspiron 15,Laptops,Chennai,3,59762,2026-06-01
+609,Prestige Pressure Cooker 5L,Kitchen,Lucknow,5,1567,2026-01-15
+890,Allen Solly Blazer,Fashion,Chennai,8,6184,2026-06-12
+1002,Lakme Lipstick,Beauty,Pune,3,784,2026-10-22
+126,POCO X6,Mobiles,Chennai,4,21028,2026-04-30
+946,HRX Track Pants,Fashion,Mumbai,4,935,2026-06-19
+27,Redmi Note 13,Mobiles,Mumbai,5,18520,2026-08-15
+734,Tupperware Storage Set,Kitchen,Delhi,9,2468,2026-08-23
+933,Adidas Sneakers,Fashion,Chennai,1,7067,2026-02-24
+764,Butterfly Wet Grinder,Kitchen,Mumbai,1,5578,2026-07-18
+243,Dell Inspiron 15,Laptops,Hyderabad,1,56643,2026-10-27
+1135,Forest Essentials Serum,Beauty,Mumbai,2,1490,2026-04-27
+255,Dell Inspiron 15,Laptops,Chennai,1,56622,2026-05-10
+339,MSI Modern 14,Laptops,Kolkata,4,58988,2026-05-29
+474,Bajaj Ceiling Fan,Home Appliances,Chennai,1,2461,2026-02-11
+750,Prestige Induction Cooktop,Kitchen,Lucknow,3,3461,2026-03-24
+633,Hawkins Cooker 3L,Kitchen,Ahmedabad,5,1358,2026-05-22
+1083,Biotique Shampoo,Beauty,Mumbai,10,285,2026-10-07
+1151,Himalaya Face Pack,Beauty,Mumbai,3,252,2026-03-09
+1108,Maybelline Kajal,Beauty,Kolkata,3,391,2026-11-24
+851,Puma T-Shirt,Fashion,Hyderabad,4,1357,2026-08-10
+443,Samsung 7kg Washing Machine,Home Appliances,Ahmedabad,2,24172,2026-07-17
+193,Infinix Note 40,Mobiles,Jaipur,2,16111,2026-04-16
+672,Milton Casserole Set,Kitchen,Bengaluru,3,1980,2026-03-11
+116,iPhone 15,Mobiles,Delhi,1,69078,2026-08-25
+219,HP 15s,Laptops,Delhi,6,52507,2026-04-25
+186,Infinix Note 40,Mobiles,Hyderabad,2,16760,2026-06-04
+379,HP Victus Gaming,Laptops,Chennai,11,75343,2026-08-10
+999,FabIndia Handloom Saree,Fashion,Lucknow,3,3461,2026-11-06
+560,Eureka Forbes Vacuum Cleaner,Home Appliances,Bengaluru,3,8880,2026-01-28
+499,Philips Mixer Grinder,Home Appliances,Kolkata,2,4869,2026-04-21
+12,Samsung Galaxy M34,Mobiles,Pune,2,16314,2026-04-22
+468,Bajaj Ceiling Fan,Home Appliances,Pune,4,2551,2026-02-08
+288,Acer Aspire Lite,Laptops,Kolkata,12,44199,2026-03-26
+723,Tupperware Storage Set,Kitchen,Hyderabad,2,2480,2026-09-21
+336,MSI Modern 14,Laptops,Hyderabad,2,56111,2026-11-17
+1102,Maybelline Kajal,Beauty,Bengaluru,7,397,2026-10-26
+839,Nike Running Shoes,Fashion,Pune,0,5749,2026-06-22
+903,Biba Kurti,Fashion,Kolkata,6,1809,2026-10-21
+209,HP 15s,Laptops,Hyderabad,2,50511,2026-03-27
+364,HP Victus Gaming,Laptops,Mumbai,9,73956,2026-10-18
+150,Motorola G84,Mobiles,Lucknow,4,20495,2026-03-02
+894,Allen Solly Blazer,Fashion,Lucknow,7,5712,2026-09-21
+876,Roadster Cotton Shirt,Fashion,Pune,9,982,2026-04-16
+1073,Plum Moisturizer,Beauty,Mumbai,9,605,2026-02-15
+883,Allen Solly Blazer,Fashion,Jaipur,3,5865,2026-08-26
+540,Crompton Air Cooler,Home Appliances,Pune,2,9570,2026-08-31
+507,Havells Water Heater,Home Appliances,Delhi,8,8120,2026-04-19
+446,Samsung 7kg Washing Machine,Home Appliances,Pune,5,26077,2026-03-14
+5,Samsung Galaxy M34,Mobiles,Hyderabad,2,17222,2026-10-13
+512,Havells Water Heater,Home Appliances,Kolkata,8,7751,2026-06-14
+817,Levi's 511 Jeans,Fashion,Delhi,4,3043,2026-09-14
+818,Levi's 511 Jeans,Fashion,Bengaluru,1,2873,2026-03-12
+253,Dell Inspiron 15,Laptops,Hyderabad,3,59416,2026-10-15
+938,Adidas Sneakers,Fashion,Jaipur,3,7302,2026-07-01
+855,Puma T-Shirt,Fashion,Ahmedabad,1,1294,2026-06-25
+288,Acer Aspire Lite,Laptops,Kolkata,12,44199,2026-03-26
+227,Lenovo IdeaPad Slim 3,Laptops,Bengaluru,4,47121,2026-03-01
+13,Samsung Galaxy M34,Mobiles,Chennai,4,17092,2026-02-19
+832,Nike Running Shoes,Fashion,Ahmedabad,3,5957,2026-10-07
+409,Voltas 1.5T AC,Home Appliances,Bengaluru,6,33893,2026-06-04
+160,Motorola G84,Mobiles,Kolkata,2,19674,2026-03-28
+79,Vivo Y200,Mobiles,Hyderabad,9,21784,2026-02-02
+637,Hawkins Cooker 3L,Kitchen,Bengaluru,3,1356,2026-07-27
+324,MSI Modern 14,Laptops,Hyderabad,2,59378,2026-07-19
+49,OnePlus Nord CE 4,Mobiles,Hyderabad,10,26025,2026-03-29
+628,Hawkins Cooker 3L,Kitchen,Jaipur,6,1294,2026-02-01
+840,Nike Running Shoes,Fashion,Mumbai,5,5739,2026-07-09
+546,Eureka Forbes Vacuum Cleaner,Home Appliances,Pune,3,8857,2026-01-28
+1098,Biotique Shampoo,Beauty,Mumbai,8,292,2026-08-08
+532,Crompton Air Cooler,Home Appliances,Bengaluru,2,9834,2026-06-14
+859,Puma T-Shirt,Fashion,Lucknow,4,1359,2026-06-20
+667,Milton Casserole Set,Kitchen,Pune,3,2073,2026-05-25
+211,HP 15s,Laptops,Chennai,7,55414,2026-01-13
+383,Lenovo LOQ,Laptops,Chennai,4,69029,2026-08-28
+386,Lenovo LOQ,Laptops,Hyderabad,5,67590,2026-08-04
+662,Milton Casserole Set,Kitchen,Chennai,1,2080,2026-05-11
+1031,Nivea Body Lotion,Beauty,Lucknow,9,495,2026-08-10
+510,Havells Water Heater,Home Appliances,Ahmedabad,3,8394,2026-01-15
+846,Puma T-Shirt,Fashion,Kolkata,4,1295,2026-07-30
+824,Nike Running Shoes,Fashion,Hyderabad,5,5842,2026-06-06
+346,Samsung Galaxy Book 4,Laptops,Delhi,5,61367,2026-07-19
+248,Dell Inspiron 15,Laptops,Pune,4,57782,2026-03-10
+586,Orient Electric Iron,Home Appliances,Jaipur,2,1433,2026-04-12
+1007,Lakme Lipstick,Beauty,Hyderabad,2,799,2026-01-16
+3,Samsung Galaxy M34,Mobiles,Ahmedabad,11,16991,2026-07-25
+759,Prestige Induction Cooktop,Kitchen,Ahmedabad,2,3462,2026-06-09
+414,Voltas 1.5T AC,Home Appliances,Kolkata,2,36521,2026-10-10
+297,Acer Aspire Lite,Laptops,Lucknow,12,43540,2026-03-27
+159,Motorola G84,Mobiles,Jaipur,2,20839,2026-01-03
+284,Acer Aspire Lite,Laptops,Delhi,8,44233,2026-05-28
+771,Butterfly Wet Grinder,Kitchen,Ahmedabad,2,5403,2026-11-25
+391,Lenovo LOQ,Laptops,Pune,6,71242,2026-01-11
+322,MSI Modern 14,Laptops,Delhi,5,58142,2026-07-21
+398,Lenovo LOQ,Laptops,Ahmedabad,1,70174,2026-01-03
+538,Crompton Air Cooler,Home Appliances,Delhi,2,9631,2026-09-06
+107,iPhone 15,Mobiles,Lucknow,9,63754,2026-09-27
+758,Prestige Induction Cooktop,Kitchen,Mumbai,2,3548,2026-05-28
+118,iPhone 15,Mobiles,Lucknow,7,65100,2026-11-15
+373,HP Victus Gaming,Laptops,Lucknow,4,74461,2026-01-26
+863,Roadster Cotton Shirt,Fashion,Bengaluru,1,1002,2026-04-03
+820,Levi's 511 Jeans,Fashion,Jaipur,6,3120,2026-06-20
+701,Wonderchef Fry Pan,Kitchen,Kolkata,6,1805,2026-10-20
+1029,Nivea Body Lotion,Beauty,Hyderabad,9,490,2026-06-24
+988,FabIndia Handloom Saree,Fashion,Hyderabad,5,3563,2026-10-08
+440,LG 260L Fridge,Home Appliances,Chennai,9,,2026-11-19
+1119,Maybelline Kajal,Beauty,Bengaluru,1,384,2026-02-11
+357,Samsung Galaxy Book 4,Laptops,Ahmedabad,3,64054,2026-09-04
+996,FabIndia Handloom Saree,Fashion,Ahmedabad,3,3474,2026-03-25
+1115,Maybelline Kajal,Beauty,Lucknow,8,399,2026-05-05
+1059,Mamaearth Face Wash,Beauty,Pune,9,335,2026-01-18
+1079,Plum Moisturizer,Beauty,Lucknow,5,617,2026-09-23
+28,Redmi Note 13,Mobiles,Kolkata,9,17347,2026-11-15
+822,Nike Running Shoes,Fashion,Delhi,6,6124,2026-04-16
+476,Bajaj Ceiling Fan,Home Appliances,Mumbai,4,2386,2026-01-30
+994,FabIndia Handloom Saree,Fashion,Kolkata,5,3498,2026-07-24
+559,Eureka Forbes Vacuum Cleaner,Home Appliances,Hyderabad,4,9379,2026-01-08
+881,Allen Solly Blazer,Fashion,Jaipur,8,5911,2026-04-14
+608,Prestige Pressure Cooker 5L,Kitchen,Mumbai,1,1483,2026-09-01
+1068,Plum Moisturizer,Beauty,Bengaluru,5,588,2026-05-24
+1110,Maybelline Kajal,Beauty,Kolkata,8,419,2026-10-25
+1195,L'Oreal Hair Oil,Beauty,Delhi,3,558,2026-11-21
+483,Philips Mixer Grinder,Home Appliances,Bengaluru,2,5118,2026-06-10
+541,Eureka Forbes Vacuum Cleaner,Home Appliances,Lucknow,4,9324,2026-10-12
+192,Infinix Note 40,Mobiles,Ahmedabad,1,16342,2026-09-14
+585,Orient Electric Iron,Home Appliances,Chennai,6,1518,2026-11-08
+779,Butterfly Wet Grinder,Kitchen,Chennai,3,5440,2026-02-11
+423,LG 260L Fridge,Home Appliances,Chennai,7,29675,2026-07-01
+660,Pigeon Gas Stove 4 Burner,Kitchen,Bengaluru,2,7262,2026-09-19
+181,Infinix Note 40,Mobiles,Bengaluru,1,16722,2026-08-14
+1004,Lakme Lipstick,Beauty,Pune,2,824,2026-05-25
+354,Samsung Galaxy Book 4,Laptops,Mumbai,3,64635,2026-02-24
+886,Allen Solly Blazer,Fashion,Lucknow,4,5773,2026-01-27
+73,Vivo Y200,Mobiles,Pune,4,21434,2026-05-21
+836,Nike Running Shoes,Fashion,Pune,2,6003,2026-06-26
+801,Levi's 511 Jeans,Fashion,Delhi,3,2926,2026-10-02
+176,Oppo Reno 11,Mobiles,Bengaluru,4,29004,2026-08-27
+490,Philips Mixer Grinder,Home Appliances,Chennai,2,5103,2026-11-30
+131,POCO X6,Mobiles,Chennai,4,21525,2026-06-19
+402,Voltas 1.5T AC,Home Appliances,Ahmedabad,5,33976,2026-11-05
+983,FabIndia Handloom Saree,Fashion,Jaipur,5,,2026-04-07
+394,Lenovo LOQ,Laptops,Lucknow,1,67711,2026-01-01
+959,HRX Track Pants,Fashion,Jaipur,6,882,2026-01-09
+796,Sunflame Chimney,Kitchen,Ahmedabad,1,12727,2026-03-29
+808,Levi's 511 Jeans,Fashion,Delhi,3,3136,2026-10-09
+495,Philips Mixer Grinder,Home Appliances,Chennai,2,5206,2026-11-26
+413,Voltas 1.5T AC,Home Appliances,Jaipur,2,33756,2026-01-04
+581,Orient Electric Iron,Home Appliances,Mumbai,9,1573,2026-10-27
+1116,Maybelline Kajal,Beauty,Jaipur,7,414,2026-07-25
+318,MacBook Air M3,Laptops,Bengaluru,5,100217,2026-03-22
+323,MSI Modern 14,Laptops,Pune,1,57286,2026-01-24
+617,Prestige Pressure Cooker 5L,Kitchen,Mumbai,4,1468,2026-05-07
+654,Pigeon Gas Stove 4 Burner,Kitchen,Ahmedabad,4,6950,2026-10-17
+505,Havells Water Heater,Home Appliances,Delhi,3,8120,2026-01-29
+773,Butterfly Wet Grinder,Kitchen,Lucknow,4,5240,2026-03-25
+1129,Forest Essentials Serum,Beauty,Delhi,3,1507,2026-03-24
+294,Acer Aspire Lite,Laptops,Mumbai,8,44435,2026-08-06
+360,Samsung Galaxy Book 4,Laptops,Mumbai,1,61318,2026-05-24
+69,Vivo Y200,Mobiles,Ahmedabad,9,22740,2026-08-15
+418,Voltas 1.5T AC,Home Appliances,Chennai,2,34498,2026-06-03
+131,POCO X6,Mobiles,Chennai,4,21525,2026-06-19
+561,LG Microwave Oven,Home Appliances,Ahmedabad,3,12026,2026-10-30
+1112,Maybelline Kajal,Beauty,Delhi,4,397,2026-08-26
+203,HP 15s,Laptops,Lucknow,7,53396,2026-04-23
+1159,Himalaya Face Pack,Beauty,Delhi,2,249,2026-03-12
+342,Samsung Galaxy Book 4,Laptops,Lucknow,1,60833,2026-07-06
+885,Allen Solly Blazer,Fashion,Ahmedabad,1,5837,2026-10-10
+1091,Biotique Shampoo,Beauty,Kolkata,10,289,2026-10-03
+768,Butterfly Wet Grinder,Kitchen,Chennai,5,5283,2026-11-17
+854,Puma T-Shirt,Fashion,Delhi,4,1268,2026-04-12
+182,Infinix Note 40,Mobiles,Jaipur,1,16215,2026-08-15
+978,Woodland Boots,Fashion,Pune,7,4482,2026-04-21
+1174,Sugar Matte Lipstick,Beauty,Lucknow,4,721,2026-06-14
+393,Lenovo LOQ,Laptops,Delhi,1,69163,2026-09-12
+338,MSI Modern 14,Laptops,Delhi,5,56388,2026-03-11
+736,Tupperware Storage Set,Kitchen,Mumbai,9,2444,2026-02-17
+1042,Mamaearth Face Wash,Beauty,Ahmedabad,5,353,2026-07-01
+1095,Biotique Shampoo,Beauty,Mumbai,12,297,2026-10-16
+577,LG Microwave Oven,Home Appliances,Hyderabad,0,11453,2026-08-22
+726,Tupperware Storage Set,Kitchen,Pune,11,2566,2026-07-23
+1163,Sugar Matte Lipstick,Beauty,Chennai,1,688,2026-11-17
+1094,Biotique Shampoo,Beauty,Lucknow,6,290,2026-08-11
+725,Tupperware Storage Set,Kitchen,Lucknow,5,2575,2026-04-18
+1166,Sugar Matte Lipstick,Beauty,Ahmedabad,7,706,2026-10-05
+486,Philips Mixer Grinder,Home Appliances,Ahmedabad,2,4900,2026-08-29
+713,Wonderchef Fry Pan,Kitchen,Delhi,3,1827,2026-02-26
+199,Infinix Note 40,Mobiles,Pune,3,15791,2026-05-21
+502,Havells Water Heater,Home Appliances,Bengaluru,5,7756,2026-07-07
+965,Woodland Boots,Fashion,Bengaluru,4,4529,2026-06-10
+100,Realme 12 Pro,Mobiles,Mumbai,3,26565,2026-08-17
+356,Samsung Galaxy Book 4,Laptops,Pune,1,63652,2026-08-30
+47,OnePlus Nord CE 4,Mobiles,Bengaluru,8,25511,2026-08-30
+751,Prestige Induction Cooktop,Kitchen,Chennai,4,3383,2026-02-26
+940,Adidas Sneakers,Fashion,Lucknow,2,7199,2026-06-03
+473,Bajaj Ceiling Fan,Home Appliances,Jaipur,2,2451,2026-06-13
+525,Crompton Air Cooler,Home Appliances,Ahmedabad,2,9805,2026-03-17
+611,Prestige Pressure Cooker 5L,Kitchen,Kolkata,2,1500,2026-10-24
+380,HP Victus Gaming,Laptops,Lucknow,9,71296,2026-08-24
+1018,Lakme Lipstick,Beauty,Chennai,2,762,2026-09-27
+18,Samsung Galaxy M34,Mobiles,Chennai,11,16871,2026-01-03
+788,Sunflame Chimney,Kitchen,Bengaluru,2,13519,2026-11-03
+174,Oppo Reno 11,Mobiles,Bengaluru,3,28891,2026-02-25
+615,Prestige Pressure Cooker 5L,Kitchen,Bengaluru,1,1524,2026-11-01
+571,LG Microwave Oven,Home Appliances,Pune,1,11566,2026-08-11
+526,Crompton Air Cooler,Home Appliances,Kolkata,1,9633,2026-03-05
+46,OnePlus Nord CE 4,Mobiles,Jaipur,3,24675,2026-04-20
+198,Infinix Note 40,Mobiles,Bengaluru,2,16789,2026-11-25
+1142,Himalaya Face Pack,Beauty,Chennai,2,240,2026-06-24
+582,Orient Electric Iron,Home Appliances,Hyderabad,6,1530,2026-03-16
+1186,L'Oreal Hair Oil,Beauty,Hyderabad,8,566,2026-07-05
+1114,Maybelline Kajal,Beauty,Lucknow,3,396,2026-02-11
+715,Wonderchef Fry Pan,Kitchen,Chennai,8,1859,2026-07-21
+1022,Nivea Body Lotion,Beauty,Bengaluru,8,501,2026-11-04
+1153,Himalaya Face Pack,Beauty,Ahmedabad,3,254,2026-02-20
+697,Borosil Glass Bowl Set,Kitchen,Ahmedabad,1,1002,2026-06-12
+861,Roadster Cotton Shirt,Fashion,Hyderabad,3,967,2026-04-03
+128,POCO X6,Mobiles,Delhi,11,22561,2026-04-07
+110,iPhone 15,Mobiles,Delhi,4,67107,2026-01-07
+71,Vivo Y200,Mobiles,Ahmedabad,4,22715,2026-02-18
+1035,Nivea Body Lotion,Beauty,Bengaluru,9,491,2026-07-04
+179,Oppo Reno 11,Mobiles,Hyderabad,5,29481,2026-01-26
+14,Samsung Galaxy M34,Mobiles,Delhi,4,16590,2026-03-13
+6,Samsung Galaxy M34,Mobiles,Delhi,2,15795,2026-02-25
+763,Butterfly Wet Grinder,Kitchen,Hyderabad,3,5340,2026-01-31
+923,Adidas Sneakers,Fashion,Jaipur,1,7090,2026-04-03
+4,Samsung Galaxy M34,Mobiles,Bengaluru,9,16922,2026-01-28
+1041,Mamaearth Face Wash,Beauty,Mumbai,9,366,2026-02-06
+259,Dell Inspiron 15,Laptops,Ahmedabad,1,61586,2026-05-05
+177,Oppo Reno 11,Mobiles,Pune,3,31201,2026-01-23
+1001,Lakme Lipstick,Beauty,Jaipur,4,786,2026-05-19
+275,ASUS VivoBook 15,Laptops,Hyderabad,1,56769,2026-03-07
+178,Oppo Reno 11,Mobiles,Ahmedabad,1,31237,2026-07-01
+803,Levi's 511 Jeans,Fashion,Hyderabad,9,2881,2026-09-27
+37,Redmi Note 13,Mobiles,Ahmedabad,2,17513,2026-09-27
+942,HRX Track Pants,Fashion,Mumbai,1,934,2026-03-02
+772,Butterfly Wet Grinder,Kitchen,Kolkata,2,5645,2026-08-17
+270,ASUS VivoBook 15,Laptops,Mumbai,5,53319,2026-01-29
+963,Woodland Boots,Fashion,Hyderabad,3,4693,2026-09-28
+1183,L'Oreal Hair Oil,Beauty,Lucknow,5,568,2026-01-31
+966,Woodland Boots,Fashion,Chennai,7,4382,2026-05-29
+742,Prestige Induction Cooktop,Kitchen,Ahmedabad,1,3503,2026-02-21
+25,Redmi Note 13,Mobiles,Lucknow,2,17479,2026-04-16
+389,Lenovo LOQ,Laptops,Kolkata,6,70496,2026-08-23
+320,MacBook Air M3,Laptops,Kolkata,5,101718,2026-05-27
+226,Lenovo IdeaPad Slim 3,Laptops,Lucknow,10,49582,2026-06-09
+877,Roadster Cotton Shirt,Fashion,Delhi,7,1007,2026-11-07
+330,MSI Modern 14,Laptops,Lucknow,4,56369,2026-11-22
+313,MacBook Air M3,Laptops,Jaipur,2,98079,2026-02-13
+786,Sunflame Chimney,Kitchen,Chennai,3,13102,2026-07-20
+54,OnePlus Nord CE 4,Mobiles,Bengaluru,10,25925,2026-02-18
+477,Bajaj Ceiling Fan,Home Appliances,Mumbai,4,2437,2026-03-15
+513,Havells Water Heater,Home Appliances,Kolkata,7,7767,2026-10-08
+955,HRX Track Pants,Fashion,Pune,1,918,2026-10-06
+1152,Himalaya Face Pack,Beauty,Ahmedabad,4,239,2026-09-13
+869,Roadster Cotton Shirt,Fashion,Lucknow,6,960,2026-05-13
+1066,Plum Moisturizer,Beauty,Lucknow,9,585,2026-06-30
+233,Lenovo IdeaPad Slim 3,Laptops,Ahmedabad,2,50743,2026-07-11
+117,iPhone 15,Mobiles,Jaipur,3,69679,2026-10-25
+800,Sunflame Chimney,Kitchen,Jaipur,1,13185,2026-01-09
+839,Nike Running Shoes,Fashion,Pune,6,5749,2026-06-22
+349,Samsung Galaxy Book 4,Laptops,Kolkata,4,65210,2026-03-25
+695,Borosil Glass Bowl Set,Kitchen,Pune,1,977,2026-06-14
+458,Samsung 7kg Washing Machine,Home Appliances,Bengaluru,2,25483,2026-04-05
+1196,L'Oreal Hair Oil,Beauty,Hyderabad,6,525,2026-06-04
+149,Motorola G84,Mobiles,Mumbai,5,19249,2026-03-19
+548,Eureka Forbes Vacuum Cleaner,Home Appliances,Ahmedabad,3,8930,2026-04-01
+86,Realme 12 Pro,Mobiles,Mumbai,2,26316,2026-03-02
+819,Levi's 511 Jeans,Fashion,Delhi,6,2882,2026-10-11
+1060,Mamaearth Face Wash,Beauty,Ahmedabad,11,,2026-01-25
+656,Pigeon Gas Stove 4 Burner,Kitchen,Mumbai,2,6735,2026-01-27
+1081,Biotique Shampoo,Beauty,Lucknow,4,309,2026-10-27
+929,Adidas Sneakers,Fashion,Jaipur,4,6899,2026-07-29
+329,MSI Modern 14,Laptops,Pune,3,57097,2026-07-02
+924,Adidas Sneakers,Fashion,Kolkata,1,6949,2026-04-16
+757,Prestige Induction Cooktop,Kitchen,Pune,3,3404,2026-04-20
+692,Borosil Glass Bowl Set,Kitchen,Ahmedabad,2,962,2026-02-18
+798,Sunflame Chimney,Kitchen,Delhi,2,13070,2026-06-23
+467,Bajaj Ceiling Fan,Home Appliances,Lucknow,7,2619,2026-09-26
+434,LG 260L Fridge,Home Appliances,Ahmedabad,9,31185,2026-04-14
+1097,Biotique Shampoo,Beauty,Delhi,12,289,2026-03-01
+440,LG 260L Fridge,Home Appliances,Chennai,9,30744,2026-11-19
+432,LG 260L Fridge,Home Appliances,Kolkata,4,28806,2026-02-23
+169,Oppo Reno 11,Mobiles,Jaipur,3,29682,2026-10-26
+910,Biba Kurti,Fashion,Chennai,5,1806,2026-11-08
+691,Borosil Glass Bowl Set,Kitchen,Kolkata,3,969,2026-10-28
+1073,Plum Moisturizer,Beauty,Mumbai,,605,2026-02-15
+433,LG 260L Fridge,Home Appliances,Delhi,1,29619,2026-08-24
+497,Philips Mixer Grinder,Home Appliances,Pune,3,4768,2026-06-08
+403,Voltas 1.5T AC,Home Appliances,Pune,7,33410,2026-09-10
+645,Pigeon Gas Stove 4 Burner,Kitchen,Jaipur,3,6769,2026-11-17
+377,HP Victus Gaming,Laptops,Ahmedabad,7,69488,2026-06-11
+30,Redmi Note 13,Mobiles,Hyderabad,6,17264,2026-09-09
+155,Motorola G84,Mobiles,Delhi,7,19850,2026-10-09
+793,Sunflame Chimney,Kitchen,Ahmedabad,1,12694,2026-10-21
+682,Borosil Glass Bowl Set,Kitchen,Ahmedabad,3,1038,2026-03-20
+710,Wonderchef Fry Pan,Kitchen,Kolkata,5,1732,2026-02-13
+341,Samsung Galaxy Book 4,Laptops,Lucknow,5,61866,2026-02-23
+429,LG 260L Fridge,Home Appliances,Mumbai,4,31278,2026-01-01
+689,Borosil Glass Bowl Set,Kitchen,Bengaluru,2,1021,2026-05-04
+677,Milton Casserole Set,Kitchen,Ahmedabad,,1962,2026-11-28
+943,HRX Track Pants,Fashion,Delhi,9,907,2026-06-24
+708,Wonderchef Fry Pan,Kitchen,Jaipur,9,1713,2026-08-30
+57,OnePlus Nord CE 4,Mobiles,Chennai,3,24195,2026-04-14
+327,MSI Modern 14,Laptops,Pune,2,55550,2026-05-27
+130,POCO X6,Mobiles,Kolkata,4,23081,2026-01-31
+276,ASUS VivoBook 15,Laptops,Mumbai,5,53109,2026-04-18
+799,Sunflame Chimney,Kitchen,Chennai,2,12698,2026-09-11
+712,Wonderchef Fry Pan,Kitchen,Bengaluru,3,1740,2026-05-09
+103,iPhone 15,Mobiles,Kolkata,1,67062,2026-06-07
+681,Borosil Glass Bowl Set,Kitchen,Delhi,2,1025,2026-07-15
+862,Roadster Cotton Shirt,Fashion,Pune,6,973,2026-06-18
+524,Crompton Air Cooler,Home Appliances,Jaipur,3,10394,2026-08-03
+722,Tupperware Storage Set,Kitchen,Ahmedabad,4,2569,2026-07-12
+76,Vivo Y200,Mobiles,Ahmedabad,11,21267,2026-01-29
+487,Philips Mixer Grinder,Home Appliances,Lucknow,4,5211,2026-04-24
+741,Prestige Induction Cooktop,Kitchen,Mumbai,5,3475,2026-04-04
+729,Tupperware Storage Set,Kitchen,Delhi,2,2555,2026-04-19
+781,Sunflame Chimney,Kitchen,Pune,2,13130,2026-02-16
+533,Crompton Air Cooler,Home Appliances,Lucknow,1,10136,2026-05-20
+441,Samsung 7kg Washing Machine,Home Appliances,Kolkata,2,25783,2026-10-06
+1034,Nivea Body Lotion,Beauty,Kolkata,2,503,2026-01-28
+639,Hawkins Cooker 3L,Kitchen,Hyderabad,8,1286,2026-07-08
+685,Borosil Glass Bowl Set,Kitchen,Bengaluru,2,999,2026-02-07
+562,LG Microwave Oven,Home Appliances,Lucknow,3,12067,2026-03-28
+1145,Himalaya Face Pack,Beauty,Kolkata,1,243,2026-09-01
+947,HRX Track Pants,Fashion,Delhi,1,881,2026-04-30
+1005,Lakme Lipstick,Beauty,Jaipur,2,762,2026-10-10
+285,Acer Aspire Lite,Laptops,Jaipur,2,45059,2026-03-28
+932,Adidas Sneakers,Fashion,Ahmedabad,3,7022,2026-07-31
+111,iPhone 15,Mobiles,Mumbai,7,70309,2026-11-24
+140,POCO X6,Mobiles,Bengaluru,11,22626,2026-01-09
+591,Orient Electric Iron,Home Appliances,Ahmedabad,6,1514,2026-06-01
+1139,Forest Essentials Serum,Beauty,Kolkata,6,1544,2026-11-17
+1103,Maybelline Kajal,Beauty,Lucknow,4,409,2026-10-09
+898,Allen Solly Blazer,Fashion,Mumbai,8,6169,2026-01-04
+1044,Mamaearth Face Wash,Beauty,Kolkata,5,347,2026-04-25
+1099,Biotique Shampoo,Beauty,Jaipur,6,304,2026-05-06
+156,Motorola G84,Mobiles,Lucknow,11,20627,2026-04-24
+980,Woodland Boots,Fashion,Kolkata,5,4379,2026-09-17
+363,HP Victus Gaming,Laptops,Ahmedabad,7,72832,2026-02-28
+1086,Biotique Shampoo,Beauty,Pune,10,286,2026-05-19
+138,POCO X6,Mobiles,Delhi,7,22475,2026-01-02
+523,Crompton Air Cooler,Home Appliances,Hyderabad,3,10230,2026-07-31
+950,HRX Track Pants,Fashion,Ahmedabad,4,894,2026-04-26
+484,Philips Mixer Grinder,Home Appliances,Mumbai,2,4818,2026-04-22
+370,HP Victus Gaming,Laptops,Kolkata,11,75028,2026-11-16
+531,Crompton Air Cooler,Home Appliances,Ahmedabad,3,10143,2026-09-24
+266,ASUS VivoBook 15,Laptops,Kolkata,3,52607,2026-09-13
+1012,Lakme Lipstick,Beauty,Bengaluru,4,839,2026-04-27
+901,Biba Kurti,Fashion,Lucknow,4,1740,2026-02-14
+91,Realme 12 Pro,Mobiles,Bengaluru,5,26728,2026-10-06
+917,Biba Kurti,Fashion,Kolkata,4,1807,2026-10-24
+1132,Forest Essentials Serum,Beauty,Ahmedabad,4,1461,2026-01-15
+863,Roadster Cotton Shirt,Fashion,Bengaluru,,1002,2026-04-03
+575,LG Microwave Oven,Home Appliances,Delhi,2,12448,2026-01-06
+835,Nike Running Shoes,Fashion,Ahmedabad,1,6161,2026-02-24
+599,Orient Electric Iron,Home Appliances,Lucknow,3,1472,2026-02-25
+1122,Forest Essentials Serum,Beauty,Lucknow,5,1461,2026-05-24
+1010,Lakme Lipstick,Beauty,Jaipur,3,834,2026-02-22
+459,Samsung 7kg Washing Machine,Home Appliances,Kolkata,2,24838,2026-03-15
+767,Butterfly Wet Grinder,Kitchen,Hyderabad,3,5608,2026-06-26
+716,Wonderchef Fry Pan,Kitchen,Hyderabad,6,1743,2026-07-29
+213,HP 15s,Laptops,Bengaluru,2,53761,2026-10-10
+699,Borosil Glass Bowl Set,Kitchen,Lucknow,2,969,2026-06-29
+464,Bajaj Ceiling Fan,Home Appliances,Hyderabad,1,2376,2026-03-11
+1057,Mamaearth Face Wash,Beauty,Delhi,2,332,2026-09-09
+11,Samsung Galaxy M34,Mobiles,Chennai,6,17118,2026-08-03
+1149,Himalaya Face Pack,Beauty,Hyderabad,3,239,2026-01-26
+623,Hawkins Cooker 3L,Kitchen,Delhi,9,1327,2026-08-12
+245,Dell Inspiron 15,Laptops,Bengaluru,1,59254,2026-04-02
+593,Orient Electric Iron,Home Appliances,Chennai,6,1516,2026-05-01
+492,Philips Mixer Grinder,Home Appliances,Ahmedabad,-1,5147,2026-10-28
+32,Redmi Note 13,Mobiles,Mumbai,5,17783,2026-11-16
+587,Orient Electric Iron,Home Appliances,Hyderabad,5,1497,2026-08-31
+67,Vivo Y200,Mobiles,Kolkata,2,21155,2026-05-24
+87,Realme 12 Pro,Mobiles,Bengaluru,3,25185,2026-04-14
+202,HP 15s,Laptops,Hyderabad,6,54743,2026-10-10
+258,Dell Inspiron 15,Laptops,Bengaluru,1,56276,2026-06-18
+576,LG Microwave Oven,Home Appliances,Mumbai,3,,2026-03-21
+55,OnePlus Nord CE 4,Mobiles,Kolkata,10,24525,2026-10-09
+84,Realme 12 Pro,Mobiles,Jaipur,1,25444,2026-08-26
+278,ASUS VivoBook 15,Laptops,Delhi,6,57141,2026-07-27
+845,Puma T-Shirt,Fashion,Ahmedabad,3,1346,2026-01-15
+59,OnePlus Nord CE 4,Mobiles,Jaipur,2,25878,2026-06-06
+205,HP 15s,Laptops,Delhi,7,50756,2026-05-14
+847,Puma T-Shirt,Fashion,Bengaluru,4,1239,2026-07-29
+283,Acer Aspire Lite,Laptops,Kolkata,12,44425,2026-04-27
+165,Oppo Reno 11,Mobiles,Kolkata,1,30507,2026-04-21
+1106,Maybelline Kajal,Beauty,Pune,4,415,2026-09-10
+335,MSI Modern 14,Laptops,Jaipur,5,59392,2026-03-09
+223,Lenovo IdeaPad Slim 3,Laptops,Bengaluru,12,51193,2026-10-30
+404,Voltas 1.5T AC,Home Appliances,Delhi,2,35552,2026-07-01
+556,Eureka Forbes Vacuum Cleaner,Home Appliances,Hyderabad,1,8974,2026-03-02
+152,Motorola G84,Mobiles,Kolkata,2,19975,2026-03-12
+1065,Plum Moisturizer,Beauty,Ahmedabad,5,603,2026-02-20
+746,Prestige Induction Cooktop,Kitchen,Chennai,1,3537,2026-10-18
+494,Philips Mixer Grinder,Home Appliances,Chennai,2,4910,2026-10-20
+911,Biba Kurti,Fashion,Hyderabad,5,1805,2026-10-03
+221,Lenovo IdeaPad Slim 3,Laptops,Mumbai,12,49958,2026-07-19
+58,OnePlus Nord CE 4,Mobiles,Ahmedabad,2,24225,2026-07-25
+1041,Mamaearth Face Wash,Beauty,Mumbai,9,366,2026-02-06
+157,Motorola G84,Mobiles,Lucknow,11,20270,2026-09-14
+627,Hawkins Cooker 3L,Kitchen,Ahmedabad,6,1315,2026-01-20
+1194,L'Oreal Hair Oil,Beauty,Ahmedabad,3,557,2026-03-08
+604,Prestige Pressure Cooker 5L,Kitchen,Jaipur,4,1430,2026-04-23
+1027,Nivea Body Lotion,Beauty,Ahmedabad,2,518,2026-02-02
+387,Lenovo LOQ,Laptops,Ahmedabad,3,70942,2026-02-26
+482,Philips Mixer Grinder,Home Appliances,Jaipur,3,5040,2026-06-27
+41,OnePlus Nord CE 4,Mobiles,Hyderabad,2,25385,2026-05-18
+756,Prestige Induction Cooktop,Kitchen,Lucknow,2,3492,2026-08-19
+920,Biba Kurti,Fashion,Lucknow,2,1879,2026-05-06
+1180,Sugar Matte Lipstick,Beauty,Bengaluru,3,681,2026-04-11
+918,Biba Kurti,Fashion,Hyderabad,6,1823,2026-08-21
+207,HP 15s,Laptops,Mumbai,4,51067,2026-02-13
+892,Allen Solly Blazer,Fashion,Chennai,4,5831,2026-02-20
+634,Hawkins Cooker 3L,Kitchen,Bengaluru,9,1331,2026-08-21
+436,LG 260L Fridge,Home Appliances,Kolkata,7,29747,2026-04-12
+985,FabIndia Handloom Saree,Fashion,Ahmedabad,2,3413,2026-09-10
+1128,Forest Essentials Serum,Beauty,Pune,5,1437,2026-11-10
+125,POCO X6,Mobiles,Jaipur,9,22467,2026-10-21
+1200,L'Oreal Hair Oil,Beauty,Delhi,5,575,2026-10-27
+390,Lenovo LOQ,Laptops,Pune,3,66074,2026-06-02
+406,Voltas 1.5T AC,Home Appliances,Mumbai,1,35503,2026-03-06
+362,HP Victus Gaming,Laptops,Jaipur,4,72821,2026-04-24
+850,Puma T-Shirt,Fashion,Mumbai,4,1262,2026-07-18
+309,MacBook Air M3,Laptops,Chennai,4,104162,2026-04-19
+246,Dell Inspiron 15,Laptops,Mumbai,1,59477,2026-03-01
+427,LG 260L Fridge,Home Appliances,Chennai,6,30676,2026-05-27
+166,Oppo Reno 11,Mobiles,Ahmedabad,7,28853,2026-02-16
+960,HRX Track Pants,Fashion,Ahmedabad,1,923,2026-02-21
+529,Crompton Air Cooler,Home Appliances,Mumbai,3,9560,2026-01-03
+314,MacBook Air M3,Laptops,Mumbai,6,102781,2026-07-02
+42,OnePlus Nord CE 4,Mobiles,Ahmedabad,10,24063,2026-05-01
+317,MacBook Air M3,Laptops,Chennai,6,99721,2026-11-13
+1138,Forest Essentials Serum,Beauty,Kolkata,6,1538,2026-01-29
+564,LG Microwave Oven,Home Appliances,Pune,2,11451,2026-08-26
+66,Vivo Y200,Mobiles,Jaipur,2,21292,2026-09-16
+88,Realme 12 Pro,Mobiles,Mumbai,2,25460,2026-03-05
+146,Motorola G84,Mobiles,Ahmedabad,11,19021,2026-05-02
+549,Eureka Forbes Vacuum Cleaner,Home Appliances,Kolkata,3,8683,
+690,Borosil Glass Bowl Set,Kitchen,Kolkata,1,977,2026-09-12
+595,Orient Electric Iron,Home Appliances,Jaipur,8,1428,2026-07-21
+311,MacBook Air M3,Laptops,Pune,7,100516,2026-07-29
+520,Havells Water Heater,Home Appliances,Lucknow,7,8047,2026-07-19
+721,Tupperware Storage Set,Kitchen,Delhi,7,2491,2026-11-19
+995,FabIndia Handloom Saree,Fashion,Kolkata,7,3356,2026-09-01
+927,Adidas Sneakers,Fashion,Chennai,4,6857,2026-08-29
+448,Samsung 7kg Washing Machine,Home Appliances,Kolkata,9,25172,2026-08-19
+1025,Nivea Body Lotion,Beauty,Hyderabad,8,490,2026-08-03
+535,Crompton Air Cooler,Home Appliances,Bengaluru,2,10405,2026-03-29
+282,Acer Aspire Lite,Laptops,Ahmedabad,8,43295,2026-05-29
+268,ASUS VivoBook 15,Laptops,Kolkata,6,55060,2026-07-09
+1137,Forest Essentials Serum,Beauty,Kolkata,3,1569,2026-09-19
+94,Realme 12 Pro,Mobiles,Jaipur,2,26848,2026-04-18
+228,Lenovo IdeaPad Slim 3,Laptops,Chennai,6,46992,2026-04-30
+352,Samsung Galaxy Book 4,Laptops,Mumbai,3,65872,2026-08-24
+492,Philips Mixer Grinder,Home Appliances,Ahmedabad,2,5147,2026-10-28
+9,Samsung Galaxy M34,Mobiles,Bengaluru,4,16521,2026-01-07
+35,Redmi Note 13,Mobiles,Bengaluru,8,17354,2026-01-04
+1144,Himalaya Face Pack,Beauty,Jaipur,2,251,2026-04-03
+598,Orient Electric Iron,Home Appliances,Hyderabad,5,1563,2026-06-04
+392,Lenovo LOQ,Laptops,Ahmedabad,2,70820,2026-03-29
+395,Lenovo LOQ,Laptops,Pune,1,,2026-11-01
+33,Redmi Note 13,Mobiles,Hyderabad,5,17342,2026-02-16
+987,FabIndia Handloom Saree,Fashion,Delhi,5,3397,2026-02-02
+570,LG Microwave Oven,Home Appliances,Ahmedabad,1,12085,2026-07-17
+171,Oppo Reno 11,Mobiles,Kolkata,7,29865,2026-02-17
+797,Sunflame Chimney,Kitchen,Kolkata,2,13580,2026-04-29
+42,OnePlus Nord CE 4,Mobiles,Ahmedabad,10,24063,2026-05-01
+108,iPhone 15,Mobiles,Hyderabad,1,68180,2026-01-03
+264,ASUS VivoBook 15,Laptops,Jaipur,4,53695,2026-08-02
+453,Samsung 7kg Washing Machine,Home Appliances,Mumbai,2,25563,2026-09-07
+465,Bajaj Ceiling Fan,Home Appliances,Delhi,5,2537,2026-06-19
+958,HRX Track Pants,Fashion,Delhi,7,859,2026-10-28
+1047,Mamaearth Face Wash,Beauty,Delhi,11,337,2026-04-28
+807,Levi's 511 Jeans,Fashion,Delhi,6,3088,2026-11-04
+977,Woodland Boots,Fashion,Ahmedabad,1,4344,2026-05-16
+857,Puma T-Shirt,Fashion,Mumbai,4,1328,2026-05-01
+292,Acer Aspire Lite,Laptops,Jaipur,12,45108,2026-04-18
+241,Dell Inspiron 15,Laptops,Ahmedabad,3,61906,2026-08-16
+509,Havells Water Heater,Home Appliances,Hyderabad,8,7683,2026-11-25
+876,Roadster Cotton Shirt,Fashion,Pune,9,982,2026-04-16
+669,Milton Casserole Set,Kitchen,Lucknow,3,1982,2026-03-12
+310,MacBook Air M3,Laptops,Pune,1,95273,2026-03-22
+1078,Plum Moisturizer,Beauty,Lucknow,3,,2026-10-03
+896,Allen Solly Blazer,Fashion,Lucknow,3,6108,2026-05-03
+790,Sunflame Chimney,Kitchen,Mumbai,3,12360,2026-05-25
+83,Realme 12 Pro,Mobiles,Ahmedabad,4,27133,2026-10-15
+1067,Plum Moisturizer,Beauty,Mumbai,6,611,2026-08-26
+761,Butterfly Wet Grinder,Kitchen,Ahmedabad,2,5687,2026-04-03
+572,LG Microwave Oven,Home Appliances,Bengaluru,1,11492,2026-07-04
+295,Acer Aspire Lite,Laptops,Pune,4,42836,2026-01-27
+1028,Nivea Body Lotion,Beauty,Hyderabad,,524,2026-03-13
+991,FabIndia Handloom Saree,Fashion,Bengaluru,2,3354,2026-02-15
+351,Samsung Galaxy Book 4,Laptops,Bengaluru,6,60603,2026-11-26
+353,Samsung Galaxy Book 4,Laptops,Pune,5,64829,2026-10-03
+51,OnePlus Nord CE 4,Mobiles,Bengaluru,3,24409,2026-02-19
+26,Redmi Note 13,Mobiles,Lucknow,6,18338,2026-02-10
+376,HP Victus Gaming,Laptops,Lucknow,6,73655,2026-03-05
+90,Realme 12 Pro,Mobiles,Hyderabad,4,26440,2026-11-09
+878,Roadster Cotton Shirt,Fashion,Lucknow,1,1046,2026-11-16
+833,Nike Running Shoes,Fashion,Kolkata,2,5902,2026-10-05
+843,Puma T-Shirt,Fashion,Kolkata,4,1311,2026-04-08
+500,Philips Mixer Grinder,Home Appliances,Bengaluru,4,5170,2026-03-28
+1148,Himalaya Face Pack,Beauty,Mumbai,1,241,2026-11-08
+1033,Nivea Body Lotion,Beauty,Kolkata,4,514,2026-08-06
+915,Biba Kurti,Fashion,Mumbai,4,1736,2026-11-09
+1133,Forest Essentials Serum,Beauty,Hyderabad,1,1429,2026-06-20
+834,Nike Running Shoes,Fashion,Ahmedabad,4,6087,2026-06-21
+1123,Forest Essentials Serum,Beauty,Mumbai,-3,1528,2026-09-29
+567,LG Microwave Oven,Home Appliances,Jaipur,4,11888,2026-11-29
+644,Pigeon Gas Stove 4 Burner,Kitchen,Pune,2,6852,2026-11-23
+897,Allen Solly Blazer,Fashion,Ahmedabad,7,5756,2026-06-11
+231,Lenovo IdeaPad Slim 3,Laptops,Lucknow,2,48027,2026-03-22
+194,Infinix Note 40,Mobiles,Delhi,3,16258,2026-07-25
+674,Milton Casserole Set,Kitchen,Pune,0,1938,2026-07-11
+1040,Nivea Body Lotion,Beauty,Lucknow,4,509,2026-07-15
+369,HP Victus Gaming,Laptops,Jaipur,11,74655,2026-01-03
+431,LG 260L Fridge,Home Appliances,Pune,7,30717,2026-08-27
+384,Lenovo LOQ,Laptops,Hyderabad,2,69667,2026-09-26
+612,Prestige Pressure Cooker 5L,Kitchen,Kolkata,4,1570,2026-05-01
+1126,Forest Essentials Serum,Beauty,Pune,6,1509,2026-05-07
+21,Redmi Note 13,Mobiles,Mumbai,2,18139,2026-04-19
+641,Pigeon Gas Stove 4 Burner,Kitchen,Kolkata,4,6723,2026-08-02
+1089,Biotique Shampoo,Beauty,Mumbai,4,300,2026-03-08
+435,LG 260L Fridge,Home Appliances,Delhi,7,29472,2026-11-30
+321,MSI Modern 14,Laptops,Delhi,5,56305,2026-08-29
+670,Milton Casserole Set,Kitchen,Chennai,1,1991,2026-07-04
+343,Samsung Galaxy Book 4,Laptops,Pune,6,64649,2026-04-27
+53,OnePlus Nord CE 4,Mobiles,Kolkata,8,23860,2026-08-30
+273,ASUS VivoBook 15,Laptops,Jaipur,2,57051,2026-02-26
+385,Lenovo LOQ,Laptops,Delhi,6,65560,2026-03-01
+841,Puma T-Shirt,Fashion,Lucknow,3,1279,2026-06-26
+730,Tupperware Storage Set,Kitchen,Lucknow,2,2480,2026-07-28
+56,OnePlus Nord CE 4,Mobiles,Ahmedabad,3,24888,2026-09-23
+290,Acer Aspire Lite,Laptops,Chennai,6,41337,2026-05-04
+147,Motorola G84,Mobiles,Delhi,5,19841,2026-07-09
+340,MSI Modern 14,Laptops,Lucknow,5,57280,2026-06-17
+584,Orient Electric Iron,Home Appliances,Ahmedabad,9,1571,2026-11-26
+1016,Lakme Lipstick,Beauty,Jaipur,4,782,2026-04-24
+1054,Mamaearth Face Wash,Beauty,Delhi,11,365,2026-01-25
+215,HP 15s,Laptops,Pune,4,51802,2026-02-26
+696,Borosil Glass Bowl Set,Kitchen,Delhi,1,996,2026-01-29
+1164,Sugar Matte Lipstick,Beauty,Hyderabad,4,709,2026-04-28
+148,Motorola G84,Mobiles,Bengaluru,2,20246,2026-08-31
+518,Havells Water Heater,Home Appliances,Bengaluru,7,8124,2026-05-11
+161,Oppo Reno 11,Mobiles,Chennai,4,28650,2026-03-19
+80,Vivo Y200,Mobiles,Bengaluru,2,21035,2026-04-02
+452,Samsung 7kg Washing Machine,Home Appliances,Ahmedabad,3,25526,2026-11-13
+778,Butterfly Wet Grinder,Kitchen,Chennai,5,5615,2026-09-06
+252,Dell Inspiron 15,Laptops,Chennai,1,59292,2026-01-23
+430,LG 260L Fridge,Home Appliances,Bengaluru,3,28922,2026-10-29
+301,MacBook Air M3,Laptops,Chennai,7,104021,2026-02-27
+45,OnePlus Nord CE 4,Mobiles,Jaipur,10,24419,2026-01-20
+515,Havells Water Heater,Home Appliances,Hyderabad,5,8162,2026-07-25
+68,Vivo Y200,Mobiles,Pune,9,22897,2026-10-01
+63,Vivo Y200,Mobiles,Bengaluru,9,22157,2026-05-30
+566,LG Microwave Oven,Home Appliances,Ahmedabad,1,11838,2026-06-07
+1071,Plum Moisturizer,Beauty,Lucknow,3,600,2026-01-16
+782,Sunflame Chimney,Kitchen,Jaipur,1,12956,2026-08-24
+926,Adidas Sneakers,Fashion,Bengaluru,4,7347,2026-11-07
+694,Borosil Glass Bowl Set,Kitchen,Jaipur,2,1030,2026-09-02
+884,Allen Solly Blazer,Fashion,Lucknow,8,6011,2026-01-13
+601,Prestige Pressure Cooker 5L,Kitchen,Lucknow,1,1563,2026-02-09
+1101,Maybelline Kajal,Beauty,Delhi,3,387,2026-05-03
+527,Crompton Air Cooler,Home Appliances,Chennai,1,9557,2026-11-15
+784,Sunflame Chimney,Kitchen,Hyderabad,2,12366,2026-06-11
+328,MSI Modern 14,Laptops,Ahmedabad,5,54399,2026-06-26
+783,Sunflame Chimney,Kitchen,Chennai,3,12932,2026-09-10
+307,MacBook Air M3,Laptops,Delhi,1,102728,2026-10-30
+934,Adidas Sneakers,Fashion,Bengaluru,4,7027,2026-11-06
+15,Samsung Galaxy M34,Mobiles,Pune,7,16478,2026-04-02
+971,Woodland Boots,Fashion,Kolkata,3,4559,2026-08-19
+724,Tupperware Storage Set,Kitchen,Lucknow,2,2422,2026-06-03
+603,Prestige Pressure Cooker 5L,Kitchen,Pune,5,1489,2026-03-02
+172,Oppo Reno 11,Mobiles,Lucknow,4,28705,2026-02-12
+1009,Lakme Lipstick,Beauty,Bengaluru,2,786,2026-04-30
+23,Redmi Note 13,Mobiles,Bengaluru,8,18839,2026-01-08
+1082,Biotique Shampoo,Beauty,Lucknow,12,293,2026-11-07
+262,ASUS VivoBook 15,Laptops,Pune,3,53434,2026-06-22
+1155,Himalaya Face Pack,Beauty,Ahmedabad,2,251,2026-11-24
+629,Hawkins Cooker 3L,Kitchen,Hyderabad,3,1269,2026-07-21
+679,Milton Casserole Set,Kitchen,Delhi,1,1907,2026-06-24
+753,Prestige Induction Cooktop,Kitchen,Lucknow,1,3472,2026-04-18
+236,Lenovo IdeaPad Slim 3,Laptops,Kolkata,8,50992,2026-08-19
+873,Roadster Cotton Shirt,Fashion,Delhi,7,962,2026-11-07
+998,FabIndia Handloom Saree,Fashion,Delhi,3,3474,2026-03-15
+805,Levi's 511 Jeans,Fashion,Pune,7,3027,2026-07-24
+605,Prestige Pressure Cooker 5L,Kitchen,Chennai,4,1426,2026-01-17
+1131,Forest Essentials Serum,Beauty,Kolkata,3,1442,2026-03-21
+304,MacBook Air M3,Laptops,Ahmedabad,4,103100,2026-11-01
+829,Nike Running Shoes,Fashion,Ahmedabad,5,6086,2026-10-05
+1185,L'Oreal Hair Oil,Beauty,Chennai,1,566,2026-01-18
+650,Pigeon Gas Stove 4 Burner,Kitchen,Kolkata,3,7175,2026-04-17
+549,Eureka Forbes Vacuum Cleaner,Home Appliances,Kolkata,3,8683,2026-02-07
+982,FabIndia Handloom Saree,Fashion,Bengaluru,1,3613,2026-03-10
+563,LG Microwave Oven,Home Appliances,Lucknow,2,12302,2026-10-24
+110,iPhone 15,Mobiles,Delhi,4,67107,2026-01-07
+865,Roadster Cotton Shirt,Fashion,Kolkata,6,,2026-09-07
+305,MacBook Air M3,Laptops,Delhi,4,103867,2026-09-06
+1059,Mamaearth Face Wash,Beauty,Pune,-1,335,2026-01-18
+407,Voltas 1.5T AC,Home Appliances,Jaipur,5,35689,2026-03-15
+770,Butterfly Wet Grinder,Kitchen,Ahmedabad,3,5479,2026-06-02
+132,POCO X6,Mobiles,Delhi,4,21666,2026-08-07
+814,Levi's 511 Jeans,Fashion,Chennai,7,3104,2026-10-11
+853,Puma T-Shirt,Fashion,Kolkata,2,1274,2026-01-27
+952,HRX Track Pants,Fashion,Hyderabad,4,884,2026-03-12
+1113,Maybelline Kajal,Beauty,Delhi,7,399,2026-03-30
+168,Oppo Reno 11,Mobiles,Jaipur,5,29127,2026-02-14
+642,Pigeon Gas Stove 4 Burner,Kitchen,Kolkata,1,6655,2026-08-18
+454,Samsung 7kg Washing Machine,Home Appliances,Lucknow,3,24030,2026-01-02
+501,Havells Water Heater,Home Appliances,Chennai,5,7727,2026-07-15
+928,Adidas Sneakers,Fashion,Pune,4,6867,2026-06-21
+1181,L'Oreal Hair Oil,Beauty,Mumbai,4,557,2026-01-21
+1161,Sugar Matte Lipstick,Beauty,Kolkata,7,721,2026-03-26
+766,Butterfly Wet Grinder,Kitchen,Pune,1,5535,2026-10-31
+941,HRX Track Pants,Fashion,Mumbai,1,928,2026-03-19
+1176,Sugar Matte Lipstick,Beauty,Pune,3,704,2026-02-03
+256,Dell Inspiron 15,Laptops,Lucknow,2,57234,2026-01-22
+887,Allen Solly Blazer,Fashion,Jaipur,8,6260,2026-11-21
+144,Motorola G84,Mobiles,Mumbai,4,20413,2026-08-02
+475,Bajaj Ceiling Fan,Home Appliances,Mumbai,2,2542,2026-04-07
+319,MacBook Air M3,Laptops,Ahmedabad,2,102961,2026-04-24
+1157,Himalaya Face Pack,Beauty,Bengaluru,3,256,2026-08-15
