@@ -46,3 +46,4 @@ grow together instead of one racing ahead of the other.
 | 18 | [RFM Analysis: Who Are My Best Customers, and Who Is Drifting Away?](day-18-rfm-analysis/) ✅ | RFM scoring, NTILE quintiles, segment rules, revenue at risk |
 | 19 | [Rolling Average: Is My Shop Actually Growing, or Is It Just a Good Week?](day-19-rolling-average/) ✅ | 7-day rolling average, window functions, complete calendar vs skipped zero days |
 | 20 | [Percentile and Top-N per Group: Which Products Carry Each Category, and Where Do Salaries Really Sit?](day-20-percentile-top-n-per-group/) ✅ | Top 3 products carry 49.84% of revenue; P90 salary Rs. 1,02,600, top 10% earners take 20.57% of the salary bill |
+| 21 | [Date Series: Which Days Had No Sales at All?](day-21-date-series/) ✅ | 19 of 90 days had zero sales (21.11%); the naive daily average overstates revenue by 26.76% — build the calendar first |
