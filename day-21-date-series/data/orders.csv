@@ -1,0 +1,1683 @@
+order_id,order_date,amount,city,category
+O0747,2026-02-10,830.0,Chh. Sambhajinagar,Household
+O0265,2026-01-16,1763.0,Satara,Household
+O1080,2026-03-04,244.0,Nashik,Snacks
+O1595,2026-03-30,2063.0,Pune,Stationery
+O1037,2026-02-27,1208.0,Nagpur,Snacks
+O1242,2026-03-12,2561.0,Nagpur,Groceries
+O0935,2026-02-21,625.0,Solapur,Stationery
+O0896,2026-02-19,507.0,Mumbai,Snacks
+O1161,2026-03-07,1034.0,Kolhapur,Personal Care
+O1015,2026-02-26,1155.0,Kolhapur,Personal Care
+O0018,2026-01-01,793.0,Satara,Groceries
+O0045,2026-01-02,469.0,Pune,Stationery
+O1028,2026-02-27,468.0,Nashik,Snacks
+O0501,2026-01-29,637.0,Mumbai,Personal Care
+O1532,2026-03-26,235.0,Mumbai,Snacks
+O0757,2026-02-10,185.0,Nashik,Snacks
+O0526,2026-01-30,790.0,Nashik,Groceries
+O0630,2026-02-05,1207.0,Chh. Sambhajinagar,Snacks
+O0164,2026-01-09,1639.0,Solapur,Household
+O0073,2026-01-05,455.0,Nagpur,Groceries
+O0813,2026-02-13,286.0,Chh. Sambhajinagar,Household
+O0744,2026-02-10,1313.0,Chh. Sambhajinagar,Snacks
+O0487,2026-01-29,533.0,Solapur,Snacks
+O0960,2026-02-23,1004.0,Solapur,Snacks
+O0019,2026-01-01,711.0,Nashik,Snacks
+O0616,2026-02-04,531.0,Mumbai,Household
+O1296,2026-03-14,3116.0,Nashik,Household
+O9109,,714.0,Kolhapur,Personal Care
+O1439,2026-03-23,763.0,Chh. Sambhajinagar,Snacks
+O0648,2026-02-06,911.0,Pune,Household
+O1549,2026-03-27,1042.0,Solapur,Household
+O0049,2026-01-02,159.0,Nagpur,Snacks
+O1365,2026-03-18,828.0,Nashik,Snacks
+O0798,2026-02-12,415.0,Nagpur,Stationery
+O1032,2026-02-27,1151.0,Solapur,Household
+O1395,2026-03-19,651.0,Kolhapur,Snacks
+O1052,2026-02-28,528.0,Kolhapur,Snacks
+O1091,2026-03-04,226.0,Pune,Personal Care
+O0836,2026-02-16,584.0,Pune,Household
+O0415,2026-01-24,338.0,Nagpur,Household
+O0428,2026-01-24,613.0,Kolhapur,Snacks
+O1284,2026-03-13,598.0,Satara,Snacks
+O1380,2026-03-19,744.0,Pune,Personal Care
+O0439,2026-01-24,357.0,Kolhapur,Groceries
+O0070,2026-01-03,699.0,Satara,Groceries
+O1507,2026-03-25,939.0,Mumbai,Stationery
+O0455,2026-01-27,1290.0,Satara,Personal Care
+O0683,2026-02-07,242.0,Nagpur,Household
+O0051,2026-01-02,281.0,Solapur,Snacks
+O0606,2026-02-04,1289.0,Mumbai,Stationery
+O0995,2026-02-25,1825.0,Chh. Sambhajinagar,Personal Care
+O1358,2026-03-17,491.0,Nashik,Groceries
+O1409,2026-03-20,716.0,Nagpur,Household
+O1555,2026-03-27,552.0,Kolhapur,Snacks
+O0842,2026-02-16,345.0,Chh. Sambhajinagar,Household
+O1151,2026-03-07,216.0,Nagpur,Groceries
+O1459,2026-03-23,927.0,Kolhapur,Stationery
+O0576,2026-02-02,312.0,Solapur,Stationery
+O1105,2026-03-05,336.0,Chh. Sambhajinagar,Snacks
+O1286,2026-03-14,1071.0,Nagpur,Household
+O1568,2026-03-28,1206.0,Nashik,Stationery
+O0871,2026-02-18,4011.0,Chh. Sambhajinagar,Household
+O0135,2026-01-08,386.0,Nashik,Groceries
+O9004,2026-01-29,,Solapur,Personal Care
+O0381,2026-01-22,222.0,Pune,Snacks
+O1085,2026-03-04,932.0,Mumbai,Groceries
+O1204,2026-03-10,1688.0,Pune,Personal Care
+O0706,2026-02-07,1287.0,Mumbai,Groceries
+O0517,2026-01-30,355.0,Nashik,Household
+O0490,2026-01-29,985.0,Chh. Sambhajinagar,Personal Care
+O0006,2026-01-01,183.0,Satara,Snacks
+O0484,2026-01-28,466.0,Nashik,Snacks
+O0967,2026-02-24,4298.0,Satara,Personal Care
+O0362,2026-01-21,1569.0,Satara,Snacks
+O0598,2026-02-03,375.0,Solapur,Groceries
+O0626,2026-02-04,545.0,Solapur,Stationery
+O0643,2026-02-05,359.0,Kolhapur,Household
+O0680,2026-02-07,552.0,Chh. Sambhajinagar,Groceries
+O0830,2026-02-13,502.0,Pune,Stationery
+O1315,2026-03-14,301.0,Mumbai,Stationery
+O0343,2026-01-20,301.0,Mumbai,Snacks
+O0934,2026-02-21,1023.0,Nagpur,Groceries
+O1584,2026-03-28,283.0,Pune,Personal Care
+O1326,2026-03-16,395.0,Satara,Personal Care
+O1268,2026-03-13,463.0,Mumbai,Household
+O0498,2026-01-29,259.0,Mumbai,Personal Care
+O0064,2026-01-03,301.0,Solapur,Groceries
+O0636,2026-02-05,149.0,Solapur,Snacks
+O0296,2026-01-17,413.0,Solapur,Groceries
+O0160,2026-01-09,1031.0,Nagpur,Personal Care
+O0491,2026-01-29,560.0,Nagpur,Groceries
+O1383,2026-03-19,739.0,Solapur,Snacks
+O1335,2026-03-16,1680.0,Mumbai,Snacks
+O0545,2026-01-31,2081.0,Nashik,Personal Care
+O1106,2026-03-05,120.0,Nagpur,Snacks
+O1025,2026-02-27,1695.0,Nagpur,Stationery
+O9006,2026-01-24,,Nagpur,Stationery
+O1244,2026-03-12,521.0,Solapur,Personal Care
+O0997,2026-02-25,490.0,Kolhapur,Groceries
+O0494,2026-01-29,216.0,Pune,Stationery
+O0746,2026-02-10,1682.0,Nashik,Groceries
+O1521,2026-03-26,181.0,Mumbai,Personal Care
+O1082,2026-03-04,335.0,Solapur,Stationery
+O0502,2026-01-29,1209.0,Satara,Household
+O0940,2026-02-21,2976.0,Nashik,Groceries
+O1538,2026-03-27,961.0,Chh. Sambhajinagar,Groceries
+O9003,2026-03-07,,Mumbai,Stationery
+O0609,2026-02-04,434.0,Nagpur,Groceries
+O0577,2026-02-02,907.0,Satara,Personal Care
+O1503,2026-03-25,662.0,Solapur,Stationery
+O0182,2026-01-12,1029.0,Mumbai,Household
+O1073,2026-02-28,251.0,Kolhapur,Snacks
+O1453,2026-03-23,784.0,Kolhapur,Stationery
+O0222,2026-01-14,1385.0,Nashik,Snacks
+O1290,2026-03-14,590.0,Solapur,Snacks
+O0072,2026-01-05,875.0,Kolhapur,Household
+O1241,2026-03-12,2399.0,Pune,Groceries
+O0430,2026-01-24,519.0,Solapur,Personal Care
+O0507,2026-01-30,278.0,Kolhapur,Stationery
+O1123,2026-03-06,654.0,Nashik,Groceries
+O0109,2026-01-07,1612.0,Chh. Sambhajinagar,Personal Care
+O1030,2026-02-27,612.0,Kolhapur,Household
+O1228,2026-03-11,715.0,Solapur,Groceries
+O1487,2026-03-24,682.0,Solapur,Personal Care
+O0367,2026-01-21,801.0,Chh. Sambhajinagar,Snacks
+O0179,2026-01-12,2062.0,Mumbai,Stationery
+O1347,2026-03-17,1901.0,Nagpur,Stationery
+O0872,2026-02-18,1030.0,Nagpur,Snacks
+O1499,2026-03-25,979.0,Satara,Personal Care
+O0941,2026-02-21,2101.0,Nagpur,Snacks
+O0594,2026-02-03,124.0,Nagpur,Snacks
+O0011,2026-01-01,339.0,Solapur,Groceries
+O0685,2026-02-07,844.0,Kolhapur,Personal Care
+O1146,2026-03-06,427.0,Mumbai,Snacks
+O0290,2026-01-17,232.0,Pune,Groceries
+O1092,2026-03-04,236.0,Nashik,Personal Care
+O0312,2026-01-19,400.0,Nagpur,Snacks
+O1592,2026-03-30,690.0,Solapur,Household
+O0767,2026-02-11,321.0,Kolhapur,Stationery
+O0269,2026-01-16,2388.0,Pune,Household
+O0789,2026-02-12,1603.0,Nashik,Household
+O0595,2026-02-03,775.0,Nashik,Groceries
+O0642,2026-02-05,1518.0,Nashik,Snacks
+O1517,2026-03-26,771.0,Nashik,Stationery
+O0921,2026-02-20,500.0,Pune,Stationery
+O0186,2026-01-12,1649.0,Mumbai,Personal Care
+O0986,2026-02-24,326.0,Mumbai,Household
+O1041,2026-02-27,688.0,Kolhapur,Groceries
+O1299,2026-03-14,375.0,Kolhapur,Household
+O1489,2026-03-24,237.0,Kolhapur,Household
+O0103,2026-01-06,120.0,Solapur,Household
+O1258,2026-03-13,983.0,Nashik,Personal Care
+O0708,2026-02-07,575.0,Satara,Snacks
+O1416,2026-03-20,408.0,Solapur,Personal Care
+O0263,2026-01-16,4500.0,Pune,Groceries
+O1009,2026-02-25,774.0,Nagpur,Stationery
+O1269,2026-03-13,2635.0,Kolhapur,Personal Care
+O0646,2026-02-05,1017.0,Satara,Groceries
+O0476,2026-01-28,561.0,Nagpur,Personal Care
+O1515,2026-03-26,356.0,Mumbai,Household
+O0768,2026-02-11,558.0,Nashik,Groceries
+O1248,2026-03-12,1046.0,Nagpur,Stationery
+O1039,2026-02-27,1036.0,Satara,Groceries
+O1178,2026-03-09,120.0,Satara,Snacks
+O1155,2026-03-07,431.0,Mumbai,Personal Care
+O0800,2026-02-12,157.0,Chh. Sambhajinagar,Personal Care
+O0578,2026-02-02,1517.0,Satara,Personal Care
+O1552,2026-03-27,732.0,Nashik,Stationery
+O0248,2026-01-15,1248.0,Solapur,Snacks
+O0111,2026-01-07,2428.0,Nagpur,Groceries
+O0274,2026-01-16,179.0,Nagpur,Stationery
+O0689,2026-02-07,1524.0,Solapur,Household
+O1471,2026-03-24,1043.0,Solapur,Stationery
+O0785,2026-02-11,526.0,Satara,Groceries
+O1247,2026-03-12,232.0,Nagpur,Groceries
+O1337,2026-03-16,635.0,Mumbai,Snacks
+O1564,2026-03-28,1313.0,Pune,Groceries
+O0471,2026-01-28,2049.0,Chh. Sambhajinagar,Snacks
+O1012,2026-02-26,933.0,Kolhapur,Stationery
+O0970,2026-02-24,693.0,Nagpur,Stationery
+O0614,2026-02-04,828.0,Satara,Snacks
+O1546,2026-03-27,674.0,Nashik,Household
+O0985,2026-02-24,605.0,Pune,Groceries
+O1601,2026-03-30,426.0,Solapur,Household
+O1550,2026-03-27,650.0,Mumbai,Household
+O1501,2026-03-25,1270.0,Mumbai,Personal Care
+O0978,2026-02-24,865.0,Solapur,Groceries
+O0235,2026-01-15,669.0,Satara,Groceries
+O1497,2026-03-25,1180.0,Kolhapur,Groceries
+O1165,2026-03-07,2429.0,Nagpur,Groceries
+O0698,2026-02-07,370.0,Solapur,Snacks
+O0666,2026-02-06,452.0,Nagpur,Stationery
+O1338,2026-03-16,1612.0,Nashik,Groceries
+O0364,2026-01-21,1227.0,Nashik,Snacks
+O1006,2026-02-25,1016.0,Solapur,Personal Care
+O1433,2026-03-23,120.0,Satara,Snacks
+O1558,2026-03-27,1393.0,Satara,Household
+O0697,2026-02-07,298.0,Nashik,Groceries
+O0564,2026-01-31,738.0,Satara,Groceries
+O0102,2026-01-06,662.0,Kolhapur,Household
+O1214,2026-03-11,809.0,Nagpur,Stationery
+O0955,2026-02-23,1170.0,Kolhapur,Snacks
+O0571,2026-01-31,704.0,Chh. Sambhajinagar,Stationery
+O1118,2026-03-06,247.0,Mumbai,Household
+O0380,2026-01-22,1795.0,Kolhapur,Groceries
+O0273,2026-01-16,1318.0,Pune,Groceries
+O0442,2026-01-24,360.0,Nashik,Personal Care
+O0063,2026-01-03,367.0,Satara,Personal Care
+O1575,2026-03-28,658.0,Mumbai,Snacks
+O0388,2026-01-22,237.0,Chh. Sambhajinagar,Household
+O0580,2026-02-02,576.0,Satara,Household
+O0719,2026-02-09,471.0,Chh. Sambhajinagar,Personal Care
+O0463,2026-01-27,613.0,Nagpur,Personal Care
+O0647,2026-02-05,871.0,Kolhapur,Stationery
+O1444,2026-03-23,2182.0,Solapur,Snacks
+O1561,2026-03-27,428.0,Kolhapur,Stationery
+O0963,2026-02-23,514.0,Kolhapur,Stationery
+O1142,2026-03-06,287.0,Kolhapur,Household
+O1154,2026-03-07,1568.0,Nashik,Snacks
+O0892,2026-02-19,219.0,Kolhapur,Personal Care
+O0521,2026-01-30,120.0,Chh. Sambhajinagar,Stationery
+O0723,2026-02-09,1267.0,Nagpur,Household
+O1048,2026-02-28,756.0,Kolhapur,Personal Care
+O0117,2026-01-07,498.0,Mumbai,Stationery
+O1545,2026-03-27,683.0,Solapur,Snacks
+O1382,2026-03-19,975.0,Pune,Snacks
+O0479,2026-01-28,1364.0,Chh. Sambhajinagar,Stationery
+O1150,2026-03-07,880.0,Satara,Stationery
+O0163,2026-01-09,435.0,Chh. Sambhajinagar,Stationery
+O1482,2026-03-24,734.0,Nagpur,Personal Care
+O0106,2026-01-06,890.0,Nagpur,Household
+O0213,2026-01-13,300.0,Pune,Snacks
+O1196,2026-03-10,603.0,Nagpur,Groceries
+O1203,2026-03-10,737.0,Pune,Stationery
+O0784,2026-02-11,272.0,Satara,Household
+O0420,2026-01-24,885.0,Solapur,Personal Care
+O0427,2026-01-24,907.0,Nagpur,Stationery
+O0637,2026-02-05,320.0,Pune,Stationery
+O0864,2026-02-17,1963.0,Mumbai,Stationery
+O1128,2026-03-06,752.0,Nashik,Household
+O0751,2026-02-10,1291.0,Pune,Groceries
+O1587,2026-03-28,442.0,Chh. Sambhajinagar,Household
+O0681,2026-02-07,312.0,Solapur,Household
+O0335,2026-01-20,1062.0,Pune,Stationery
+O0677,2026-02-06,526.0,Solapur,Household
+O0065,2026-01-03,244.0,Mumbai,Stationery
+O1042,2026-02-27,279.0,Mumbai,Stationery
+O1027,2026-02-27,826.0,Nashik,Household
+O1441,2026-03-23,532.0,Pune,Stationery
+O0192,2026-01-12,594.0,Mumbai,Household
+O1401,2026-03-19,571.0,Solapur,Snacks
+O0860,2026-02-17,1923.0,Solapur,Household
+O0759,2026-02-10,1188.0,Solapur,Personal Care
+O9011,2026-01-08,,Chh. Sambhajinagar,Personal Care
+O9101,,775.0,Nashik,Groceries
+O1084,2026-03-04,942.0,Solapur,Household
+O1542,2026-03-27,441.0,Nagpur,Household
+O0034,2026-01-02,420.0,Kolhapur,Groceries
+O0195,2026-01-12,120.0,Kolhapur,Stationery
+O0891,2026-02-19,450.0,Kolhapur,Household
+O0466,2026-01-28,181.0,Chh. Sambhajinagar,Groceries
+O0703,2026-02-07,948.0,Satara,Groceries
+O9014,2026-01-29,,Satara,Personal Care
+O0175,2026-01-12,837.0,Mumbai,Stationery
+O0773,2026-02-11,640.0,Pune,Snacks
+O1342,2026-03-17,849.0,Pune,Snacks
+O1567,2026-03-28,2521.0,Pune,Household
+O0093,2026-01-06,551.0,Kolhapur,Personal Care
+O0841,2026-02-16,295.0,Nashik,Stationery
+O1135,2026-03-06,597.0,Pune,Household
+O0949,2026-02-23,1295.0,Chh. Sambhajinagar,Personal Care
+O0548,2026-01-31,1218.0,Nashik,Stationery
+O1184,2026-03-09,521.0,Mumbai,Stationery
+O1289,2026-03-14,1831.0,Chh. Sambhajinagar,Personal Care
+O0450,2026-01-27,941.0,Chh. Sambhajinagar,Household
+O0779,2026-02-11,690.0,Satara,Household
+O0282,2026-01-17,504.0,Kolhapur,Stationery
+O1133,2026-03-06,1973.0,Kolhapur,Groceries
+O0931,2026-02-21,655.0,Satara,Personal Care
+O0837,2026-02-16,1397.0,Nashik,Stationery
+O0998,2026-02-25,2424.0,Kolhapur,Household
+O0332,2026-01-20,289.0,Nashik,Groceries
+O1083,2026-03-04,1020.0,Kolhapur,Groceries
+O0597,2026-02-03,120.0,Mumbai,Household
+O0602,2026-02-03,388.0,Solapur,Stationery
+O0887,2026-02-19,281.0,Solapur,Groceries
+O0200,2026-01-13,279.0,Mumbai,Personal Care
+O1306,2026-03-14,1113.0,Nashik,Stationery
+O0721,2026-02-09,932.0,Mumbai,Snacks
+O1220,2026-03-11,316.0,Solapur,Household
+O1543,2026-03-27,438.0,Nashik,Personal Care
+O1200,2026-03-10,614.0,Pune,Groceries
+O0730,2026-02-09,739.0,Chh. Sambhajinagar,Groceries
+O1119,2026-03-06,374.0,Kolhapur,Groceries
+O1205,2026-03-11,120.0,Kolhapur,Household
+O1560,2026-03-27,780.0,Kolhapur,Personal Care
+O0398,2026-01-23,2507.0,Mumbai,Groceries
+O0365,2026-01-21,695.0,Kolhapur,Household
+O0379,2026-01-22,353.0,Kolhapur,Stationery
+O0792,2026-02-12,225.0,Kolhapur,Household
+O0722,2026-02-09,182.0,Nagpur,Personal Care
+O0979,2026-02-24,332.0,Mumbai,Groceries
+O1363,2026-03-18,315.0,Satara,Household
+O0551,2026-01-31,1993.0,Nagpur,Stationery
+O1115,2026-03-06,2301.0,Pune,Snacks
+O0134,2026-01-08,1272.0,Mumbai,Stationery
+O0996,2026-02-25,1644.0,Nashik,Stationery
+O0165,2026-01-09,464.0,Kolhapur,Snacks
+O0041,2026-01-02,978.0,Nagpur,Personal Care
+O1572,2026-03-28,371.0,Solapur,Personal Care
+O0368,2026-01-21,558.0,Chh. Sambhajinagar,Personal Care
+O0139,2026-01-08,367.0,Nagpur,Household
+O0520,2026-01-30,488.0,Nagpur,Groceries
+O1389,2026-03-19,460.0,Pune,Groceries
+O1452,2026-03-23,518.0,Solapur,Personal Care
+O1428,2026-03-23,163.0,Satara,Groceries
+O1390,2026-03-19,366.0,Nagpur,Snacks
+O0933,2026-02-21,542.0,Kolhapur,Personal Care
+O0363,2026-01-21,515.0,Solapur,Stationery
+O0989,2026-02-24,1982.0,Satara,Personal Care
+O1607,2026-03-31,1151.0,Satara,Groceries
+O1340,2026-03-17,398.0,Chh. Sambhajinagar,Snacks
+O0819,2026-02-13,1481.0,Solapur,Personal Care
+O1265,2026-03-13,321.0,Pune,Stationery
+O1279,2026-03-13,511.0,Pune,Household
+O1221,2026-03-11,210.0,Chh. Sambhajinagar,Stationery
+O1224,2026-03-11,708.0,Mumbai,Stationery
+O0183,2026-01-12,739.0,Mumbai,Snacks
+O1312,2026-03-14,1223.0,Mumbai,Household
+O0509,2026-01-30,427.0,Mumbai,Snacks
+O1134,2026-03-06,306.0,Nagpur,Snacks
+O0631,2026-02-05,477.0,Nashik,Snacks
+O1456,2026-03-23,412.0,Nashik,Snacks
+O1474,2026-03-24,332.0,Mumbai,Stationery
+O0542,2026-01-31,395.0,Kolhapur,Stationery
+O0156,2026-01-09,755.0,Satara,Snacks
+O1404,2026-03-20,2701.0,Nashik,Personal Care
+O0604,2026-02-04,311.0,Nashik,Groceries
+O1163,2026-03-07,354.0,Pune,Groceries
+O0470,2026-01-28,769.0,Nashik,Snacks
+O1285,2026-03-13,437.0,Kolhapur,Personal Care
+O0005,2026-01-01,905.0,Satara,Personal Care
+O0558,2026-01-31,697.0,Nashik,Personal Care
+O0233,2026-01-15,552.0,Kolhapur,Household
+O1488,2026-03-24,454.0,Kolhapur,Personal Care
+O0582,2026-02-02,599.0,Pune,Snacks
+O1068,2026-02-28,2042.0,Pune,Stationery
+O0905,2026-02-19,527.0,Kolhapur,Personal Care
+O0569,2026-01-31,607.0,Mumbai,Groceries
+O0211,2026-01-13,1140.0,Mumbai,Groceries
+O1374,2026-03-18,465.0,Nagpur,Personal Care
+O1540,2026-03-27,1698.0,Nashik,Snacks
+O0893,2026-02-19,267.0,Chh. Sambhajinagar,Stationery
+O1524,2026-03-26,270.0,Satara,Groceries
+O0853,2026-02-17,925.0,Chh. Sambhajinagar,Stationery
+O0731,2026-02-09,567.0,Chh. Sambhajinagar,Stationery
+O0112,2026-01-07,320.0,Nagpur,Groceries
+O1344,2026-03-17,934.0,Mumbai,Household
+O1029,2026-02-27,574.0,Nagpur,Stationery
+O1253,2026-03-12,177.0,Solapur,Stationery
+O1177,2026-03-07,857.0,Mumbai,Stationery
+O0130,2026-01-08,479.0,Satara,Personal Care
+O0351,2026-01-20,439.0,Nagpur,Groceries
+O1500,2026-03-25,819.0,Pune,Stationery
+O1129,2026-03-06,959.0,Chh. Sambhajinagar,Snacks
+O0145,2026-01-08,958.0,Chh. Sambhajinagar,Groceries
+O1231,2026-03-11,1604.0,Chh. Sambhajinagar,Groceries
+O0929,2026-02-21,380.0,Solapur,Snacks
+O1484,2026-03-24,516.0,Solapur,Stationery
+O0500,2026-01-29,462.0,Pune,Personal Care
+O0293,2026-01-17,396.0,Satara,Groceries
+O0154,2026-01-09,1106.0,Nagpur,Household
+O0661,2026-02-06,990.0,Pune,Stationery
+O0324,2026-01-20,464.0,Satara,Household
+O1429,2026-03-23,228.0,Mumbai,Snacks
+O1096,2026-03-05,325.0,Nagpur,Personal Care
+O1223,2026-03-11,503.0,Nashik,Personal Care
+O0344,2026-01-20,552.0,Nashik,Household
+O0738,2026-02-10,952.0,Nashik,Stationery
+O0105,2026-01-06,479.0,Mumbai,Personal Care
+O0752,2026-02-10,1945.0,Nashik,Personal Care
+O1321,2026-03-16,276.0,Chh. Sambhajinagar,Snacks
+O1574,2026-03-28,626.0,Pune,Personal Care
+O0107,2026-01-07,177.0,Nagpur,Personal Care
+O0839,2026-02-16,483.0,Pune,Stationery
+O0443,2026-01-24,762.0,Nagpur,Personal Care
+O0923,2026-02-21,353.0,Pune,Groceries
+O1350,2026-03-17,1508.0,Pune,Household
+O1143,2026-03-06,277.0,Kolhapur,Household
+O0733,2026-02-09,1300.0,Nagpur,Personal Care
+O0378,2026-01-22,406.0,Solapur,Groceries
+O1303,2026-03-14,435.0,Mumbai,Stationery
+O1050,2026-02-28,891.0,Kolhapur,Groceries
+O1451,2026-03-23,261.0,Nagpur,Groceries
+O1554,2026-03-27,1029.0,Nashik,Personal Care
+O0151,2026-01-09,285.0,Mumbai,Household
+O1181,2026-03-09,1381.0,Pune,Stationery
+O0472,2026-01-28,217.0,Kolhapur,Groceries
+O1011,2026-02-25,934.0,Kolhapur,Groceries
+O1376,2026-03-18,377.0,Nagpur,Household
+O1191,2026-03-09,229.0,Solapur,Stationery
+O0918,2026-02-20,1295.0,Satara,Household
+O0827,2026-02-13,1069.0,Solapur,Personal Care
+O0448,2026-01-27,626.0,Chh. Sambhajinagar,Groceries
+O0737,2026-02-10,1817.0,Nagpur,Stationery
+O1562,2026-03-27,667.0,Kolhapur,Groceries
+O0329,2026-01-20,674.0,Mumbai,Stationery
+O0458,2026-01-27,605.0,Kolhapur,Personal Care
+O0540,2026-01-31,1051.0,Solapur,Stationery
+O0191,2026-01-12,1696.0,Kolhapur,Groceries
+O0961,2026-02-23,401.0,Nagpur,Groceries
+O0889,2026-02-19,1555.0,Satara,Snacks
+O1618,2026-03-31,534.0,Kolhapur,Household
+O1505,2026-03-25,517.0,Pune,Snacks
+O0318,2026-01-19,327.0,Pune,Snacks
+O0236,2026-01-15,572.0,Mumbai,Snacks
+O1551,2026-03-27,621.0,Nashik,Groceries
+O1378,2026-03-18,1315.0,Solapur,Groceries
+O0234,2026-01-15,1251.0,Nashik,Household
+O1387,2026-03-19,760.0,Nagpur,Groceries
+O1213,2026-03-11,326.0,Satara,Snacks
+O0375,2026-01-22,660.0,Mumbai,Groceries
+O0033,2026-01-02,593.0,Nashik,Household
+O0621,2026-02-04,530.0,Nagpur,Stationery
+O1276,2026-03-13,729.0,Solapur,Groceries
+O1172,2026-03-07,267.0,Mumbai,Household
+O0906,2026-02-19,2264.0,Nashik,Personal Care
+O0038,2026-01-02,496.0,Chh. Sambhajinagar,Groceries
+O0802,2026-02-12,1803.0,Mumbai,Snacks
+O1424,2026-03-20,1108.0,Nagpur,Personal Care
+O0762,2026-02-11,494.0,Solapur,Snacks
+O0315,2026-01-19,575.0,Chh. Sambhajinagar,Snacks
+O0397,2026-01-23,2551.0,Nashik,Groceries
+O0581,2026-02-02,1025.0,Chh. Sambhajinagar,Groceries
+O1170,2026-03-07,120.0,Pune,Stationery
+O0322,2026-01-20,1090.0,Pune,Household
+O1495,2026-03-25,522.0,Solapur,Snacks
+O0429,2026-01-24,402.0,Pune,Stationery
+O0711,2026-02-07,611.0,Kolhapur,Snacks
+O0783,2026-02-11,382.0,Mumbai,Stationery
+O0196,2026-01-12,887.0,Nagpur,Stationery
+O1266,2026-03-13,1208.0,Kolhapur,Stationery
+O1556,2026-03-27,2111.0,Kolhapur,Stationery
+O9104,,472.0,Nagpur,Personal Care
+O0890,2026-02-19,947.0,Nagpur,Household
+O0067,2026-01-03,1543.0,Solapur,Groceries
+O0475,2026-01-28,213.0,Solapur,Stationery
+O0054,2026-01-03,1117.0,Nashik,Snacks
+O1017,2026-02-26,2741.0,Mumbai,Household
+O1590,2026-03-28,1436.0,Pune,Groceries
+O0094,2026-01-06,933.0,Kolhapur,Personal Care
+O1599,2026-03-30,406.0,Chh. Sambhajinagar,Stationery
+O0418,2026-01-24,1718.0,Solapur,Stationery
+O0563,2026-01-31,243.0,Nashik,Household
+O0228,2026-01-14,299.0,Nagpur,Personal Care
+O0900,2026-02-19,807.0,Nashik,Stationery
+O0075,2026-01-05,1733.0,Nashik,Stationery
+O0728,2026-02-09,290.0,Kolhapur,Snacks
+O1035,2026-02-27,581.0,Nashik,Stationery
+O1267,2026-03-13,759.0,Solapur,Personal Care
+O1022,2026-02-26,420.0,Nagpur,Stationery
+O1226,2026-03-11,910.0,Chh. Sambhajinagar,Personal Care
+O0408,2026-01-23,1083.0,Solapur,Snacks
+O1237,2026-03-11,830.0,Nashik,Stationery
+O0374,2026-01-21,226.0,Pune,Snacks
+O1423,2026-03-20,254.0,Chh. Sambhajinagar,Stationery
+O1577,2026-03-28,511.0,Satara,Personal Care
+O0758,2026-02-10,1087.0,Pune,Household
+O0720,2026-02-09,696.0,Satara,Stationery
+O0655,2026-02-06,567.0,Mumbai,Groceries
+O0426,2026-01-24,1292.0,Pune,Personal Care
+O0638,2026-02-05,1517.0,Kolhapur,Groceries
+O0700,2026-02-07,1983.0,Mumbai,Personal Care
+O0376,2026-01-22,920.0,Pune,Household
+O0310,2026-01-19,456.0,Nagpur,Personal Care
+O0446,2026-01-27,140.0,Kolhapur,Stationery
+O0291,2026-01-17,837.0,Kolhapur,Personal Care
+O1480,2026-03-24,305.0,Solapur,Stationery
+O1368,2026-03-18,185.0,Solapur,Snacks
+O1250,2026-03-12,120.0,Nashik,Household
+O1262,2026-03-13,197.0,Chh. Sambhajinagar,Household
+O0435,2026-01-24,587.0,Solapur,Personal Care
+O0349,2026-01-20,557.0,Pune,Personal Care
+O0882,2026-02-18,2983.0,Mumbai,Groceries
+O0122,2026-01-07,503.0,Nashik,Groceries
+O1525,2026-03-26,716.0,Nashik,Snacks
+O0382,2026-01-22,785.0,Nashik,Stationery
+O0926,2026-02-21,395.0,Nashik,Groceries
+O0799,2026-02-12,1305.0,Satara,Household
+O0083,2026-01-05,810.0,Kolhapur,Household
+O0977,2026-02-24,527.0,Nagpur,Snacks
+O1031,2026-02-27,619.0,Satara,Snacks
+O0812,2026-02-13,2600.0,Nashik,Household
+O0372,2026-01-21,923.0,Pune,Personal Care
+O0536,2026-01-31,2434.0,Solapur,Stationery
+O1236,2026-03-11,873.0,Satara,Snacks
+O9103,,249.0,Chh. Sambhajinagar,Stationery
+O0663,2026-02-06,808.0,Satara,Personal Care
+O1313,2026-03-14,221.0,Nashik,Stationery
+O1364,2026-03-18,414.0,Chh. Sambhajinagar,Household
+O0633,2026-02-05,218.0,Nagpur,Groceries
+O1251,2026-03-12,1327.0,Mumbai,Snacks
+O1339,2026-03-16,422.0,Chh. Sambhajinagar,Groceries
+O0220,2026-01-14,844.0,Solapur,Groceries
+O0190,2026-01-12,263.0,Pune,Personal Care
+O1060,2026-02-28,371.0,Solapur,Stationery
+O0777,2026-02-11,259.0,Mumbai,Snacks
+O1432,2026-03-23,1097.0,Satara,Snacks
+O1357,2026-03-17,428.0,Solapur,Groceries
+O0208,2026-01-13,271.0,Nashik,Groceries
+O0047,2026-01-02,222.0,Kolhapur,Groceries
+O1207,2026-03-11,522.0,Solapur,Stationery
+O0058,2026-01-03,574.0,Chh. Sambhajinagar,Stationery
+O0665,2026-02-06,1319.0,Nagpur,Personal Care
+O0232,2026-01-15,1092.0,Solapur,Household
+O1617,2026-03-31,399.0,Chh. Sambhajinagar,Household
+O0348,2026-01-20,429.0,Satara,Stationery
+O0497,2026-01-29,927.0,Kolhapur,Snacks
+O0549,2026-01-31,376.0,Solapur,Groceries
+O1345,2026-03-17,279.0,Nagpur,Groceries
+O0952,2026-02-23,2273.0,Satara,Stationery
+O0817,2026-02-13,896.0,Nashik,Household
+O0503,2026-01-29,304.0,Nashik,Groceries
+O0225,2026-01-14,1599.0,Kolhapur,Household
+O1001,2026-02-25,349.0,Solapur,Household
+O0702,2026-02-07,819.0,Satara,Groceries
+O0150,2026-01-09,286.0,Nashik,Groceries
+O9204,2026-03-06,0.0,Satara,Snacks
+O1182,2026-03-09,1404.0,Mumbai,Snacks
+O0739,2026-02-10,1016.0,Kolhapur,Groceries
+O1622,2026-03-31,392.0,Satara,Snacks
+O0660,2026-02-06,421.0,Pune,Snacks
+O1559,2026-03-27,945.0,Nagpur,Personal Care
+O0797,2026-02-12,364.0,Kolhapur,Groceries
+O0050,2026-01-02,546.0,Solapur,Groceries
+O0823,2026-02-13,505.0,Pune,Snacks
+O0198,2026-01-13,2107.0,Kolhapur,Snacks
+O0694,2026-02-07,996.0,Satara,Personal Care
+O1512,2026-03-25,514.0,Satara,Household
+O0360,2026-01-21,552.0,Chh. Sambhajinagar,Groceries
+O1361,2026-03-17,1353.0,Satara,Stationery
+O1164,2026-03-07,702.0,Nagpur,Household
+O1606,2026-03-30,772.0,Mumbai,Groceries
+O1288,2026-03-14,445.0,Kolhapur,Stationery
+O1074,2026-02-28,909.0,Mumbai,Personal Care
+O0736,2026-02-10,969.0,Mumbai,Stationery
+O1222,2026-03-11,267.0,Nashik,Groceries
+O1038,2026-02-27,587.0,Mumbai,Personal Care
+O0815,2026-02-13,350.0,Nagpur,Personal Care
+O0384,2026-01-22,1401.0,Nashik,Stationery
+O0679,2026-02-07,205.0,Chh. Sambhajinagar,Personal Care
+O0922,2026-02-20,2194.0,Nashik,Personal Care
+O1121,2026-03-06,1221.0,Mumbai,Household
+O0499,2026-01-29,1014.0,Mumbai,Stationery
+O0654,2026-02-06,275.0,Kolhapur,Household
+O0219,2026-01-14,340.0,Kolhapur,Household
+O0286,2026-01-17,1843.0,Mumbai,Stationery
+O1333,2026-03-16,533.0,Chh. Sambhajinagar,Stationery
+O1563,2026-03-27,226.0,Pune,Snacks
+O1263,2026-03-13,475.0,Pune,Snacks
+O1442,2026-03-23,396.0,Satara,Personal Care
+O1467,2026-03-24,633.0,Pune,Snacks
+O0668,2026-02-06,704.0,Chh. Sambhajinagar,Groceries
+O0612,2026-02-04,707.0,Solapur,Snacks
+O1301,2026-03-14,1184.0,Kolhapur,Snacks
+O0844,2026-02-16,539.0,Pune,Stationery
+O0518,2026-01-30,1056.0,Kolhapur,Stationery
+O0618,2026-02-04,351.0,Kolhapur,Personal Care
+O0671,2026-02-06,530.0,Chh. Sambhajinagar,Personal Care
+O1621,2026-03-31,943.0,Solapur,Stationery
+O0125,2026-01-08,297.0,Nashik,Groceries
+O1375,2026-03-18,715.0,Nashik,Groceries
+O0562,2026-01-31,745.0,Satara,Stationery
+O0168,2026-01-09,317.0,Kolhapur,Personal Care
+O0574,2026-02-02,580.0,Pune,Stationery
+O0284,2026-01-17,237.0,Nagpur,Snacks
+O0672,2026-02-06,864.0,Solapur,Household
+O0114,2026-01-07,696.0,Mumbai,Snacks
+O0155,2026-01-09,1892.0,Solapur,Snacks
+O1051,2026-02-28,1839.0,Nashik,Personal Care
+O1125,2026-03-06,187.0,Mumbai,Groceries
+O0866,2026-02-17,577.0,Chh. Sambhajinagar,Groceries
+O0915,2026-02-20,354.0,Kolhapur,Stationery
+O0396,2026-01-23,211.0,Chh. Sambhajinagar,Household
+O0189,2026-01-12,473.0,Pune,Snacks
+O0584,2026-02-02,701.0,Solapur,Stationery
+O0095,2026-01-06,384.0,Kolhapur,Personal Care
+O1369,2026-03-18,1194.0,Kolhapur,Groceries
+O1139,2026-03-06,636.0,Kolhapur,Stationery
+O0947,2026-02-21,1053.0,Nagpur,Stationery
+O1217,2026-03-11,523.0,Satara,Stationery
+O1000,2026-02-25,474.0,Mumbai,Personal Care
+O9000,2026-03-14,,Mumbai,Personal Care
+O1046,2026-02-27,971.0,Chh. Sambhajinagar,Stationery
+O0339,2026-01-20,473.0,Satara,Stationery
+O0468,2026-01-28,494.0,Nashik,Household
+O0640,2026-02-05,813.0,Kolhapur,Stationery
+O0464,2026-01-27,828.0,Nashik,Household
+O1407,2026-03-20,409.0,Kolhapur,Household
+O1534,2026-03-26,217.0,Chh. Sambhajinagar,Household
+O0245,2026-01-15,188.0,Pune,Snacks
+O0275,2026-01-16,287.0,Nashik,Stationery
+O1576,2026-03-28,672.0,Pune,Personal Care
+O0347,2026-01-20,901.0,Solapur,Personal Care
+O1327,2026-03-16,510.0,Nashik,Stationery
+O1386,2026-03-19,2773.0,Pune,Household
+O0772,2026-02-11,698.0,Solapur,Household
+O0553,2026-01-31,400.0,Kolhapur,Groceries
+O0056,2026-01-03,1468.0,Chh. Sambhajinagar,Household
+O1130,2026-03-06,651.0,Nashik,Household
+O0717,2026-02-09,447.0,Nashik,Stationery
+O0287,2026-01-17,249.0,Mumbai,Groceries
+O1419,2026-03-20,958.0,Solapur,Snacks
+O0552,2026-01-31,500.0,Pune,Personal Care
+O1069,2026-02-28,955.0,Mumbai,Snacks
+O0277,2026-01-16,2272.0,Mumbai,Groceries
+O0386,2026-01-22,1104.0,Kolhapur,Stationery
+O0212,2026-01-13,1340.0,Satara,Household
+O0081,2026-01-05,465.0,Mumbai,Groceries
+O1436,2026-03-23,623.0,Solapur,Snacks
+O1108,2026-03-05,1353.0,Satara,Stationery
+O1238,2026-03-12,366.0,Satara,Household
+O0258,2026-01-16,176.0,Kolhapur,Stationery
+O0177,2026-01-12,755.0,Nagpur,Snacks
+O1470,2026-03-24,860.0,Mumbai,Personal Care
+O1075,2026-02-28,709.0,Satara,Stationery
+O0825,2026-02-13,624.0,Solapur,Snacks
+O0325,2026-01-20,1419.0,Pune,Groceries
+O0862,2026-02-17,1286.0,Solapur,Groceries
+O1510,2026-03-25,776.0,Pune,Personal Care
+O1388,2026-03-19,3081.0,Nashik,Stationery
+O0867,2026-02-17,1856.0,Pune,Stationery
+O0485,2026-01-29,534.0,Pune,Snacks
+O0527,2026-01-30,1012.0,Satara,Groceries
+O0486,2026-01-29,491.0,Pune,Personal Care
+O0991,2026-02-25,539.0,Satara,Stationery
+O0334,2026-01-20,343.0,Nashik,Snacks
+O0003,2026-01-01,343.0,Solapur,Groceries
+O1198,2026-03-10,618.0,Nagpur,Stationery
+O0136,2026-01-08,544.0,Chh. Sambhajinagar,Stationery
+O1059,2026-02-28,556.0,Nagpur,Groceries
+O1422,2026-03-20,1724.0,Mumbai,Personal Care
+O0342,2026-01-20,4093.0,Mumbai,Snacks
+O0146,2026-01-08,618.0,Solapur,Groceries
+O1478,2026-03-24,722.0,Nagpur,Household
+O0586,2026-02-03,1040.0,Satara,Stationery
+O0252,2026-01-15,403.0,Mumbai,Personal Care
+O9302,2026-02-26,2741.0,,Household
+O1283,2026-03-13,1413.0,Nashik,Personal Care
+O1044,2026-02-27,647.0,Solapur,Household
+O0625,2026-02-04,714.0,Kolhapur,Personal Care
+O0828,2026-02-13,968.0,Nashik,Household
+O0207,2026-01-13,565.0,Solapur,Household
+O1235,2026-03-11,355.0,Nagpur,Household
+O9304,2026-01-21,1617.0,,Snacks
+O0201,2026-01-13,717.0,Nashik,Personal Care
+O1588,2026-03-28,837.0,Solapur,Household
+O1171,2026-03-07,230.0,Nashik,Household
+O0140,2026-01-08,592.0,Solapur,Personal Care
+O1078,2026-03-04,1501.0,Pune,Household
+O0863,2026-02-17,861.0,Kolhapur,Personal Care
+O0878,2026-02-18,1151.0,Nagpur,Personal Care
+O0928,2026-02-21,1049.0,Satara,Stationery
+O0268,2026-01-16,1339.0,Mumbai,Personal Care
+O1508,2026-03-25,360.0,Mumbai,Stationery
+O0938,2026-02-21,545.0,Solapur,Stationery
+O0271,2026-01-16,143.0,Kolhapur,Groceries
+O1002,2026-02-25,1521.0,Chh. Sambhajinagar,Groceries
+O0627,2026-02-05,132.0,Pune,Personal Care
+O0048,2026-01-02,498.0,Kolhapur,Stationery
+O1093,2026-03-04,644.0,Satara,Groceries
+O1579,2026-03-28,523.0,Mumbai,Personal Care
+O0513,2026-01-30,253.0,Nagpur,Snacks
+O0411,2026-01-23,1054.0,Nashik,Stationery
+O1370,2026-03-18,411.0,Nashik,Groceries
+O1604,2026-03-30,433.0,Nashik,Personal Care
+O0068,2026-01-03,755.0,Satara,Household
+O1219,2026-03-11,865.0,Mumbai,Household
+O0628,2026-02-05,574.0,Solapur,Groceries
+O0771,2026-02-11,2331.0,Solapur,Snacks
+O0108,2026-01-07,811.0,Mumbai,Snacks
+O1323,2026-03-16,398.0,Satara,Personal Care
+O1264,2026-03-13,280.0,Satara,Personal Care
+O0718,2026-02-09,534.0,Satara,Personal Care
+O0727,2026-02-09,1355.0,Mumbai,Household
+O1496,2026-03-25,515.0,Solapur,Groceries
+O0077,2026-01-05,864.0,Pune,Personal Care
+O0185,2026-01-12,418.0,Solapur,Groceries
+O0249,2026-01-15,120.0,Pune,Stationery
+O0675,2026-02-06,339.0,Chh. Sambhajinagar,Household
+O0658,2026-02-06,246.0,Satara,Snacks
+O9001,2026-01-02,,Nagpur,Personal Care
+O1594,2026-03-30,428.0,Satara,Household
+O0811,2026-02-13,525.0,Chh. Sambhajinagar,Snacks
+O1498,2026-03-25,128.0,Chh. Sambhajinagar,Household
+O0240,2026-01-15,1448.0,Solapur,Groceries
+O0027,2026-01-02,359.0,Pune,Groceries
+O1391,2026-03-19,915.0,Kolhapur,Groceries
+O1174,2026-03-07,520.0,Solapur,Snacks
+O9205,2026-03-10,-75.0,Nashik,Snacks
+O1394,2026-03-19,1589.0,Solapur,Stationery
+O0840,2026-02-16,531.0,Kolhapur,Personal Care
+O0575,2026-02-02,280.0,Kolhapur,Household
+O0066,2026-01-03,143.0,Mumbai,Snacks
+O0346,2026-01-20,560.0,Kolhapur,Stationery
+O1461,2026-03-24,351.0,Nashik,Groceries
+O0910,2026-02-19,163.0,Satara,Snacks
+O0742,2026-02-10,812.0,Chh. Sambhajinagar,Groceries
+O0333,2026-01-20,697.0,Nashik,Personal Care
+O1415,2026-03-20,627.0,Nagpur,Personal Care
+O0259,2026-01-16,1632.0,Pune,Snacks
+O0954,2026-02-23,495.0,Satara,Snacks
+O0924,2026-02-21,809.0,Mumbai,Groceries
+O1600,2026-03-30,941.0,Pune,Household
+O0158,2026-01-09,972.0,Pune,Groceries
+O0352,2026-01-20,370.0,Pune,Snacks
+O0311,2026-01-19,359.0,Solapur,Groceries
+O1016,2026-02-26,1514.0,Pune,Groceries
+O0714,2026-02-09,587.0,Pune,Household
+O0246,2026-01-15,915.0,Solapur,Stationery
+O0123,2026-01-07,1160.0,Kolhapur,Stationery
+O1449,2026-03-23,169.0,Satara,Personal Care
+O1438,2026-03-23,320.0,Kolhapur,Groceries
+O0533,2026-01-30,556.0,Kolhapur,Groceries
+O1609,2026-03-31,268.0,Nagpur,Household
+O0449,2026-01-27,508.0,Solapur,Groceries
+O1506,2026-03-25,763.0,Nashik,Stationery
+O0422,2026-01-24,631.0,Satara,Personal Care
+O1569,2026-03-28,880.0,Solapur,Personal Care
+O1179,2026-03-09,437.0,Kolhapur,Groceries
+O1287,2026-03-14,187.0,Satara,Stationery
+O1379,2026-03-18,257.0,Pune,Personal Care
+O0087,2026-01-05,611.0,Pune,Household
+O0912,2026-02-19,219.0,Chh. Sambhajinagar,Household
+O0734,2026-02-09,491.0,Pune,Groceries
+O0492,2026-01-29,267.0,Pune,Snacks
+O1240,2026-03-12,633.0,Nashik,Groceries
+O1302,2026-03-14,211.0,Chh. Sambhajinagar,Stationery
+O1232,2026-03-11,376.0,Nashik,Stationery
+O1469,2026-03-24,423.0,Satara,Stationery
+O0353,2026-01-20,321.0,Pune,Stationery
+O1277,2026-03-13,205.0,Chh. Sambhajinagar,Personal Care
+O0115,2026-01-07,715.0,Solapur,Household
+O1492,2026-03-25,462.0,Nagpur,Snacks
+O0272,2026-01-16,469.0,Satara,Personal Care
+O1292,2026-03-14,629.0,Satara,Snacks
+O0317,2026-01-19,4500.0,Satara,Stationery
+O0519,2026-01-30,775.0,Kolhapur,Groceries
+O0885,2026-02-19,259.0,Chh. Sambhajinagar,Stationery
+O1261,2026-03-13,416.0,Nagpur,Household
+O1298,2026-03-14,1418.0,Chh. Sambhajinagar,Personal Care
+O0508,2026-01-30,729.0,Chh. Sambhajinagar,Stationery
+O0131,2026-01-08,609.0,Pune,Household
+O0071,2026-01-03,385.0,Mumbai,Personal Care
+O1151,2026-03-07,216.0,Nagpur,Groceries
+O0121,2026-01-07,276.0,Kolhapur,Stationery
+O1518,2026-03-26,581.0,Solapur,Personal Care
+O0523,2026-01-30,353.0,Nagpur,Household
+O0834,2026-02-13,471.0,Satara,Groceries
+O1491,2026-03-25,582.0,Chh. Sambhajinagar,Stationery
+O1468,2026-03-24,480.0,Chh. Sambhajinagar,Personal Care
+O1513,2026-03-25,1296.0,Nagpur,Snacks
+O0036,2026-01-02,546.0,Nagpur,Stationery
+O0043,2026-01-02,854.0,Nagpur,Groceries
+O1158,2026-03-07,3606.0,Kolhapur,Household
+O0944,2026-02-21,319.0,Nagpur,Personal Care
+O0686,2026-02-07,603.0,Mumbai,Personal Care
+O0843,2026-02-16,4251.0,Solapur,Stationery
+O0012,2026-01-01,542.0,Satara,Household
+O0846,2026-02-16,390.0,Nagpur,Personal Care
+O1614,2026-03-31,523.0,Pune,Stationery
+O1218,2026-03-11,1044.0,Chh. Sambhajinagar,Household
+O0651,2026-02-06,756.0,Kolhapur,Household
+O1150,2026-03-07,880.0,Satara,Stationery
+O1141,2026-03-06,727.0,Kolhapur,Snacks
+O0457,2026-01-27,559.0,Satara,Snacks
+O0276,2026-01-16,456.0,Pune,Groceries
+O0206,2026-01-13,913.0,Mumbai,Snacks
+O0085,2026-01-05,497.0,Mumbai,Snacks
+O0531,2026-01-30,614.0,Kolhapur,Snacks
+O0778,2026-02-11,822.0,Pune,Stationery
+O1149,2026-03-06,418.0,Satara,Snacks
+O0421,2026-01-24,995.0,Satara,Household
+O0480,2026-01-28,279.0,Nagpur,Snacks
+O0223,2026-01-14,867.0,Chh. Sambhajinagar,Household
+O1526,2026-03-26,1403.0,Solapur,Snacks
+O1352,2026-03-17,325.0,Kolhapur,Household
+O1431,2026-03-23,555.0,Solapur,Personal Care
+O0026,2026-01-01,1630.0,Nagpur,Groceries
+O1053,2026-02-28,957.0,Nashik,Snacks
+O1291,2026-03-14,374.0,Nashik,Household
+O0850,2026-02-16,557.0,Satara,Household
+O1623,2026-03-31,835.0,Pune,Snacks
+O0974,2026-02-24,166.0,Kolhapur,Household
+O1234,2026-03-11,1127.0,Pune,Personal Care
+O9013,2026-02-26,,Pune,Groceries
+O1013,2026-02-26,1170.0,Pune,Household
+O0957,2026-02-23,609.0,Chh. Sambhajinagar,Household
+O1281,2026-03-13,333.0,Pune,Household
+O0965,2026-02-23,1432.0,Nashik,Snacks
+O1445,2026-03-23,1212.0,Chh. Sambhajinagar,Snacks
+O0370,2026-01-21,431.0,Satara,Personal Care
+O0999,2026-02-25,776.0,Kolhapur,Snacks
+O0224,2026-01-14,120.0,Satara,Household
+O0620,2026-02-04,379.0,Mumbai,Personal Care
+O1148,2026-03-06,908.0,Pune,Groceries
+O1385,2026-03-19,1913.0,Nagpur,Snacks
+O0230,2026-01-15,1249.0,Chh. Sambhajinagar,Stationery
+O0147,2026-01-09,1098.0,Mumbai,Snacks
+O0319,2026-01-19,251.0,Solapur,Personal Care
+O1460,2026-03-24,339.0,Satara,Groceries
+O0215,2026-01-13,259.0,Chh. Sambhajinagar,Personal Care
+O0796,2026-02-12,258.0,Nagpur,Groceries
+O0634,2026-02-05,533.0,Pune,Snacks
+O0157,2026-01-09,748.0,Nashik,Snacks
+O1033,2026-02-27,699.0,Nagpur,Groceries
+O0849,2026-02-16,550.0,Nashik,Household
+O0392,2026-01-22,306.0,Nashik,Personal Care
+O1087,2026-03-04,548.0,Satara,Snacks
+O1613,2026-03-31,749.0,Nashik,Personal Care
+O0936,2026-02-21,1876.0,Nashik,Snacks
+O0690,2026-02-07,353.0,Chh. Sambhajinagar,Personal Care
+O0953,2026-02-23,176.0,Pune,Snacks
+O0987,2026-02-24,204.0,Nagpur,Stationery
+O1257,2026-03-13,155.0,Nashik,Household
+O0657,2026-02-06,804.0,Kolhapur,Snacks
+O1349,2026-03-17,555.0,Satara,Household
+O1410,2026-03-20,241.0,Mumbai,Stationery
+O9005,2026-01-20,,Mumbai,Snacks
+O0781,2026-02-11,752.0,Kolhapur,Stationery
+O1245,2026-03-12,265.0,Mumbai,Household
+O0692,2026-02-07,647.0,Mumbai,Snacks
+O1136,2026-03-06,1164.0,Kolhapur,Snacks
+O0583,2026-02-02,280.0,Pune,Groceries
+O1206,2026-03-11,1882.0,Pune,Stationery
+O1523,2026-03-26,2582.0,Nashik,Stationery
+O0356,2026-01-20,1342.0,Solapur,Stationery
+O1280,2026-03-13,691.0,Kolhapur,Snacks
+O0153,2026-01-09,1219.0,Pune,Personal Care
+O9107,,1981.0,Mumbai,Personal Care
+O0451,2026-01-27,1329.0,Satara,Stationery
+O0454,2026-01-27,749.0,Nagpur,Snacks
+O0180,2026-01-12,931.0,Chh. Sambhajinagar,Personal Care
+O0629,2026-02-05,798.0,Pune,Snacks
+O1447,2026-03-23,841.0,Kolhapur,Snacks
+O0532,2026-01-30,291.0,Mumbai,Household
+O0913,2026-02-19,939.0,Satara,Personal Care
+O1550,2026-03-27,650.0,Mumbai,Household
+O0126,2026-01-08,341.0,Chh. Sambhajinagar,Personal Care
+O1608,2026-03-31,932.0,Satara,Groceries
+O0858,2026-02-17,821.0,Kolhapur,Stationery
+O0538,2026-01-31,674.0,Pune,Groceries
+O0340,2026-01-20,751.0,Nashik,Groceries
+O0539,2026-01-31,1010.0,Nashik,Groceries
+O1530,2026-03-26,313.0,Pune,Stationery
+O1473,2026-03-24,574.0,Kolhapur,Groceries
+O1330,2026-03-16,624.0,Kolhapur,Personal Care
+O0124,2026-01-08,1422.0,Satara,Personal Care
+O0956,2026-02-23,613.0,Solapur,Personal Care
+O0159,2026-01-09,642.0,Nashik,Groceries
+O1211,2026-03-11,1111.0,Mumbai,Personal Care
+O0239,2026-01-15,523.0,Solapur,Snacks
+O1434,2026-03-23,212.0,Pune,Personal Care
+O0059,2026-01-03,325.0,Kolhapur,Household
+O0267,2026-01-16,419.0,Kolhapur,Snacks
+O0899,2026-02-19,412.0,Kolhapur,Stationery
+O0809,2026-02-13,571.0,Chh. Sambhajinagar,Personal Care
+O0045,2026-01-02,469.0,Pune,Stationery
+O1615,2026-03-31,460.0,Kolhapur,Snacks
+O0031,2026-01-02,959.0,Chh. Sambhajinagar,Groceries
+O0555,2026-01-31,264.0,Nagpur,Personal Care
+O0307,2026-01-19,425.0,Solapur,Household
+O1278,2026-03-13,966.0,Nashik,Snacks
+O0855,2026-02-17,708.0,Solapur,Household
+O0904,2026-02-19,480.0,Solapur,Stationery
+O0409,2026-01-23,269.0,Chh. Sambhajinagar,Personal Care
+O0514,2026-01-30,835.0,Pune,Snacks
+O0483,2026-01-28,433.0,Satara,Stationery
+O1539,2026-03-27,555.0,Mumbai,Stationery
+O1159,2026-03-07,345.0,Solapur,Groceries
+O0113,2026-01-07,229.0,Nashik,Snacks
+O1180,2026-03-09,1522.0,Nagpur,Groceries
+O1104,2026-03-05,530.0,Pune,Personal Care
+O0901,2026-02-19,1031.0,Solapur,Snacks
+O1190,2026-03-09,509.0,Satara,Household
+O0338,2026-01-20,2124.0,Satara,Groceries
+O0387,2026-01-22,165.0,Chh. Sambhajinagar,Household
+O0088,2026-01-05,1058.0,Kolhapur,Snacks
+O0020,2026-01-01,686.0,Nashik,Groceries
+O1624,2026-03-31,353.0,Pune,Stationery
+O0174,2026-01-09,479.0,Pune,Snacks
+O1435,2026-03-23,860.0,Satara,Household
+O9207,2026-01-14,-40.0,Satara,Household
+O0725,2026-02-09,120.0,Satara,Household
+O0641,2026-02-05,248.0,Nashik,Snacks
+O1384,2026-03-19,488.0,Pune,Personal Care
+O0178,2026-01-12,280.0,Pune,Stationery
+O0193,2026-01-12,744.0,Nagpur,Snacks
+O0414,2026-01-24,881.0,Chh. Sambhajinagar,Stationery
+O9301,2026-03-06,136.0,,Household
+O0932,2026-02-21,689.0,Nagpur,Personal Care
+O0785,2026-02-11,526.0,Satara,Groceries
+O0969,2026-02-24,1147.0,Solapur,Personal Care
+O0791,2026-02-12,1675.0,Nashik,Personal Care
+O0981,2026-02-24,465.0,Kolhapur,Groceries
+O0607,2026-02-04,222.0,Pune,Stationery
+O0534,2026-01-31,1280.0,Pune,Stationery
+O0943,2026-02-21,285.0,Nagpur,Snacks
+O0407,2026-01-23,808.0,Kolhapur,Household
+O0786,2026-02-11,1011.0,Pune,Personal Care
+O1585,2026-03-28,285.0,Nagpur,Personal Care
+O0801,2026-02-12,348.0,Mumbai,Groceries
+O1212,2026-03-11,389.0,Mumbai,Personal Care
+O1475,2026-03-24,690.0,Pune,Groceries
+O1057,2026-02-28,331.0,Solapur,Household
+O1018,2026-02-26,388.0,Satara,Personal Care
+O0137,2026-01-08,1363.0,Satara,Stationery
+O0624,2026-02-04,705.0,Kolhapur,Personal Care
+O1243,2026-03-12,526.0,Pune,Stationery
+O0695,2026-02-07,548.0,Pune,Stationery
+O0688,2026-02-07,429.0,Pune,Household
+O1536,2026-03-26,460.0,Mumbai,Personal Care
+O0078,2026-01-05,557.0,Mumbai,Snacks
+O1310,2026-03-14,307.0,Nagpur,Stationery
+O1566,2026-03-28,1416.0,Chh. Sambhajinagar,Snacks
+O1490,2026-03-25,1258.0,Mumbai,Snacks
+O0962,2026-02-23,425.0,Kolhapur,Snacks
+O0667,2026-02-06,341.0,Satara,Snacks
+O1605,2026-03-30,801.0,Nashik,Snacks
+O1295,2026-03-14,350.0,Satara,Household
+O1131,2026-03-06,328.0,Pune,Stationery
+O0350,2026-01-20,1033.0,Solapur,Household
+O1282,2026-03-13,849.0,Satara,Household
+O0489,2026-01-29,1480.0,Satara,Personal Care
+O0684,2026-02-07,453.0,Satara,Household
+O1169,2026-03-07,1111.0,Kolhapur,Household
+O0807,2026-02-13,860.0,Satara,Snacks
+O0993,2026-02-25,366.0,Solapur,Snacks
+O0600,2026-02-03,1002.0,Kolhapur,Personal Care
+O1341,2026-03-17,590.0,Satara,Stationery
+O1088,2026-03-04,373.0,Solapur,Household
+O1322,2026-03-16,1249.0,Nagpur,Snacks
+O0713,2026-02-09,472.0,Nagpur,Personal Care
+O0559,2026-01-31,227.0,Pune,Household
+O0299,2026-01-17,591.0,Pune,Stationery
+O0902,2026-02-19,846.0,Kolhapur,Groceries
+O1116,2026-03-06,175.0,Satara,Stationery
+O1021,2026-02-26,120.0,Satara,Groceries
+O1509,2026-03-25,797.0,Solapur,Snacks
+O1481,2026-03-24,754.0,Nashik,Snacks
+O0187,2026-01-12,1035.0,Kolhapur,Household
+O0656,2026-02-06,1788.0,Solapur,Snacks
+O0424,2026-01-24,215.0,Satara,Personal Care
+O0635,2026-02-05,339.0,Chh. Sambhajinagar,Personal Care
+O1114,2026-03-06,716.0,Nashik,Stationery
+O0833,2026-02-13,823.0,Nashik,Household
+O0244,2026-01-15,560.0,Nagpur,Personal Care
+O1319,2026-03-16,399.0,Nagpur,Groceries
+O1519,2026-03-26,3533.0,Satara,Groceries
+O0355,2026-01-20,346.0,Nashik,Household
+O1230,2026-03-11,416.0,Satara,Household
+O0605,2026-02-04,570.0,Kolhapur,Household
+O9303,2026-03-16,635.0,,Snacks
+O1565,2026-03-28,161.0,Nashik,Personal Care
+O1097,2026-03-05,624.0,Satara,Groceries
+O0133,2026-01-08,138.0,Kolhapur,Household
+O0481,2026-01-28,321.0,Chh. Sambhajinagar,Stationery
+O0741,2026-02-10,305.0,Nashik,Groceries
+O0805,2026-02-13,660.0,Chh. Sambhajinagar,Stationery
+O9106,,831.0,Nashik,Stationery
+O0984,2026-02-24,1526.0,Satara,Personal Care
+O0295,2026-01-17,304.0,Satara,Personal Care
+O0127,2026-01-08,822.0,Nashik,Household
+O0251,2026-01-15,283.0,Solapur,Personal Care
+O1173,2026-03-07,386.0,Satara,Personal Care
+O0764,2026-02-11,759.0,Chh. Sambhajinagar,Stationery
+O0247,2026-01-15,247.0,Nashik,Household
+O0366,2026-01-21,403.0,Kolhapur,Stationery
+O0588,2026-02-03,531.0,Kolhapur,Household
+O0162,2026-01-09,749.0,Solapur,Household
+O1297,2026-03-14,1435.0,Satara,Household
+O0959,2026-02-23,357.0,Chh. Sambhajinagar,Stationery
+O1254,2026-03-12,611.0,Kolhapur,Snacks
+O0260,2026-01-16,942.0,Mumbai,Personal Care
+O0662,2026-02-06,794.0,Nashik,Snacks
+O0416,2026-01-24,744.0,Nashik,Personal Care
+O0927,2026-02-21,895.0,Nashik,Snacks
+O1443,2026-03-23,222.0,Pune,Groceries
+O1578,2026-03-28,647.0,Nagpur,Personal Care
+O1020,2026-02-26,2234.0,Mumbai,Household
+O0888,2026-02-19,173.0,Nagpur,Groceries
+O0857,2026-02-17,595.0,Nagpur,Personal Care
+O1493,2026-03-25,435.0,Nashik,Personal Care
+O0371,2026-01-21,1617.0,Chh. Sambhajinagar,Snacks
+O0013,2026-01-01,656.0,Solapur,Personal Care
+O1427,2026-03-20,688.0,Kolhapur,Snacks
+O1026,2026-02-27,986.0,Chh. Sambhajinagar,Stationery
+O1548,2026-03-27,183.0,Pune,Personal Care
+O0782,2026-02-11,308.0,Kolhapur,Groceries
+O1596,2026-03-30,440.0,Mumbai,Stationery
+O1024,2026-02-26,347.0,Nagpur,Stationery
+O1494,2026-03-25,991.0,Nashik,Stationery
+O0903,2026-02-19,827.0,Mumbai,Stationery
+O0774,2026-02-11,536.0,Pune,Groceries
+O1483,2026-03-24,568.0,Nagpur,Personal Care
+O0104,2026-01-06,401.0,Kolhapur,Stationery
+O0945,2026-02-21,743.0,Kolhapur,Personal Care
+O0262,2026-01-16,720.0,Mumbai,Household
+O0432,2026-01-24,447.0,Solapur,Personal Care
+O0040,2026-01-02,1466.0,Chh. Sambhajinagar,Stationery
+O0434,2026-01-24,171.0,Chh. Sambhajinagar,Household
+O0086,2026-01-05,427.0,Mumbai,Snacks
+O0579,2026-02-02,840.0,Nagpur,Personal Care
+O0743,2026-02-10,381.0,Mumbai,Stationery
+O0613,2026-02-04,467.0,Nagpur,Snacks
+O1094,2026-03-04,659.0,Nagpur,Stationery
+O1122,2026-03-06,711.0,Kolhapur,Household
+O0894,2026-02-19,831.0,Nashik,Stationery
+O1420,2026-03-20,774.0,Satara,Snacks
+O1413,2026-03-20,509.0,Pune,Stationery
+O1524,2026-03-26,270.0,Satara,Groceries
+O1089,2026-03-04,634.0,Solapur,Personal Care
+O0603,2026-02-03,861.0,Pune,Personal Care
+O0330,2026-01-20,180.0,Mumbai,Personal Care
+O0015,2026-01-01,853.0,Mumbai,Groceries
+O0541,2026-01-31,1081.0,Chh. Sambhajinagar,Stationery
+O0930,2026-02-21,765.0,Nashik,Personal Care
+O1036,2026-02-27,1036.0,Kolhapur,Snacks
+O0270,2026-01-16,496.0,Kolhapur,Snacks
+O1516,2026-03-26,585.0,Solapur,Personal Care
+O0735,2026-02-10,533.0,Pune,Household
+O0806,2026-02-13,1385.0,Nagpur,Groceries
+O0204,2026-01-13,252.0,Kolhapur,Household
+O1356,2026-03-17,776.0,Nashik,Groceries
+O0911,2026-02-19,810.0,Pune,Groceries
+O0231,2026-01-15,534.0,Chh. Sambhajinagar,Snacks
+O0028,2026-01-02,650.0,Kolhapur,Groceries
+O0754,2026-02-10,475.0,Solapur,Stationery
+O0452,2026-01-27,899.0,Pune,Personal Care
+O0456,2026-01-27,356.0,Satara,Snacks
+O1418,2026-03-20,362.0,Nagpur,Stationery
+O1065,2026-02-28,484.0,Pune,Stationery
+O1095,2026-03-04,248.0,Kolhapur,Personal Care
+O1466,2026-03-24,2404.0,Pune,Personal Care
+O0336,2026-01-20,829.0,Pune,Stationery
+O0769,2026-02-11,539.0,Chh. Sambhajinagar,Household
+O0237,2026-01-15,912.0,Pune,Personal Care
+O0285,2026-01-17,200.0,Pune,Snacks
+O1502,2026-03-25,476.0,Kolhapur,Stationery
+O0037,2026-01-02,872.0,Satara,Groceries
+O1446,2026-03-23,228.0,Kolhapur,Stationery
+O1144,2026-03-06,3745.0,Kolhapur,Snacks
+O1603,2026-03-30,613.0,Solapur,Personal Care
+O1071,2026-02-28,690.0,Solapur,Household
+O0460,2026-01-27,619.0,Mumbai,Groceries
+O0592,2026-02-03,902.0,Satara,Household
+O0510,2026-01-30,616.0,Chh. Sambhajinagar,Stationery
+O0493,2026-01-29,748.0,Chh. Sambhajinagar,Stationery
+O0062,2026-01-03,149.0,Nagpur,Household
+O1126,2026-03-06,1372.0,Nagpur,Personal Care
+O0877,2026-02-18,252.0,Chh. Sambhajinagar,Household
+O1307,2026-03-14,736.0,Satara,Personal Care
+O1450,2026-03-23,1046.0,Kolhapur,Personal Care
+O1225,2026-03-11,635.0,Chh. Sambhajinagar,Stationery
+O0044,2026-01-02,185.0,Kolhapur,Household
+O0082,2026-01-05,629.0,Kolhapur,Household
+O1067,2026-02-28,607.0,Chh. Sambhajinagar,Stationery
+O9206,2026-03-04,-200.0,Nashik,Household
+O0469,2026-01-28,1043.0,Mumbai,Personal Care
+O0243,2026-01-15,736.0,Mumbai,Personal Care
+O0023,2026-01-01,231.0,Solapur,Snacks
+O1573,2026-03-28,980.0,Nashik,Stationery
+O1553,2026-03-27,534.0,Solapur,Household
+O0544,2026-01-31,189.0,Mumbai,Personal Care
+O1014,2026-02-26,739.0,Kolhapur,Household
+O0488,2026-01-29,341.0,Chh. Sambhajinagar,Stationery
+O0573,2026-01-31,229.0,Satara,Personal Care
+O0377,2026-01-22,1190.0,Nashik,Household
+O0298,2026-01-17,355.0,Kolhapur,Household
+O0060,2026-01-03,1535.0,Solapur,Stationery
+O0309,2026-01-19,332.0,Nagpur,Household
+O0439,2026-01-24,357.0,Kolhapur,Groceries
+O0623,2026-02-04,611.0,Satara,Groceries
+O0761,2026-02-11,611.0,Nashik,Stationery
+O1392,2026-03-19,2239.0,Solapur,Snacks
+O1132,2026-03-06,525.0,Satara,Personal Care
+O0590,2026-02-03,415.0,Nashik,Groceries
+O1455,2026-03-23,1140.0,Satara,Snacks
+O9102,,382.0,Mumbai,Stationery
+O0619,2026-02-04,399.0,Nashik,Personal Care
+O0556,2026-01-31,609.0,Nashik,Snacks
+O1598,2026-03-30,1047.0,Chh. Sambhajinagar,Household
+O0358,2026-01-21,634.0,Kolhapur,Personal Care
+O0390,2026-01-22,677.0,Chh. Sambhajinagar,Groceries
+O0172,2026-01-09,730.0,Nagpur,Snacks
+O0345,2026-01-20,1528.0,Nagpur,Personal Care
+O0394,2026-01-22,157.0,Kolhapur,Groceries
+O0241,2026-01-15,284.0,Kolhapur,Snacks
+O1372,2026-03-18,1042.0,Kolhapur,Groceries
+O0166,2026-01-09,473.0,Mumbai,Stationery
+O0693,2026-02-07,390.0,Pune,Stationery
+O0874,2026-02-18,319.0,Nagpur,Stationery
+O1396,2026-03-19,333.0,Mumbai,Personal Care
+O1061,2026-02-28,424.0,Kolhapur,Household
+O1079,2026-03-04,452.0,Solapur,Snacks
+O1252,2026-03-12,395.0,Pune,Stationery
+O0092,2026-01-06,1033.0,Chh. Sambhajinagar,Stationery
+O0585,2026-02-02,259.0,Pune,Stationery
+O0069,2026-01-03,426.0,Nagpur,Personal Care
+O1354,2026-03-17,423.0,Mumbai,Snacks
+O0664,2026-02-06,827.0,Nagpur,Snacks
+O0968,2026-02-24,2550.0,Nashik,Household
+O1153,2026-03-07,162.0,Kolhapur,Groceries
+O0401,2026-01-23,475.0,Mumbai,Personal Care
+O0835,2026-02-16,1113.0,Nashik,Stationery
+O1411,2026-03-20,712.0,Nagpur,Personal Care
+O0419,2026-01-24,1180.0,Pune,Snacks
+O1056,2026-02-28,1180.0,Chh. Sambhajinagar,Groceries
+O0522,2026-01-30,277.0,Solapur,Stationery
+O0560,2026-01-31,361.0,Chh. Sambhajinagar,Personal Care
+O0323,2026-01-20,340.0,Solapur,Groceries
+O1397,2026-03-19,4500.0,Satara,Stationery
+O0971,2026-02-24,480.0,Pune,Personal Care
+O0750,2026-02-10,871.0,Nashik,Stationery
+O1300,2026-03-14,231.0,Solapur,Stationery
+O1533,2026-03-26,274.0,Mumbai,Personal Care
+O1162,2026-03-07,256.0,Kolhapur,Snacks
+O1166,2026-03-07,1731.0,Nagpur,Groceries
+O0226,2026-01-14,744.0,Solapur,Personal Care
+O0951,2026-02-23,120.0,Mumbai,Groceries
+O1188,2026-03-09,507.0,Kolhapur,Stationery
+O0710,2026-02-07,1800.0,Chh. Sambhajinagar,Household
+O1483,2026-03-24,568.0,Nagpur,Personal Care
+O0132,2026-01-08,298.0,Pune,Snacks
+O1058,2026-02-28,760.0,Satara,Groceries
+O0116,2026-01-07,352.0,Kolhapur,Snacks
+O0632,2026-02-05,149.0,Nashik,Household
+O0925,2026-02-21,552.0,Satara,Personal Care
+O0474,2026-01-28,867.0,Kolhapur,Household
+O0016,2026-01-01,263.0,Nashik,Household
+O0814,2026-02-13,249.0,Nagpur,Snacks
+O0188,2026-01-12,275.0,Nagpur,Personal Care
+O9108,,161.0,Nashik,Personal Care
+O1156,2026-03-07,1125.0,Pune,Household
+O1120,2026-03-06,136.0,Nashik,Household
+O1107,2026-03-05,1639.0,Solapur,Household
+O0328,2026-01-20,802.0,Mumbai,Household
+O0354,2026-01-20,783.0,Nagpur,Snacks
+O0824,2026-02-13,1011.0,Solapur,Household
+O0100,2026-01-06,641.0,Nashik,Snacks
+O0701,2026-02-07,200.0,Satara,Household
+O0529,2026-01-30,1196.0,Kolhapur,Groceries
+O1192,2026-03-10,2471.0,Nagpur,Household
+O1294,2026-03-14,141.0,Chh. Sambhajinagar,Personal Care
+O1086,2026-03-04,933.0,Nashik,Personal Care
+O1586,2026-03-28,213.0,Pune,Household
+O1249,2026-03-12,353.0,Nashik,Personal Care
+O1005,2026-02-25,865.0,Nashik,Groceries
+O0908,2026-02-19,1032.0,Nagpur,Stationery
+O0937,2026-02-21,1535.0,Chh. Sambhajinagar,Stationery
+O1140,2026-03-06,351.0,Satara,Groceries
+O0022,2026-01-01,291.0,Solapur,Household
+O0505,2026-01-29,295.0,Solapur,Personal Care
+O0567,2026-01-31,439.0,Chh. Sambhajinagar,Stationery
+O0447,2026-01-27,234.0,Solapur,Groceries
+O0395,2026-01-23,421.0,Nagpur,Personal Care
+O0238,2026-01-15,571.0,Solapur,Snacks
+O0847,2026-02-16,538.0,Mumbai,Snacks
+O1355,2026-03-17,475.0,Satara,Snacks
+O0412,2026-01-24,501.0,Mumbai,Household
+O1113,2026-03-05,326.0,Mumbai,Household
+O0279,2026-01-17,627.0,Nashik,Snacks
+O0793,2026-02-12,2516.0,Nashik,Snacks
+O1458,2026-03-23,523.0,Chh. Sambhajinagar,Household
+O0030,2026-01-02,370.0,Pune,Personal Care
+O1331,2026-03-16,381.0,Chh. Sambhajinagar,Personal Care
+O1393,2026-03-19,557.0,Solapur,Stationery
+O0794,2026-02-12,822.0,Mumbai,Personal Care
+O0854,2026-02-17,1182.0,Chh. Sambhajinagar,Snacks
+O1117,2026-03-06,731.0,Chh. Sambhajinagar,Household
+O1485,2026-03-24,422.0,Solapur,Stationery
+O0756,2026-02-10,435.0,Mumbai,Groceries
+O0795,2026-02-12,977.0,Solapur,Snacks
+O0543,2026-01-31,187.0,Solapur,Household
+O1040,2026-02-27,234.0,Nagpur,Snacks
+O0053,2026-01-03,796.0,Mumbai,Snacks
+O0895,2026-02-19,285.0,Mumbai,Household
+O0445,2026-01-27,606.0,Nagpur,Snacks
+O0306,2026-01-19,285.0,Satara,Stationery
+O0331,2026-01-20,754.0,Nashik,Personal Care
+O0305,2026-01-19,388.0,Nashik,Personal Care
+O1273,2026-03-13,563.0,Satara,Household
+O0816,2026-02-13,3403.0,Kolhapur,Household
+O1412,2026-03-20,1421.0,Chh. Sambhajinagar,Personal Care
+O0990,2026-02-25,1111.0,Solapur,Stationery
+O1612,2026-03-31,249.0,Chh. Sambhajinagar,Stationery
+O0639,2026-02-05,2943.0,Chh. Sambhajinagar,Snacks
+O0726,2026-02-09,421.0,Nashik,Household
+O0255,2026-01-16,469.0,Satara,Stationery
+O1620,2026-03-31,491.0,Chh. Sambhajinagar,Personal Care
+O1437,2026-03-23,802.0,Satara,Personal Care
+O0089,2026-01-06,1240.0,Solapur,Groceries
+O1472,2026-03-24,131.0,Chh. Sambhajinagar,Personal Care
+O1201,2026-03-10,120.0,Kolhapur,Snacks
+O1055,2026-02-28,587.0,Chh. Sambhajinagar,Household
+O0715,2026-02-09,832.0,Pune,Stationery
+O1111,2026-03-05,280.0,Satara,Stationery
+O0052,2026-01-03,1060.0,Pune,Household
+O0650,2026-02-06,703.0,Kolhapur,Snacks
+O0870,2026-02-18,248.0,Pune,Household
+O1329,2026-03-16,548.0,Solapur,Snacks
+O0303,2026-01-17,1612.0,Nagpur,Snacks
+O0831,2026-02-13,677.0,Kolhapur,Household
+O0197,2026-01-12,647.0,Pune,Groceries
+O0393,2026-01-22,803.0,Nashik,Personal Care
+O1353,2026-03-17,1691.0,Solapur,Groceries
+O1081,2026-03-04,868.0,Nashik,Household
+O1270,2026-03-13,553.0,Nashik,Stationery
+O0948,2026-02-21,437.0,Nashik,Household
+O0128,2026-01-08,392.0,Satara,Snacks
+O0399,2026-01-23,510.0,Satara,Household
+O0547,2026-01-31,408.0,Satara,Household
+O0278,2026-01-17,641.0,Satara,Groceries
+O1160,2026-03-07,332.0,Satara,Stationery
+O0216,2026-01-13,1610.0,Pune,Snacks
+O1062,2026-02-28,774.0,Kolhapur,Household
+O0129,2026-01-08,1195.0,Satara,Groceries
+O1537,2026-03-26,316.0,Nashik,Snacks
+O0389,2026-01-22,1313.0,Pune,Household
+O9200,2026-03-06,0.0,Nashik,Household
+O0826,2026-02-13,277.0,Chh. Sambhajinagar,Household
+O0478,2026-01-28,351.0,Solapur,Snacks
+O1320,2026-03-16,1057.0,Nashik,Groceries
+O0599,2026-02-03,310.0,Satara,Personal Care
+O1399,2026-03-19,823.0,Solapur,Groceries
+O0568,2026-01-31,244.0,Satara,Household
+O0281,2026-01-17,394.0,Nagpur,Household
+O1076,2026-03-04,2913.0,Pune,Snacks
+O0321,2026-01-19,806.0,Nagpur,Groceries
+O0326,2026-01-20,1110.0,Pune,Stationery
+O1167,2026-03-07,481.0,Pune,Personal Care
+O1070,2026-02-28,521.0,Nagpur,Snacks
+O0035,2026-01-02,947.0,Chh. Sambhajinagar,Snacks
+O0404,2026-01-23,782.0,Solapur,Groceries
+O0361,2026-01-21,773.0,Satara,Snacks
+O1168,2026-03-07,368.0,Mumbai,Groceries
+O1571,2026-03-28,540.0,Mumbai,Groceries
+O0264,2026-01-16,290.0,Nagpur,Personal Care
+O0209,2026-01-13,252.0,Satara,Groceries
+O1325,2026-03-16,467.0,Kolhapur,Groceries
+O1381,2026-03-19,1224.0,Kolhapur,Personal Care
+O0980,2026-02-24,1074.0,Mumbai,Stationery
+O0964,2026-02-23,1131.0,Solapur,Groceries
+O0477,2026-01-28,867.0,Kolhapur,Groceries
+O0982,2026-02-24,200.0,Kolhapur,Personal Care
+O1418,2026-03-20,362.0,Nagpur,Stationery
+O1072,2026-02-28,495.0,Nagpur,Personal Care
+O1316,2026-03-14,532.0,Nagpur,Stationery
+O0297,2026-01-17,607.0,Satara,Personal Care
+O1476,2026-03-24,656.0,Solapur,Snacks
+O1400,2026-03-19,1093.0,Chh. Sambhajinagar,Personal Care
+O0316,2026-01-19,1218.0,Chh. Sambhajinagar,Household
+O0776,2026-02-11,1115.0,Solapur,Groceries
+O0149,2026-01-09,307.0,Nashik,Stationery
+O0021,2026-01-01,474.0,Mumbai,Personal Care
+O0572,2026-01-31,1434.0,Solapur,Stationery
+O1047,2026-02-27,904.0,Solapur,Snacks
+O0652,2026-02-06,706.0,Kolhapur,Household
+O0516,2026-01-30,271.0,Nashik,Snacks
+O0645,2026-02-05,743.0,Nagpur,Stationery
+O1417,2026-03-20,120.0,Satara,Personal Care
+O0280,2026-01-17,471.0,Chh. Sambhajinagar,Stationery
+O0766,2026-02-11,510.0,Pune,Snacks
+O0873,2026-02-18,887.0,Nagpur,Personal Care
+O0302,2026-01-17,1938.0,Kolhapur,Snacks
+O1616,2026-03-31,629.0,Solapur,Household
+O0199,2026-01-13,1154.0,Satara,Stationery
+O0589,2026-02-03,287.0,Nashik,Stationery
+O0341,2026-01-20,709.0,Mumbai,Snacks
+O0438,2026-01-24,213.0,Satara,Stationery
+O0829,2026-02-13,651.0,Chh. Sambhajinagar,Household
+O1124,2026-03-06,1017.0,Chh. Sambhajinagar,Groceries
+O0617,2026-02-04,1392.0,Pune,Personal Care
+O1239,2026-03-12,896.0,Kolhapur,Groceries
+O0856,2026-02-17,2057.0,Mumbai,Groceries
+O0410,2026-01-23,654.0,Nashik,Stationery
+O0308,2026-01-19,1421.0,Satara,Household
+O0880,2026-02-18,1032.0,Kolhapur,Snacks
+O1580,2026-03-28,387.0,Chh. Sambhajinagar,Household
+O0565,2026-01-31,627.0,Nagpur,Household
+O0678,2026-02-07,707.0,Pune,Snacks
+O1520,2026-03-26,369.0,Kolhapur,Snacks
+O0845,2026-02-16,370.0,Chh. Sambhajinagar,Household
+O1440,2026-03-23,459.0,Kolhapur,Stationery
+O0972,2026-02-24,4430.0,Nagpur,Stationery
+O0459,2026-01-27,339.0,Solapur,Household
+O0975,2026-02-24,2122.0,Solapur,Groceries
+O1311,2026-03-14,532.0,Mumbai,Stationery
+O0171,2026-01-09,2942.0,Nagpur,Personal Care
+O0417,2026-01-24,509.0,Kolhapur,Groceries
+O0359,2026-01-21,979.0,Nashik,Snacks
+O0261,2026-01-16,936.0,Satara,Groceries
+O0099,2026-01-06,289.0,Pune,Snacks
+O1034,2026-02-27,1444.0,Kolhapur,Personal Care
+O0659,2026-02-06,1332.0,Pune,Household
+O0886,2026-02-19,751.0,Kolhapur,Groceries
+O1233,2026-03-11,551.0,Pune,Household
+O1194,2026-03-10,820.0,Nashik,Snacks
+O1099,2026-03-05,280.0,Solapur,Household
+O0561,2026-01-31,411.0,Pune,Household
+O0283,2026-01-17,1223.0,Nagpur,Stationery
+O0465,2026-01-27,1297.0,Kolhapur,Personal Care
+O0608,2026-02-04,680.0,Nagpur,Snacks
+O0441,2026-01-24,597.0,Mumbai,Groceries
+O1186,2026-03-09,371.0,Pune,Groceries
+O1175,2026-03-07,1029.0,Solapur,Groceries
+O1504,2026-03-25,755.0,Chh. Sambhajinagar,Stationery
+O9008,2026-02-09,,Satara,Personal Care
+O1049,2026-02-28,1919.0,Chh. Sambhajinagar,Personal Care
+O0301,2026-01-17,2599.0,Pune,Household
+O1531,2026-03-26,338.0,Chh. Sambhajinagar,Groceries
+O1593,2026-03-30,3900.0,Nagpur,Groceries
+O0760,2026-02-10,1022.0,Kolhapur,Groceries
+O0716,2026-02-09,387.0,Solapur,Groceries
+O0288,2026-01-17,892.0,Solapur,Stationery
+O1535,2026-03-26,483.0,Chh. Sambhajinagar,Stationery
+O0876,2026-02-18,392.0,Solapur,Household
+O0705,2026-02-07,195.0,Kolhapur,Stationery
+O1260,2026-03-13,637.0,Pune,Snacks
+O1527,2026-03-26,691.0,Pune,Household
+O1597,2026-03-30,425.0,Kolhapur,Groceries
+O0788,2026-02-12,815.0,Mumbai,Household
+O0770,2026-02-11,869.0,Solapur,Household
+O1274,2026-03-13,259.0,Kolhapur,Personal Care
+O1112,2026-03-05,482.0,Nashik,Stationery
+O0950,2026-02-23,406.0,Nashik,Snacks
+O0042,2026-01-02,1010.0,Pune,Stationery
+O1256,2026-03-13,387.0,Pune,Personal Care
+O1462,2026-03-24,347.0,Solapur,Stationery
+O1304,2026-03-14,150.0,Mumbai,Personal Care
+O0587,2026-02-03,2841.0,Mumbai,Snacks
+O0712,2026-02-09,843.0,Kolhapur,Groceries
+O1208,2026-03-11,831.0,Satara,Groceries
+O1305,2026-03-14,1687.0,Nagpur,Snacks
+O0593,2026-02-03,447.0,Nashik,Personal Care
+O0142,2026-01-08,1518.0,Satara,Stationery
+O0423,2026-01-24,435.0,Mumbai,Stationery
+O0433,2026-01-24,459.0,Nashik,Stationery
+O0673,2026-02-06,869.0,Chh. Sambhajinagar,Groceries
+O0453,2026-01-27,799.0,Satara,Groceries
+O0202,2026-01-13,661.0,Nashik,Groceries
+O0118,2026-01-07,335.0,Mumbai,Snacks
+O1611,2026-03-31,853.0,Solapur,Personal Care
+O0861,2026-02-17,553.0,Kolhapur,Stationery
+O1479,2026-03-24,439.0,Solapur,Household
+O0884,2026-02-18,571.0,Kolhapur,Snacks
+O0431,2026-01-24,1573.0,Kolhapur,Stationery
+O0002,2026-01-01,582.0,Chh. Sambhajinagar,Stationery
+O0405,2026-01-23,557.0,Chh. Sambhajinagar,Snacks
+O0143,2026-01-08,728.0,Pune,Groceries
+O0994,2026-02-25,264.0,Mumbai,Personal Care
+O1271,2026-03-13,285.0,Nagpur,Stationery
+O1371,2026-03-18,442.0,Solapur,Snacks
+O1216,2026-03-11,1571.0,Nagpur,Household
+O1430,2026-03-23,353.0,Pune,Personal Care
+O9201,2026-02-21,-50.0,Solapur,Stationery
+O0055,2026-01-03,522.0,Satara,Groceries
+O0205,2026-01-13,167.0,Mumbai,Household
+O0361,2026-01-21,773.0,Satara,Snacks
+O0319,2026-01-19,251.0,Solapur,Personal Care
+O1255,2026-03-13,827.0,Solapur,Snacks
+O1098,2026-03-05,757.0,Satara,Snacks
+O0437,2026-01-24,503.0,Mumbai,Household
+O0868,2026-02-18,318.0,Solapur,Groceries
+O0755,2026-02-10,522.0,Mumbai,Stationery
+O0983,2026-02-24,1054.0,Nashik,Personal Care
+O0709,2026-02-07,1425.0,Nashik,Stationery
+O0391,2026-01-22,1220.0,Pune,Household
+O0659,2026-02-06,1332.0,Pune,Household
+O1103,2026-03-05,678.0,Satara,Stationery
+O0550,2026-01-31,1704.0,Nashik,Personal Care
+O0992,2026-02-25,619.0,Nashik,Groceries
+O0495,2026-01-29,733.0,Kolhapur,Personal Care
+O9009,2026-02-03,,Nashik,Snacks
+O0524,2026-01-30,643.0,Mumbai,Stationery
+O0250,2026-01-15,1022.0,Satara,Stationery
+O1215,2026-03-11,2804.0,Nashik,Personal Care
+O0119,2026-01-07,545.0,Nashik,Household
+O0242,2026-01-15,487.0,Nashik,Groceries
+O1547,2026-03-27,223.0,Mumbai,Groceries
+O1109,2026-03-05,268.0,Mumbai,Groceries
+O0729,2026-02-09,316.0,Satara,Personal Care
+O0304,2026-01-17,891.0,Kolhapur,Groceries
+O0101,2026-01-06,142.0,Solapur,Personal Care
+O0914,2026-02-19,2560.0,Nagpur,Groceries
+O0946,2026-02-21,135.0,Solapur,Personal Care
+O0790,2026-02-12,683.0,Kolhapur,Personal Care
+O0229,2026-01-15,392.0,Satara,Household
+O0511,2026-01-30,1020.0,Chh. Sambhajinagar,Personal Care
+O1090,2026-03-04,402.0,Mumbai,Snacks
+O0010,2026-01-01,934.0,Mumbai,Personal Care
+O0357,2026-01-20,301.0,Pune,Personal Care
+O0403,2026-01-23,1341.0,Nashik,Groceries
+O1195,2026-03-10,805.0,Nashik,Personal Care
+O1589,2026-03-28,997.0,Nashik,Personal Care
+O0369,2026-01-21,245.0,Nashik,Snacks
+O1193,2026-03-10,411.0,Satara,Stationery
+O0907,2026-02-19,2513.0,Satara,Stationery
+O1514,2026-03-26,363.0,Pune,Groceries
+O0473,2026-01-28,507.0,Pune,Household
+O1360,2026-03-17,475.0,Nagpur,Stationery
+O0440,2026-01-24,1933.0,Chh. Sambhajinagar,Household
+O0167,2026-01-09,449.0,Pune,Groceries
+O0611,2026-02-04,819.0,Mumbai,Stationery
+O0383,2026-01-22,401.0,Solapur,Household
+O1366,2026-03-18,544.0,Nashik,Groceries
+O0046,2026-01-02,1122.0,Chh. Sambhajinagar,Personal Care
+O0879,2026-02-18,256.0,Nagpur,Stationery
+O0091,2026-01-06,450.0,Nagpur,Snacks
+O0256,2026-01-16,659.0,Chh. Sambhajinagar,Personal Care
+O1145,2026-03-06,857.0,Mumbai,Groceries
+O0144,2026-01-08,562.0,Solapur,Groceries
+O1187,2026-03-09,1188.0,Nagpur,Groceries
+O1602,2026-03-30,688.0,Pune,Snacks
+O0804,2026-02-13,748.0,Kolhapur,Household
+O0227,2026-01-14,674.0,Chh. Sambhajinagar,Personal Care
+O0909,2026-02-19,669.0,Kolhapur,Groceries
+O0373,2026-01-21,481.0,Satara,Household
+O0080,2026-01-05,365.0,Satara,Groceries
+O0787,2026-02-12,346.0,Kolhapur,Personal Care
+O1528,2026-03-26,721.0,Satara,Snacks
+O0748,2026-02-10,1897.0,Kolhapur,Personal Care
+O0649,2026-02-06,277.0,Satara,Snacks
+O1189,2026-03-09,1016.0,Nashik,Household
+O0210,2026-01-13,129.0,Pune,Stationery
+O0221,2026-01-14,888.0,Kolhapur,Snacks
+O1077,2026-03-04,194.0,Nashik,Personal Care
+O0566,2026-01-31,120.0,Pune,Groceries
+O1209,2026-03-11,563.0,Pune,Personal Care
+O0257,2026-01-16,465.0,Solapur,Groceries
+O0601,2026-02-03,288.0,Satara,Household
+O0596,2026-02-03,630.0,Nashik,Snacks
+O1004,2026-02-25,312.0,Satara,Groceries
+O1229,2026-03-11,745.0,Pune,Personal Care
+O1023,2026-02-26,480.0,Mumbai,Groceries
+O0869,2026-02-18,395.0,Nashik,Stationery
+O0032,2026-01-02,577.0,Satara,Personal Care
+O1210,2026-03-11,740.0,Pune,Personal Care
+O1582,2026-03-28,500.0,Mumbai,Household
+O1308,2026-03-14,496.0,Nashik,Snacks
+O1557,2026-03-27,442.0,Nagpur,Stationery
+O1272,2026-03-13,690.0,Nashik,Household
+O0557,2026-01-31,1297.0,Kolhapur,Household
+O0917,2026-02-20,687.0,Chh. Sambhajinagar,Snacks
+O0079,2026-01-05,1091.0,Pune,Snacks
+O1408,2026-03-20,773.0,Chh. Sambhajinagar,Groceries
+O1309,2026-03-14,492.0,Nashik,Household
+O0691,2026-02-07,368.0,Solapur,Groceries
+O0337,2026-01-20,493.0,Nagpur,Snacks
+O1373,2026-03-18,272.0,Nashik,Personal Care
+O1324,2026-03-16,1474.0,Nagpur,Stationery
+O0803,2026-02-12,1163.0,Solapur,Stationery
+O1054,2026-02-28,2382.0,Solapur,Snacks
+O1110,2026-03-05,559.0,Solapur,Groceries
+O1064,2026-02-28,970.0,Nagpur,Household
+O1405,2026-03-20,1510.0,Solapur,Stationery
+O1138,2026-03-06,693.0,Solapur,Groceries
+O0504,2026-01-29,290.0,Kolhapur,Personal Care
+O0644,2026-02-05,656.0,Mumbai,Household
+O1197,2026-03-10,861.0,Satara,Snacks
+O1421,2026-03-20,616.0,Solapur,Groceries
+O1259,2026-03-13,535.0,Nagpur,Groceries
+O0506,2026-01-30,875.0,Satara,Stationery
+O1463,2026-03-24,219.0,Satara,Stationery
+O1464,2026-03-24,2104.0,Nagpur,Household
+O0413,2026-01-24,742.0,Nagpur,Household
+O1199,2026-03-10,625.0,Nagpur,Stationery
+O1336,2026-03-16,1079.0,Chh. Sambhajinagar,Stationery
+O0214,2026-01-13,866.0,Pune,Groceries
+O1003,2026-02-25,660.0,Nagpur,Stationery
+O1152,2026-03-07,705.0,Nagpur,Household
+O0001,2026-01-01,172.0,Nashik,Groceries
+O0289,2026-01-17,638.0,Nagpur,Household
+O0966,2026-02-24,161.0,Satara,Snacks
+O0024,2026-01-01,635.0,Pune,Groceries
+O0436,2026-01-24,1303.0,Chh. Sambhajinagar,Personal Care
+O9105,,721.0,Satara,Snacks
+O0076,2026-01-05,397.0,Nashik,Stationery
+O0554,2026-01-31,639.0,Mumbai,Stationery
+O0461,2026-01-27,564.0,Satara,Stationery
+O1522,2026-03-26,1238.0,Nagpur,Groceries
+O0098,2026-01-06,1173.0,Pune,Snacks
+O1406,2026-03-20,367.0,Kolhapur,Personal Care
+O0515,2026-01-30,580.0,Nagpur,Household
+O1359,2026-03-17,130.0,Nagpur,Personal Care
+O0110,2026-01-07,485.0,Pune,Snacks
+O0173,2026-01-09,818.0,Satara,Groceries
+O1019,2026-02-26,1568.0,Mumbai,Stationery
+O0546,2026-01-31,1235.0,Mumbai,Personal Care
+O0610,2026-02-04,219.0,Pune,Groceries
+O1348,2026-03-17,1981.0,Mumbai,Personal Care
+O0704,2026-02-07,311.0,Solapur,Snacks
+O0973,2026-02-24,216.0,Mumbai,Personal Care
+O1610,2026-03-31,590.0,Mumbai,Personal Care
+O0084,2026-01-05,810.0,Mumbai,Snacks
+O0233,2026-01-15,552.0,Kolhapur,Household
+O0061,2026-01-03,972.0,Nagpur,Snacks
+O0203,2026-01-13,139.0,Solapur,Household
+O0653,2026-02-06,362.0,Kolhapur,Personal Care
+O1346,2026-03-17,1151.0,Nashik,Household
+O0976,2026-02-24,364.0,Satara,Snacks
+O0898,2026-02-19,1131.0,Satara,Groceries
+O0859,2026-02-17,586.0,Kolhapur,Household
+O0292,2026-01-17,524.0,Kolhapur,Personal Care
+O1045,2026-02-27,1321.0,Nashik,Snacks
+O0425,2026-01-24,1709.0,Mumbai,Groceries
+O0097,2026-01-06,366.0,Nashik,Household
+O0682,2026-02-07,1401.0,Satara,Groceries
+O0253,2026-01-15,2230.0,Chh. Sambhajinagar,Groceries
+O1147,2026-03-06,203.0,Chh. Sambhajinagar,Groceries
+O1414,2026-03-20,429.0,Nagpur,Stationery
+O0266,2026-01-16,820.0,Nagpur,Household
+O0047,2026-01-02,222.0,Kolhapur,Groceries
+O0745,2026-02-10,757.0,Nashik,Personal Care
+O0170,2026-01-09,2150.0,Satara,Stationery
+O0674,2026-02-06,348.0,Chh. Sambhajinagar,Personal Care
+O1202,2026-03-10,434.0,Pune,Personal Care
+O9203,2026-03-31,-300.0,Satara,Groceries
+O0670,2026-02-06,417.0,Nashik,Personal Care
+O0096,2026-01-06,408.0,Pune,Snacks
+O1486,2026-03-24,586.0,Satara,Groceries
+O1403,2026-03-19,510.0,Solapur,Snacks
+O0851,2026-02-17,198.0,Chh. Sambhajinagar,Household
+O0467,2026-01-28,613.0,Kolhapur,Snacks
+O0707,2026-02-07,755.0,Nagpur,Stationery
+O0808,2026-02-13,813.0,Pune,Personal Care
+O0313,2026-01-19,147.0,Nashik,Household
+O0300,2026-01-17,592.0,Nagpur,Personal Care
+O9202,2026-03-28,-120.0,Nashik,Personal Care
+O0029,2026-01-02,362.0,Kolhapur,Stationery
+O0482,2026-01-28,498.0,Pune,Groceries
+O1043,2026-02-27,312.0,Mumbai,Personal Care
+O1293,2026-03-14,342.0,Satara,Groceries
+O1010,2026-02-25,535.0,Solapur,Household
+O0039,2026-01-02,692.0,Solapur,Personal Care
+O0014,2026-01-01,349.0,Mumbai,Groceries
+O1275,2026-03-13,1016.0,Pune,Stationery
+O0775,2026-02-11,568.0,Solapur,Household
+O0988,2026-02-24,1403.0,Solapur,Stationery
+O1541,2026-03-27,157.0,Mumbai,Stationery
+O0512,2026-01-30,935.0,Mumbai,Household
+O1570,2026-03-28,337.0,Kolhapur,Household
+O1246,2026-03-12,480.0,Mumbai,Household
+O0699,2026-02-07,345.0,Kolhapur,Stationery
+O0832,2026-02-13,819.0,Nashik,Snacks
+O0009,2026-01-01,293.0,Nagpur,Snacks
+O0838,2026-02-16,948.0,Mumbai,Groceries
+O9300,2026-02-10,1817.0,,Stationery
+O0530,2026-01-30,295.0,Mumbai,Snacks
+O0314,2026-01-19,1154.0,Nashik,Snacks
+O0541,2026-01-31,1081.0,Chh. Sambhajinagar,Stationery
+O0007,2026-01-01,1785.0,Nashik,Personal Care
+O0810,2026-02-13,169.0,Solapur,Snacks
+O1317,2026-03-14,346.0,Pune,Groceries
+O1425,2026-03-20,538.0,Nagpur,Household
+O0074,2026-01-05,1299.0,Nagpur,Snacks
+O1318,2026-03-14,231.0,Pune,Household
+O0152,2026-01-09,462.0,Mumbai,Stationery
+O0920,2026-02-20,212.0,Mumbai,Snacks
+O0958,2026-02-23,780.0,Chh. Sambhajinagar,Household
+O0916,2026-02-20,525.0,Chh. Sambhajinagar,Groceries
+O1529,2026-03-26,2304.0,Chh. Sambhajinagar,Personal Care
+O0294,2026-01-17,1033.0,Satara,Snacks
+O0765,2026-02-11,397.0,Satara,Snacks
+O1465,2026-03-24,1132.0,Pune,Groceries
+O1227,2026-03-11,249.0,Kolhapur,Groceries
+O1066,2026-02-28,880.0,Mumbai,Personal Care
+O1063,2026-02-28,310.0,Nagpur,Personal Care
+O0090,2026-01-06,281.0,Nagpur,Stationery
+O0865,2026-02-17,860.0,Satara,Groceries
+O1100,2026-03-05,726.0,Solapur,Stationery
+O0818,2026-02-13,466.0,Chh. Sambhajinagar,Snacks
+O0687,2026-02-07,406.0,Satara,Stationery
+O0875,2026-02-18,2786.0,Chh. Sambhajinagar,Groceries
+O0138,2026-01-08,1571.0,Kolhapur,Personal Care
+O0008,2026-01-01,2774.0,Nashik,Groceries
+O0622,2026-02-04,334.0,Nashik,Stationery
+O0528,2026-01-30,426.0,Mumbai,Personal Care
+O1157,2026-03-07,239.0,Satara,Household
+O0753,2026-02-10,1016.0,Chh. Sambhajinagar,Stationery
+O0004,2026-01-01,514.0,Solapur,Personal Care
+O1185,2026-03-09,569.0,Solapur,Stationery
+O0897,2026-02-19,152.0,Mumbai,Personal Care
+O0676,2026-02-06,921.0,Nagpur,Personal Care
+O0184,2026-01-12,490.0,Pune,Personal Care
+O0254,2026-01-16,594.0,Kolhapur,Groceries
+O1488,2026-03-24,454.0,Kolhapur,Personal Care
+O0537,2026-01-31,263.0,Nagpur,Stationery
+O1367,2026-03-18,147.0,Nagpur,Stationery
+O0385,2026-01-22,526.0,Nagpur,Stationery
+O1402,2026-03-19,238.0,Mumbai,Personal Care
+O0669,2026-02-06,947.0,Nashik,Household
+O1314,2026-03-14,1271.0,Pune,Personal Care
+O1544,2026-03-27,492.0,Pune,Groceries
+O0383,2026-01-22,401.0,Solapur,Household
+O1511,2026-03-25,1193.0,Pune,Household
+O0724,2026-02-09,341.0,Solapur,Snacks
+O0780,2026-02-11,1141.0,Satara,Groceries
+O0577,2026-02-02,907.0,Satara,Personal Care
+O0570,2026-01-31,363.0,Satara,Personal Care
+O0740,2026-02-10,320.0,Chh. Sambhajinagar,Groceries
+O0194,2026-01-12,1982.0,Chh. Sambhajinagar,Snacks
+O0535,2026-01-31,725.0,Solapur,Stationery
+O0496,2026-01-29,998.0,Pune,Snacks
+O0462,2026-01-27,528.0,Satara,Snacks
+O0025,2026-01-01,499.0,Chh. Sambhajinagar,Stationery
+O0966,2026-02-24,161.0,Satara,Snacks
+O1591,2026-03-28,839.0,Solapur,Household
+O1351,2026-03-17,584.0,Kolhapur,Personal Care
+O0320,2026-01-19,753.0,Satara,Snacks
+O1332,2026-03-16,498.0,Nagpur,Snacks
+O0919,2026-02-20,149.0,Chh. Sambhajinagar,Personal Care
+O0749,2026-02-10,762.0,Nashik,Personal Care
+O1583,2026-03-28,975.0,Nashik,Snacks
+O0881,2026-02-18,344.0,Nashik,Household
+O0141,2026-01-08,855.0,Nagpur,Stationery
+O1448,2026-03-23,514.0,Satara,Groceries
+O1008,2026-02-25,819.0,Chh. Sambhajinagar,Groceries
+O0821,2026-02-13,896.0,Solapur,Snacks
+O0848,2026-02-16,677.0,Kolhapur,Household
+O0615,2026-02-04,434.0,Mumbai,Household
+O1454,2026-03-23,464.0,Chh. Sambhajinagar,Personal Care
+O9100,,3606.0,Kolhapur,Household
+O0120,2026-01-07,1212.0,Pune,Household
+O1377,2026-03-18,723.0,Solapur,Groceries
+O0591,2026-02-03,473.0,Kolhapur,Household
+O0169,2026-01-09,1047.0,Mumbai,Snacks
+O0327,2026-01-20,1750.0,Pune,Groceries
+O1137,2026-03-06,323.0,Nashik,Snacks
+O0181,2026-01-12,1015.0,Pune,Stationery
+O0444,2026-01-27,402.0,Chh. Sambhajinagar,Snacks
+O0402,2026-01-23,508.0,Satara,Stationery
+O1581,2026-03-28,1825.0,Nashik,Snacks
+O1362,2026-03-17,257.0,Solapur,Stationery
+O1436,2026-03-23,623.0,Solapur,Snacks
+O0820,2026-02-13,1715.0,Solapur,Household
+O0148,2026-01-09,500.0,Kolhapur,Snacks
+O0852,2026-02-17,963.0,Nashik,Groceries
+O1101,2026-03-05,1102.0,Satara,Stationery
+O0883,2026-02-18,418.0,Solapur,Household
+O9010,2026-02-19,,Nagpur,Household
+O0763,2026-02-11,984.0,Pune,Stationery
+O0017,2026-01-01,864.0,Nagpur,Snacks
+O9012,2026-03-04,,Nashik,Snacks
+O0525,2026-01-30,370.0,Kolhapur,Groceries
+O1398,2026-03-19,308.0,Chh. Sambhajinagar,Stationery
+O1328,2026-03-16,690.0,Mumbai,Groceries
+O1619,2026-03-31,546.0,Mumbai,Snacks
+O0057,2026-01-03,293.0,Nashik,Personal Care
+O0732,2026-02-09,685.0,Pune,Stationery
+O0176,2026-01-12,120.0,Solapur,Snacks
+O1176,2026-03-07,759.0,Kolhapur,Snacks
+O1007,2026-02-25,975.0,Satara,Personal Care
+O0939,2026-02-21,1531.0,Kolhapur,Personal Care
+O0400,2026-01-23,599.0,Nagpur,Household
+O1183,2026-03-09,308.0,Nashik,Household
+O0406,2026-01-23,573.0,Solapur,Groceries
+O0217,2026-01-13,514.0,Satara,Stationery
+O9002,2026-02-27,,Mumbai,Stationery
+O0218,2026-01-14,634.0,Chh. Sambhajinagar,Stationery
+O1334,2026-03-16,803.0,Pune,Snacks
+O9007,2026-01-19,,Nagpur,Groceries
+O0696,2026-02-07,466.0,Satara,Groceries
+O1426,2026-03-20,984.0,Solapur,Stationery
+O0942,2026-02-21,697.0,Solapur,Personal Care
+O1477,2026-03-24,311.0,Nashik,Household
+O0161,2026-01-09,894.0,Nagpur,Groceries
+O1102,2026-03-05,389.0,Pune,Groceries
+O1127,2026-03-06,881.0,Nashik,Household
+O1457,2026-03-23,1357.0,Mumbai,Household
+O1343,2026-03-17,872.0,Satara,Stationery
+O0822,2026-02-13,232.0,Kolhapur,Stationery
