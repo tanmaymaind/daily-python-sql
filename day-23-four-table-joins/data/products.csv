@@ -1,0 +1,61 @@
+product_id,product_name,category,price
+P001,Bluetooth Earbuds,Electronics,563.59
+P002,Mobile Charger 25W,Electronics,692.52
+P003,LED Bulb Pack of 4,Electronics,1325.54
+P004,Power Bank 10000mAh,Electronics,4832.74
+P005,Wireless Mouse,Electronics,4115.13
+P006,USB-C Cable 1m,Electronics,1603.62
+P007,Table Fan,Electronics,2341.72
+P008,Electric Kettle,Electronics,4846.32
+P009,Smart Watch,Electronics,2624.98
+P010,Bluetooth Speaker,Electronics,1719.6
+P011,Men Cotton T-Shirt,Clothing,1462.22
+P012,Women Kurti,Clothing,670.11
+P013,Kids Frock,Clothing,1551.93
+P014,Men Jeans,Clothing,456.77
+P015,Saree Cotton,Clothing,1443.7
+P016,Hoodie,Clothing,543.31
+P017,Formal Shirt,Clothing,385.32
+P018,Track Pants,Clothing,1960.26
+P019,Dress Material,Clothing,1410.06
+P020,Winter Jacket,Clothing,650.38
+P021,Basmati Rice 5kg,Grocery,427.83
+P022,Toor Dal 1kg,Grocery,892.28
+P023,Sunflower Oil 1L,Grocery,392.02
+P024,Sugar 1kg,Grocery,308.4
+P025,Atta 10kg,Grocery,505.19
+P026,Tea Powder 500g,Grocery,899.51
+P027,Spices Combo Pack,Grocery,634.14
+P028,Poha 1kg,Grocery,498.95
+P029,Jaggery 1kg,Grocery,645.29
+P030,Dry Fruits Mix 500g,Grocery,384.08
+P031,Steel Dinner Set,Home & Kitchen,3279.78
+P032,Non-stick Tawa,Home & Kitchen,1061.33
+P033,Pressure Cooker 5L,Home & Kitchen,881.55
+P034,Water Bottle 1L,Home & Kitchen,1782.22
+P035,Bedsheet Double,Home & Kitchen,2831.95
+P036,Curtains Pair,Home & Kitchen,2735.92
+P037,Storage Container Set,Home & Kitchen,2361.88
+P038,Mixer Grinder,Home & Kitchen,156.08
+P039,Dustbin 10L,Home & Kitchen,2826.71
+P040,Wall Clock,Home & Kitchen,3203.23
+P041,Face Wash 100ml,Beauty,275.14
+P042,Shampoo 340ml,Beauty,374.02
+P043,Moisturiser 200ml,Beauty,404.84
+P044,Sunscreen SPF 50,Beauty,281.24
+P045,Lipstick Matte,Beauty,302.81
+P046,Hair Oil 200ml,Beauty,801.85
+P047,Face Cream,Beauty,1071.7
+P048,Body Lotion,Beauty,749.27
+P049,Kajal Pencil,Beauty,855.43
+P050,Handwash 250ml,Beauty,1060.92
+P051,Running Shoes,Footwear,2526.21
+P052,Casual Sandals,Footwear,2925.43
+P053,Formal Shoes,Footwear,2205.68
+P054,Sports Slippers,Footwear,1640.63
+P055,Kids Sneakers,Footwear,450.98
+P056,Loafers,Footwear,1093.94
+P057,Flip Flops,Footwear,819.16
+P058,Boots,Footwear,2889.09
+P059,School Shoes,Footwear,2264.07
+P060,Ethnic Juttis,Footwear,645.42
