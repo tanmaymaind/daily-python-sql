@@ -50,3 +50,4 @@ grow together instead of one racing ahead of the other.
 | 22 | [Text Cleaning (advanced): How Dirty Is My Customer List, Really?](day-22-text-cleaning/) ✅ | 77.40% of rows had a problem; cleaning took fully-clean rows from 23.30% to 78.20% and found 60 duplicate customers in 2,000 rows |
 | 23 | [4-table JOIN: How Much Money Did We Actually Collect?](day-23-four-table-joins/) ✅ | Billed Rs. 62,55,058.40, collected 94.37%; Rs. 3,52,439.16 stuck in unpaid, half-paid and failed orders across 4 joined tables |
 | 24 | [Churn: Who Has Gone Quiet, and What Were They Worth?](day-24-churn-analysis/) ✅ | 332 of 710 ordering customers silent 90+ days (46.76%); Rs. 15,62,542.23 past revenue at risk (39.82%), Aurangabad leaking fastest at 55.93% |
+| 25 | [A/B Test Basics: Is the New Checkout Really Better?](day-25-ab-test-basics/) ✅ | B converts 14.82% vs A 12.83% (+15.55% lift) but p = 0.0676 — promising, not proven; two-proportion z-test by hand, 95% CI, COALESCE NULL trap |
